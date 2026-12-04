@@ -1,0 +1,8 @@
+{
+  "concept_id": "math.linear_algebra.matrix2x2",
+  "owner": "authorss81",
+  "primary_package": "matrix2x2",
+  "description": "2x2 Matrix Transformations, Determinant & Inverse",
+  "registered_at_epoch": 1796403307,
+  "registered_at_utc": "2026-12-04T16:55:07Z"
+}
