@@ -1,0 +1,8 @@
+{
+  "concept_id": "cli.terminal.arg_parser",
+  "owner": "authorss81",
+  "primary_package": "cli_arg_parser",
+  "description": "POSIX Flag, Long Option & Subcommand CLI Parser",
+  "registered_at_epoch": 1796405489,
+  "registered_at_utc": "2026-12-04T17:31:29Z"
+}
