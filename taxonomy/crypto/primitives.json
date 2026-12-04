@@ -1,0 +1,55 @@
+{
+  "domain": "crypto",
+  "category": "primitives",
+  "benchmark_reference": "FIPS 180-4 / RFC 2104 (HMAC) / RFC 4648 (Base32/Base64)",
+  "concepts": [
+    {
+      "id": "crypto.primitives.fnv_crc32",
+      "canonical_name": "crypto_crc32",
+      "title": "IEEE CRC-32 Checksum & FNV-1a Hash Primitives",
+      "required_functions": [
+        "crc32_bytes",
+        "crc32_hex",
+        "fnv1a_64",
+        "adler32",
+        "verify_checksum"
+      ]
+    },
+    {
+      "id": "crypto.primitives.constant_time",
+      "canonical_name": "crypto_const_eq",
+      "title": "Constant-Time Digest Comparison & Secret Redaction",
+      "required_functions": [
+        "equal_bytes",
+        "equal_text",
+        "zero_pad",
+        "mask_secret",
+        "hex_encode"
+      ]
+    },
+    {
+      "id": "crypto.primitives.base_codec",
+      "canonical_name": "crypto_base_codec",
+      "title": "RFC 4648 Base64url & Base32 Encoder / Decoder",
+      "required_functions": [
+        "encode_b64url",
+        "decode_b64url",
+        "encode_hex",
+        "decode_hex",
+        "is_valid_hex"
+      ]
+    },
+    {
+      "id": "crypto.primitives.totp_hotp",
+      "canonical_name": "crypto_otp_frame",
+      "title": "RFC 4226 / 6238 OTP Counter Window & URI Builder",
+      "required_functions": [
+        "counter_steps",
+        "format_code",
+        "verify_window",
+        "otpauth_uri",
+        "parse_period"
+      ]
+    }
+  ]
+}

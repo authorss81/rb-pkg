@@ -1,0 +1,55 @@
+{
+  "domain": "sys",
+  "category": "posix",
+  "benchmark_reference": "POSIX.1-2017 / Rust nix / sysinfo / Python os / subprocess",
+  "concepts": [
+    {
+      "id": "sys.posix.env_path",
+      "canonical_name": "sys_env_path",
+      "title": "POSIX PATH Resolution & Environment Normalization",
+      "required_functions": [
+        "split_path",
+        "join_path",
+        "normalize",
+        "expand_vars",
+        "is_absolute"
+      ]
+    },
+    {
+      "id": "sys.posix.path_walk",
+      "canonical_name": "sys_path_walk",
+      "title": "Deterministic Directory Traversal & Glob Matching",
+      "required_functions": [
+        "glob_match",
+        "walk_entries",
+        "filter_ext",
+        "relative_to",
+        "basename"
+      ]
+    },
+    {
+      "id": "sys.posix.signal_map",
+      "canonical_name": "sys_signal_map",
+      "title": "POSIX Signal & Exit Code Symbolic Registry",
+      "required_functions": [
+        "by_number",
+        "by_name",
+        "exit_reason",
+        "is_fatal",
+        "all_signals"
+      ]
+    },
+    {
+      "id": "sys.posix.perm_mode",
+      "canonical_name": "sys_perm_mode",
+      "title": "Octal & Symbolic Unix File Permission Masks",
+      "required_functions": [
+        "from_octal",
+        "to_octal",
+        "to_symbolic",
+        "has_bit",
+        "apply_umask"
+      ]
+    }
+  ]
+}

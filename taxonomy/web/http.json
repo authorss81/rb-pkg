@@ -1,0 +1,55 @@
+{
+  "domain": "web",
+  "category": "http",
+  "benchmark_reference": "RFC 9110 (HTTP Semantics) / Express Router / WHATWG URL",
+  "concepts": [
+    {
+      "id": "web.http.url_parser",
+      "canonical_name": "web_url_parser",
+      "title": "WHATWG-Style URL & Query String Parser / Builder",
+      "required_functions": [
+        "parse",
+        "encode_query",
+        "decode_query",
+        "resolve",
+        "format"
+      ]
+    },
+    {
+      "id": "web.http.router",
+      "canonical_name": "web_router",
+      "title": "Radix/Pattern HTTP Route Matcher with Path Params",
+      "required_functions": [
+        "new_router",
+        "add_route",
+        "match_route",
+        "split_segments",
+        "method_allowed"
+      ]
+    },
+    {
+      "id": "web.http.mime_types",
+      "canonical_name": "web_mime_types",
+      "title": "IANA Media Type & Extension Lookup Registry",
+      "required_functions": [
+        "from_ext",
+        "ext_for",
+        "parse_header",
+        "is_text",
+        "charset"
+      ]
+    },
+    {
+      "id": "web.http.html_escape",
+      "canonical_name": "web_html_escape",
+      "title": "HTML5 Entity Escaping & Template Safe Interpolation",
+      "required_functions": [
+        "escape_html",
+        "unescape_html",
+        "escape_attr",
+        "render_tag",
+        "strip_tags"
+      ]
+    }
+  ]
+}

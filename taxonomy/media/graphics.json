@@ -1,0 +1,55 @@
+{
+  "domain": "media",
+  "category": "graphics",
+  "benchmark_reference": "W3C SVG 1.1 / CSS Color 4 / PCM Waveforms",
+  "concepts": [
+    {
+      "id": "media.graphics.color_space",
+      "canonical_name": "media_color_space",
+      "title": "RGB / HSL / Hex Color Conversions & Contrast Ratio (WCAG)",
+      "required_functions": [
+        "rgb",
+        "to_hex",
+        "from_hex",
+        "relative_luminance",
+        "contrast_ratio"
+      ]
+    },
+    {
+      "id": "media.graphics.svg_builder",
+      "canonical_name": "media_svg_builder",
+      "title": "Pure-Redblue W3C SVG Scene & Shape Serializer",
+      "required_functions": [
+        "new_canvas",
+        "rect",
+        "circle",
+        "line",
+        "to_svg"
+      ]
+    },
+    {
+      "id": "media.graphics.ppm_raster",
+      "canonical_name": "media_ppm_raster",
+      "title": "In-Memory 2D Pixel Framebuffer & Plain PPM P3 Exporter",
+      "required_functions": [
+        "new_buffer",
+        "set_pixel",
+        "fill_rect",
+        "draw_line",
+        "to_ppm"
+      ]
+    },
+    {
+      "id": "media.graphics.pcm_wave",
+      "canonical_name": "media_pcm_wave",
+      "title": "Sine, Square & Triangle PCM Audio Sample Generator",
+      "required_functions": [
+        "sine_wave",
+        "square_wave",
+        "clamp_sample",
+        "mix_tracks",
+        "rms_level"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "domain": "net",
+  "category": "protocols",
+  "benchmark_reference": "RFC 791 (IPv4) / RFC 4291 (IPv6) / RFC 1035 (DNS)",
+  "concepts": [
+    {
+      "id": "net.protocols.ipv4_cidr",
+      "canonical_name": "net_ipv4_cidr",
+      "title": "IPv4 Address Parsing & CIDR Subnet Mask Arithmetic",
+      "required_functions": [
+        "parse_ip",
+        "parse_cidr",
+        "contains",
+        "network_addr",
+        "broadcast_addr"
+      ]
+    },
+    {
+      "id": "net.protocols.dns_packet",
+      "canonical_name": "net_dns_packet",
+      "title": "RFC 1035 DNS Name Label Encoder & Wire Codec",
+      "required_functions": [
+        "encode_qname",
+        "decode_qname",
+        "build_header",
+        "record_type_name",
+        "validate_domain"
+      ]
+    },
+    {
+      "id": "net.protocols.resp_codec",
+      "canonical_name": "net_resp_codec",
+      "title": "Redis RESP2 Wire Protocol Frame Parser & Encoder",
+      "required_functions": [
+        "encode_array",
+        "encode_bulk",
+        "encode_simple",
+        "parse_frame",
+        "is_error"
+      ]
+    },
+    {
+      "id": "net.protocols.mac_addr",
+      "canonical_name": "net_mac_addr",
+      "title": "IEEE 802 MAC Address Parser, EUI-64 & Unicast Check",
+      "required_functions": [
+        "parse_mac",
+        "format_colon",
+        "format_dash",
+        "is_multicast",
+        "oui_prefix"
+      ]
+    }
+  ]
+}

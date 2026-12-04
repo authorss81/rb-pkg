@@ -1,0 +1,55 @@
+{
+  "domain": "data",
+  "category": "formats",
+  "benchmark_reference": "RFC 8259 (JSON) / RFC 4180 (CSV) / Lodash / Polars",
+  "concepts": [
+    {
+      "id": "data.formats.ini_toml",
+      "canonical_name": "data_ini_config",
+      "title": "Sectioned INI / TOML-Subset Config Parser & Serializer",
+      "required_functions": [
+        "parse_ini",
+        "get_key",
+        "set_key",
+        "sections",
+        "stringify"
+      ]
+    },
+    {
+      "id": "data.formats.csv_table",
+      "canonical_name": "data_csv_table",
+      "title": "RFC 4180 Header-Indexed CSV Filter & Aggregation",
+      "required_functions": [
+        "from_rows",
+        "select_col",
+        "filter_eq",
+        "group_count",
+        "to_csv"
+      ]
+    },
+    {
+      "id": "data.formats.lru_cache",
+      "canonical_name": "data_lru_cache",
+      "title": "Bounded Deterministic LRU Cache Engine",
+      "required_functions": [
+        "new_cache",
+        "get",
+        "put",
+        "evict",
+        "size"
+      ]
+    },
+    {
+      "id": "data.formats.json_schema",
+      "canonical_name": "data_json_validator",
+      "title": "Lightweight Record Schema & Type Constraint Validator",
+      "required_functions": [
+        "define_rule",
+        "validate",
+        "missing_fields",
+        "check_range",
+        "format_errors"
+      ]
+    }
+  ]
+}

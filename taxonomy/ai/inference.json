@@ -1,0 +1,55 @@
+{
+  "domain": "ai",
+  "category": "inference",
+  "benchmark_reference": "Tiktoken BPE / FAISS Flat Index / PyTorch Tensor Ops",
+  "concepts": [
+    {
+      "id": "ai.inference.vector_sim",
+      "canonical_name": "ai_vector_sim",
+      "title": "Cosine Similarity, Euclidean Distance & Top-K Flat Search",
+      "required_functions": [
+        "cosine_sim",
+        "l2_distance",
+        "dot_product",
+        "normalize_vec",
+        "top_k"
+      ]
+    },
+    {
+      "id": "ai.inference.prompt_tmpl",
+      "canonical_name": "ai_prompt_tmpl",
+      "title": "Structured LLM Prompt Template & Token Budget Estimator",
+      "required_functions": [
+        "render",
+        "estimate_tokens",
+        "truncate_budget",
+        "format_chat",
+        "extract_vars"
+      ]
+    },
+    {
+      "id": "ai.inference.bm25_rank",
+      "canonical_name": "ai_bm25_rank",
+      "title": "Pure-Redblue TF-IDF / BM25 Lexical Retrieval Scorer",
+      "required_functions": [
+        "tokenize",
+        "term_freq",
+        "idf",
+        "score_doc",
+        "rank_corpus"
+      ]
+    },
+    {
+      "id": "ai.inference.activations",
+      "canonical_name": "ai_activations",
+      "title": "Neural Activation Functions (ReLU, Sigmoid, Tanh, Softmax)",
+      "required_functions": [
+        "relu",
+        "leaky_relu",
+        "sigmoid",
+        "softmax",
+        "argmax"
+      ]
+    }
+  ]
+}

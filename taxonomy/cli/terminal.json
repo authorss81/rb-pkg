@@ -1,0 +1,55 @@
+{
+  "domain": "cli",
+  "category": "terminal",
+  "benchmark_reference": "Clap / Argparse / Chalk / Colorette / Lipgloss / Rich",
+  "concepts": [
+    {
+      "id": "cli.terminal.ansi_style",
+      "canonical_name": "cli_ansi_style",
+      "title": "ANSI Color, Bold/Dim Styling & Escape Sequence Stripper",
+      "required_functions": [
+        "bold",
+        "colorize",
+        "fg_rgb",
+        "strip_ansi",
+        "visible_len"
+      ]
+    },
+    {
+      "id": "cli.terminal.arg_parser",
+      "canonical_name": "cli_arg_parser",
+      "title": "POSIX Flag, Long Option & Subcommand CLI Parser",
+      "required_functions": [
+        "new_spec",
+        "add_flag",
+        "add_option",
+        "parse_args",
+        "format_help"
+      ]
+    },
+    {
+      "id": "cli.terminal.box_table",
+      "canonical_name": "cli_box_table",
+      "title": "Unicode Box-Drawing Frame & Aligned Column Table Renderer",
+      "required_functions": [
+        "render_box",
+        "render_table",
+        "pad_cell",
+        "align_right",
+        "divider"
+      ]
+    },
+    {
+      "id": "cli.terminal.progress_bar",
+      "canonical_name": "cli_progress_bar",
+      "title": "Deterministic Progress Bar, Percentage & Spinner Formatter",
+      "required_functions": [
+        "render_bar",
+        "format_percent",
+        "spinner_frame",
+        "eta_label",
+        "clamp_ratio"
+      ]
+    }
+  ]
+}
