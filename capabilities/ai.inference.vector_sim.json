@@ -1,0 +1,8 @@
+{
+  "concept_id": "ai.inference.vector_sim",
+  "owner": "authorss81",
+  "primary_package": "ai_vector_sim",
+  "description": "Cosine Similarity, Euclidean Distance & Top-K Flat Search",
+  "registered_at_epoch": 1796404696,
+  "registered_at_utc": "2026-12-04T17:18:16Z"
+}
