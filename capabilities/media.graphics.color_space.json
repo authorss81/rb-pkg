@@ -1,0 +1,8 @@
+{
+  "concept_id": "media.graphics.color_space",
+  "owner": "authorss81",
+  "primary_package": "media_color_space",
+  "description": "RGB / HSL / Hex Color Conversions & Contrast Ratio (WCAG)",
+  "registered_at_epoch": 1796403396,
+  "registered_at_utc": "2026-12-04T16:56:36Z"
+}
