@@ -1,0 +1,8 @@
+{
+  "concept_id": "math.linear_algebra.vector3d",
+  "owner": "authorss81",
+  "primary_package": "vector3d",
+  "description": "3D Spatial Vector Math (dot, cross, magnitude, normalize)",
+  "registered_at_epoch": 1796403390,
+  "registered_at_utc": "2026-12-04T16:56:30Z"
+}
