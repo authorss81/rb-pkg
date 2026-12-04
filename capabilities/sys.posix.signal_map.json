@@ -1,0 +1,8 @@
+{
+  "concept_id": "sys.posix.signal_map",
+  "owner": "authorss81",
+  "primary_package": "sys_signal_map",
+  "description": "POSIX Signal & Exit Code Symbolic Registry",
+  "registered_at_epoch": 1796402288,
+  "registered_at_utc": "2026-12-04T16:38:08Z"
+}
