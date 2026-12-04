@@ -1,0 +1,8 @@
+{
+  "concept_id": "web.http.mime_types",
+  "owner": "authorss81",
+  "primary_package": "web_mime_types",
+  "description": "IANA Media Type & Extension Lookup Registry",
+  "registered_at_epoch": 1796402355,
+  "registered_at_utc": "2026-12-04T16:39:15Z"
+}
