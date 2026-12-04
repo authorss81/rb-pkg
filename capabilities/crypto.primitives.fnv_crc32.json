@@ -1,0 +1,8 @@
+{
+  "concept_id": "crypto.primitives.fnv_crc32",
+  "owner": "authorss81",
+  "primary_package": "crypto_crc32",
+  "description": "IEEE CRC-32 Checksum & FNV-1a Hash Primitives",
+  "registered_at_epoch": 1796403764,
+  "registered_at_utc": "2026-12-04T17:02:44Z"
+}
