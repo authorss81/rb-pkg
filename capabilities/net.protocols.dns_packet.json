@@ -1,0 +1,8 @@
+{
+  "concept_id": "net.protocols.dns_packet",
+  "owner": "authorss81",
+  "primary_package": "net_dns_packet",
+  "description": "RFC 1035 DNS Name Label Encoder & Wire Codec",
+  "registered_at_epoch": 1796402277,
+  "registered_at_utc": "2026-12-04T16:37:57Z"
+}
