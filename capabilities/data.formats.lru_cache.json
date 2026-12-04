@@ -1,0 +1,8 @@
+{
+  "concept_id": "data.formats.lru_cache",
+  "owner": "authorss81",
+  "primary_package": "data_lru_cache",
+  "description": "Bounded Deterministic LRU Cache Engine",
+  "registered_at_epoch": 1796402133,
+  "registered_at_utc": "2026-12-04T16:35:33Z"
+}
