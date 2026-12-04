@@ -1,0 +1,8 @@
+{
+  "concept_id": "ai.inference.prompt_tmpl",
+  "owner": "authorss81",
+  "primary_package": "ai_prompt_tmpl",
+  "description": "Structured LLM Prompt Template & Token Budget Estimator",
+  "registered_at_epoch": 1796403671,
+  "registered_at_utc": "2026-12-04T17:01:11Z"
+}
