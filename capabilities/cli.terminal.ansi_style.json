@@ -1,0 +1,8 @@
+{
+  "concept_id": "cli.terminal.ansi_style",
+  "owner": "authorss81",
+  "primary_package": "cli_ansi_style",
+  "description": "ANSI Color, Bold/Dim Styling & Escape Sequence Stripper",
+  "registered_at_epoch": 1796406007,
+  "registered_at_utc": "2026-12-04T17:40:07Z"
+}
