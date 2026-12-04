@@ -1,0 +1,8 @@
+{
+  "concept_id": "net.protocols.resp_codec",
+  "owner": "authorss81",
+  "primary_package": "net_resp_codec",
+  "description": "Redis RESP2 Wire Protocol Frame Parser & Encoder",
+  "registered_at_epoch": 1796402367,
+  "registered_at_utc": "2026-12-04T16:39:27Z"
+}
