@@ -1,0 +1,8 @@
+{
+  "concept_id": "net_net_dns_name",
+  "owner": "authorss81",
+  "primary_package": "net_dns_name",
+  "description": "DNS Name Validation & IDNA Punycode Conversion",
+  "registered_at_epoch": 1796469622,
+  "registered_at_utc": "2026-12-05T11:20:22Z"
+}
