@@ -45,6 +45,17 @@
         "hamming",
         "normalized_distance"
       ]
+    },
+    {
+      "id": "ai_ai_tiktoken",
+      "canonical_name": "ai_tiktoken",
+      "title": "BPE Tokenizer",
+      "required_functions": [
+        "encode_bpe",
+        "decode_bpe",
+        "count_tokens",
+        "split_pattern"
+      ]
     }
   ]
 }

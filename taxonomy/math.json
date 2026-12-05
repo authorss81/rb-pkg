@@ -47,6 +47,29 @@
         "sieve_primes",
         "gcd"
       ]
+    },
+    {
+      "id": "math_math_rational",
+      "canonical_name": "math_rational",
+      "title": "Rational Arithmetic",
+      "required_functions": [
+        "gcd",
+        "lcm",
+        "rational_add",
+        "rational_reduce",
+        "rational_compare"
+      ]
+    },
+    {
+      "id": "math_math_fft",
+      "canonical_name": "math_fft",
+      "title": "Fast Fourier Transform",
+      "required_functions": [
+        "fft",
+        "ifft",
+        "fft_shift",
+        "magnitude_spectrum"
+      ]
     }
   ]
 }

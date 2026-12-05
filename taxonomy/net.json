@@ -46,6 +46,17 @@
         "normalize_name",
         "is_valid_name"
       ]
+    },
+    {
+      "id": "net_net_uri_parse",
+      "canonical_name": "net_uri_parse",
+      "title": "URI Parsing",
+      "required_functions": [
+        "parse_uri",
+        "normalize_uri",
+        "join_uri",
+        "query_pairs"
+      ]
     }
   ]
 }

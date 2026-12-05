@@ -32,6 +32,17 @@
         "decode_svarint",
         "varint_size"
       ]
+    },
+    {
+      "id": "data_data_toml_parse",
+      "canonical_name": "data_toml_parse",
+      "title": "TOML Parsing",
+      "required_functions": [
+        "parse_toml",
+        "toml_get",
+        "toml_stringify",
+        "toml_table_keys"
+      ]
     }
   ]
 }

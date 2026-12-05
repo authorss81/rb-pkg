@@ -23,6 +23,28 @@
         "rgb_to_hex",
         "relative_luminance"
       ]
+    },
+    {
+      "id": "media_media_image_resize",
+      "canonical_name": "media_image_resize",
+      "title": "Image Resizing",
+      "required_functions": [
+        "resize_bilinear",
+        "resize_nearest",
+        "crop_image",
+        "rotate_image"
+      ]
+    },
+    {
+      "id": "media_media_audio_resample",
+      "canonical_name": "media_audio_resample",
+      "title": "Audio Resampling",
+      "required_functions": [
+        "resample_linear",
+        "resample_sinc",
+        "convert_channels",
+        "audio_duration"
+      ]
     }
   ]
 }

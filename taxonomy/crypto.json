@@ -10,6 +10,28 @@
         "sha256_hex",
         "sha256_update"
       ]
+    },
+    {
+      "id": "crypto_crypto_aes_gcm",
+      "canonical_name": "crypto_aes_gcm",
+      "title": "AES-GCM Encryption",
+      "required_functions": [
+        "aes_gcm_encrypt",
+        "aes_gcm_decrypt",
+        "aes_gcm_seal",
+        "aes_gcm_open"
+      ]
+    },
+    {
+      "id": "crypto_crypto_hkdf",
+      "canonical_name": "crypto_hkdf",
+      "title": "HKDF Key Derivation",
+      "required_functions": [
+        "hkdf_extract",
+        "hkdf_expand",
+        "hkdf_derive",
+        "hkdf_sha256"
+      ]
     }
   ]
 }

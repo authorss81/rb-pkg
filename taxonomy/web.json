@@ -45,6 +45,17 @@
         "decode_component",
         "merge_params"
       ]
+    },
+    {
+      "id": "web_web_cookie_parse",
+      "canonical_name": "web_cookie_parse",
+      "title": "HTTP Cookie Parsing",
+      "required_functions": [
+        "parse_cookie_header",
+        "serialize_cookie",
+        "parse_set_cookie",
+        "cookie_attributes"
+      ]
     }
   ]
 }

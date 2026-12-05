@@ -23,6 +23,17 @@
         "style_bold",
         "supports_color"
       ]
+    },
+    {
+      "id": "cli_cli_shell_words",
+      "canonical_name": "cli_shell_words",
+      "title": "Shell Word Parsing",
+      "required_functions": [
+        "split_command",
+        "join_command",
+        "quote_arg",
+        "unquote_arg"
+      ]
     }
   ]
 }
