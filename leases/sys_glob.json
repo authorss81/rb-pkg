@@ -1,9 +1,0 @@
-{
-  "name": "sys_glob",
-  "raw_name": "sys_glob",
-  "owner": "authorss81",
-  "worker_id": "worker-2",
-  "leased_at_epoch": 1796447520,
-  "leased_at": "2026-12-05T05:12:00Z",
-  "status": "reserved"
-}

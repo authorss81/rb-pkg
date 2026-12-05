@@ -1,0 +1,8 @@
+{
+  "concept_id": "sys_sys_glob",
+  "owner": "authorss81",
+  "primary_package": "sys_glob",
+  "description": "Glob pattern matcher",
+  "registered_at_epoch": 1796448296,
+  "registered_at_utc": "2026-12-05T05:24:56Z"
+}
