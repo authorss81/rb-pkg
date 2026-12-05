@@ -1,0 +1,8 @@
+{
+  "concept_id": "web_web_query_string",
+  "owner": "authorss81",
+  "primary_package": "web_query_string",
+  "description": "URL Query String Parsing & Encoding",
+  "registered_at_epoch": 1796469716,
+  "registered_at_utc": "2026-12-05T11:21:56Z"
+}
