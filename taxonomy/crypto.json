@@ -32,6 +32,17 @@
         "hkdf_derive",
         "hkdf_sha256"
       ]
+    },
+    {
+      "id": "crypto_crypto_crc32_checksum",
+      "canonical_name": "crypto_crc32_checksum",
+      "title": "CRC32 Checksum",
+      "required_functions": [
+        "crc32_checksum",
+        "crc32_update",
+        "crc32_hex",
+        "crc32_verify"
+      ]
     }
   ]
 }

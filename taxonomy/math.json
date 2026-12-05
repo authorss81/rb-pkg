@@ -70,6 +70,39 @@
         "fft_shift",
         "magnitude_spectrum"
       ]
+    },
+    {
+      "id": "math_math_prime_sieve",
+      "canonical_name": "math_prime_sieve",
+      "title": "Prime Number Sieve",
+      "required_functions": [
+        "prime_sieve",
+        "is_prime",
+        "nth_prime",
+        "prime_factors"
+      ]
+    },
+    {
+      "id": "math_math_num_integer",
+      "canonical_name": "math_num_integer",
+      "title": "Integer number theory",
+      "required_functions": [
+        "gcd",
+        "lcm",
+        "extended_gcd",
+        "mod_inverse"
+      ]
+    },
+    {
+      "id": "math_math_linear_regression",
+      "canonical_name": "math_linear_regression",
+      "title": "Linear regression fit",
+      "required_functions": [
+        "fit_linear",
+        "predict",
+        "r_squared",
+        "slope_intercept"
+      ]
     }
   ]
 }

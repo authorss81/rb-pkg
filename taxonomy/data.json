@@ -43,6 +43,17 @@
         "toml_stringify",
         "toml_table_keys"
       ]
+    },
+    {
+      "id": "data_data_uuid_parse",
+      "canonical_name": "data_uuid_parse",
+      "title": "UUID Parsing and Formatting",
+      "required_functions": [
+        "uuid_parse",
+        "uuid_format",
+        "uuid_version",
+        "uuid_is_nil"
+      ]
     }
   ]
 }

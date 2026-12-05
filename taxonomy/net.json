@@ -57,6 +57,28 @@
         "join_uri",
         "query_pairs"
       ]
+    },
+    {
+      "id": "net_net_hostname_validate",
+      "canonical_name": "net_hostname_validate",
+      "title": "Hostname Validation",
+      "required_functions": [
+        "hostname_normalize",
+        "hostname_is_valid",
+        "hostname_split_labels",
+        "hostname_to_ascii"
+      ]
+    },
+    {
+      "id": "net_net_email_validate",
+      "canonical_name": "net_email_validate",
+      "title": "Email address validator",
+      "required_functions": [
+        "is_email",
+        "normalize_email",
+        "split_email",
+        "local_part_valid"
+      ]
     }
   ]
 }

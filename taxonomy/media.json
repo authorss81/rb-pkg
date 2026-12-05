@@ -45,6 +45,17 @@
         "convert_channels",
         "audio_duration"
       ]
+    },
+    {
+      "id": "media_media_qr_encode",
+      "canonical_name": "media_qr_encode",
+      "title": "QR code encoder",
+      "required_functions": [
+        "qr_encode",
+        "qr_matrix",
+        "qr_version",
+        "qr_mask"
+      ]
     }
   ]
 }

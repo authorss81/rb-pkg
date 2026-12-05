@@ -56,6 +56,28 @@
         "count_tokens",
         "split_pattern"
       ]
+    },
+    {
+      "id": "ai_ai_cosine_similarity",
+      "canonical_name": "ai_cosine_similarity",
+      "title": "Vector Cosine Similarity",
+      "required_functions": [
+        "dot_product",
+        "vector_norm",
+        "normalize_vector",
+        "cosine_similarity"
+      ]
+    },
+    {
+      "id": "ai_ai_bleu_score",
+      "canonical_name": "ai_bleu_score",
+      "title": "BLEU text metric",
+      "required_functions": [
+        "bleu_score",
+        "modified_precision",
+        "brevity_penalty",
+        "ngram_counts"
+      ]
     }
   ]
 }

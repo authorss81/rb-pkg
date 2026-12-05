@@ -34,6 +34,17 @@
         "quote_arg",
         "unquote_arg"
       ]
+    },
+    {
+      "id": "cli_cli_text_wrap",
+      "canonical_name": "cli_text_wrap",
+      "title": "Terminal text wrapping",
+      "required_functions": [
+        "wrap_text",
+        "wrap_words",
+        "indent_text",
+        "truncate_text"
+      ]
     }
   ]
 }

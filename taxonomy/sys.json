@@ -33,6 +33,38 @@
         "to_bits",
         "compare_sizes"
       ]
+    },
+    {
+      "id": "sys_sys_glob_match",
+      "canonical_name": "sys_glob_match",
+      "title": "Glob Pattern Matching",
+      "required_functions": [
+        "glob_compile",
+        "glob_is_match",
+        "glob_match_list",
+        "glob_escape"
+      ]
+    },
+    {
+      "id": "sys_sys_semver_parse",
+      "canonical_name": "sys_semver_parse",
+      "title": "Semantic Version Parsing",
+      "required_functions": [
+        "semver_parse",
+        "semver_compare",
+        "semver_satisfies",
+        "semver_bump"
+      ]
+    },
+    {
+      "id": "sys_sys_which",
+      "canonical_name": "sys_which",
+      "title": "Executable path resolver",
+      "required_functions": [
+        "which",
+        "is_executable",
+        "find_in_path"
+      ]
     }
   ]
 }
