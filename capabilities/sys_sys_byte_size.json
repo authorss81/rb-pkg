@@ -1,0 +1,8 @@
+{
+  "concept_id": "sys_sys_byte_size",
+  "owner": "authorss81",
+  "primary_package": "sys_byte_size",
+  "description": "Human-Readable Byte Size Parsing & Formatting",
+  "registered_at_epoch": 1796469609,
+  "registered_at_utc": "2026-12-05T11:20:09Z"
+}
