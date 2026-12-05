@@ -1,0 +1,8 @@
+{
+  "concept_id": "net.protocols.mac_addr",
+  "owner": "authorss81",
+  "primary_package": "net_mac_addr",
+  "description": "net_mac_addr Slice 2 Hardening: Edge cases, malformed inputs, spec compliance & stress tests",
+  "registered_at_epoch": 1796509817,
+  "registered_at_utc": "2026-12-05T22:30:17Z"
+}
