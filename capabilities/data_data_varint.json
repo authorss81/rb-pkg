@@ -1,0 +1,8 @@
+{
+  "concept_id": "data_data_varint",
+  "owner": "authorss81",
+  "primary_package": "data_varint",
+  "description": "ZigZag & Unsigned Varint Integer Codec",
+  "registered_at_epoch": 1796469431,
+  "registered_at_utc": "2026-12-05T11:17:11Z"
+}
