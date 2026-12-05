@@ -1,0 +1,9 @@
+{
+  "name": "sys_semver",
+  "raw_name": "sys_semver",
+  "owner": "authorss81",
+  "worker_id": "worker-1",
+  "leased_at_epoch": 1796447522,
+  "leased_at": "2026-12-05T05:12:02Z",
+  "status": "reserved"
+}
