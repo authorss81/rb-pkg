@@ -1,0 +1,16 @@
+{
+  "domain": "cli",
+  "concepts": [
+    {
+      "id": "cli_cli_arg_parse",
+      "canonical_name": "cli_arg_parse",
+      "title": "CLI argument parser",
+      "required_functions": [
+        "parse_argv",
+        "is_flag_token",
+        "get_option_value",
+        "collect_positionals"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "domain": "media",
+  "concepts": [
+    {
+      "id": "media_media_bmp_header",
+      "canonical_name": "media_bmp_header",
+      "title": "BMP header parser",
+      "required_functions": [
+        "parse_bmp_header",
+        "bmp_pixel_offset",
+        "bmp_dimensions",
+        "is_bmp_signature"
+      ]
+    }
+  ]
+}

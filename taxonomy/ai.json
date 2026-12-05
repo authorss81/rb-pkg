@@ -1,0 +1,26 @@
+{
+  "domain": "ai",
+  "concepts": [
+    {
+      "id": "ai_ai_cosine_sim",
+      "canonical_name": "ai_cosine_sim",
+      "title": "Cosine similarity scorer",
+      "required_functions": [
+        "dot_product",
+        "vector_norm",
+        "cosine_similarity",
+        "rank_by_score"
+      ]
+    },
+    {
+      "id": "ai_ai_ngram",
+      "canonical_name": "ai_ngram",
+      "title": "N-gram tokenizer",
+      "required_functions": [
+        "char_ngrams",
+        "word_ngrams",
+        "ngram_frequencies"
+      ]
+    }
+  ]
+}

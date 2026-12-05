@@ -1,0 +1,27 @@
+{
+  "domain": "net",
+  "concepts": [
+    {
+      "id": "net_net_http_status",
+      "canonical_name": "net_http_status",
+      "title": "HTTP status utilities",
+      "required_functions": [
+        "status_reason_phrase",
+        "is_success_status",
+        "is_redirect_status",
+        "is_error_status"
+      ]
+    },
+    {
+      "id": "net_net_ipv4_addr",
+      "canonical_name": "net_ipv4_addr",
+      "title": "IPv4 address utilities",
+      "required_functions": [
+        "parse_ipv4",
+        "ipv4_to_u32",
+        "u32_to_ipv4",
+        "is_private_ipv4"
+      ]
+    }
+  ]
+}

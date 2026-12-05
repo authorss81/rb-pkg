@@ -1,0 +1,26 @@
+{
+  "domain": "sys",
+  "concepts": [
+    {
+      "id": "sys_sys_semver",
+      "canonical_name": "sys_semver",
+      "title": "Semantic version parser",
+      "required_functions": [
+        "parse_semver",
+        "compare_semver",
+        "is_semver_compatible",
+        "bump_semver"
+      ]
+    },
+    {
+      "id": "sys_sys_glob",
+      "canonical_name": "sys_glob",
+      "title": "Glob pattern matcher",
+      "required_functions": [
+        "glob_match",
+        "glob_to_regex",
+        "is_glob_pattern"
+      ]
+    }
+  ]
+}

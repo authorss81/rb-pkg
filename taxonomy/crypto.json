@@ -1,0 +1,15 @@
+{
+  "domain": "crypto",
+  "concepts": [
+    {
+      "id": "crypto_crypto_sha256",
+      "canonical_name": "crypto_sha256",
+      "title": "SHA-256 digest",
+      "required_functions": [
+        "sha256_digest",
+        "sha256_hex",
+        "sha256_update"
+      ]
+    }
+  ]
+}

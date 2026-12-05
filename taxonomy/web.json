@@ -1,0 +1,26 @@
+{
+  "domain": "web",
+  "concepts": [
+    {
+      "id": "web_web_url_parse",
+      "canonical_name": "web_url_parse",
+      "title": "URL parser and codec",
+      "required_functions": [
+        "parse_url",
+        "encode_url_component",
+        "decode_url_component",
+        "build_query_string"
+      ]
+    },
+    {
+      "id": "web_web_cookie",
+      "canonical_name": "web_cookie",
+      "title": "HTTP cookie parser",
+      "required_functions": [
+        "parse_cookie_header",
+        "format_set_cookie",
+        "get_cookie_value"
+      ]
+    }
+  ]
+}

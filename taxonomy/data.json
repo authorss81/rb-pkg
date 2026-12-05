@@ -1,0 +1,25 @@
+{
+  "domain": "data",
+  "concepts": [
+    {
+      "id": "data_data_json_pointer",
+      "canonical_name": "data_json_pointer",
+      "title": "JSON Pointer resolver",
+      "required_functions": [
+        "parse_json_pointer",
+        "resolve_json_pointer",
+        "escape_pointer_token"
+      ]
+    },
+    {
+      "id": "data_data_slug",
+      "canonical_name": "data_slug",
+      "title": "Slug and text normalizer",
+      "required_functions": [
+        "slugify_text",
+        "normalize_whitespace",
+        "strip_diacritics"
+      ]
+    }
+  ]
+}
