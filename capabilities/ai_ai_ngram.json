@@ -1,0 +1,8 @@
+{
+  "concept_id": "ai_ai_ngram",
+  "owner": "authorss81",
+  "primary_package": "ai_ngram",
+  "description": "N-gram tokenizer",
+  "registered_at_epoch": 1796448838,
+  "registered_at_utc": "2026-12-05T05:33:58Z"
+}
