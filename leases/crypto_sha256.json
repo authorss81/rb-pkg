@@ -1,0 +1,9 @@
+{
+  "name": "crypto_sha256",
+  "raw_name": "crypto_sha256",
+  "owner": "authorss81",
+  "worker_id": "worker-4",
+  "leased_at_epoch": 1796448393,
+  "leased_at": "2026-12-05T05:26:33Z",
+  "status": "reserved"
+}
