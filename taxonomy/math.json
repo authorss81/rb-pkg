@@ -23,6 +23,30 @@
         "prime_factors",
         "sieve_primes"
       ]
+    },
+    {
+      "id": "math_math_complex",
+      "canonical_name": "math_complex",
+      "title": "Complex Number Arithmetic & Polar Helpers",
+      "required_functions": [
+        "complex_add",
+        "complex_mul",
+        "complex_div",
+        "complex_abs",
+        "complex_arg"
+      ]
+    },
+    {
+      "id": "math_math_primes",
+      "canonical_name": "math_primes",
+      "title": "Primality Testing, Sieve & Factorization",
+      "required_functions": [
+        "is_prime",
+        "nth_prime",
+        "prime_factors",
+        "sieve_primes",
+        "gcd"
+      ]
     }
   ]
 }

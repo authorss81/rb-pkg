@@ -21,6 +21,30 @@
         "format_set_cookie",
         "get_cookie_value"
       ]
+    },
+    {
+      "id": "web_web_mime_type",
+      "canonical_name": "web_mime_type",
+      "title": "MIME Type Lookup & Extension Resolution",
+      "required_functions": [
+        "lookup_type",
+        "extensions_for",
+        "charset_for",
+        "is_text",
+        "normalize_type"
+      ]
+    },
+    {
+      "id": "web_web_query_string",
+      "canonical_name": "web_query_string",
+      "title": "URL Query String Parsing & Encoding",
+      "required_functions": [
+        "parse_query",
+        "build_query",
+        "encode_component",
+        "decode_component",
+        "merge_params"
+      ]
     }
   ]
 }

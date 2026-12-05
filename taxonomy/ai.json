@@ -21,6 +21,30 @@
         "word_ngrams",
         "ngram_frequencies"
       ]
+    },
+    {
+      "id": "ai_ai_kmeans",
+      "canonical_name": "ai_kmeans",
+      "title": "K-Means Clustering & Centroid Assignment",
+      "required_functions": [
+        "kmeans_fit",
+        "assign_cluster",
+        "euclidean_dist",
+        "compute_centroids",
+        "inertia"
+      ]
+    },
+    {
+      "id": "ai_ai_edit_distance",
+      "canonical_name": "ai_edit_distance",
+      "title": "String Distance Metrics for Fuzzy Search",
+      "required_functions": [
+        "levenshtein",
+        "damerau_levenshtein",
+        "jaro_winkler",
+        "hamming",
+        "normalized_distance"
+      ]
     }
   ]
 }

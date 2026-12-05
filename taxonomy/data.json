@@ -20,6 +20,18 @@
         "normalize_whitespace",
         "strip_diacritics"
       ]
+    },
+    {
+      "id": "data_data_varint",
+      "canonical_name": "data_varint",
+      "title": "ZigZag & Unsigned Varint Integer Codec",
+      "required_functions": [
+        "encode_uvarint",
+        "decode_uvarint",
+        "encode_svarint",
+        "decode_svarint",
+        "varint_size"
+      ]
     }
   ]
 }

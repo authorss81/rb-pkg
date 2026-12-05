@@ -11,6 +11,18 @@
         "get_option_value",
         "collect_positionals"
       ]
+    },
+    {
+      "id": "cli_cli_ansi_color",
+      "canonical_name": "cli_ansi_color",
+      "title": "ANSI Terminal Color Styling & Stripping",
+      "required_functions": [
+        "colorize",
+        "strip_ansi",
+        "hex_to_ansi",
+        "style_bold",
+        "supports_color"
+      ]
     }
   ]
 }

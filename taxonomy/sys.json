@@ -21,6 +21,18 @@
         "glob_to_regex",
         "is_glob_pattern"
       ]
+    },
+    {
+      "id": "sys_sys_byte_size",
+      "canonical_name": "sys_byte_size",
+      "title": "Human-Readable Byte Size Parsing & Formatting",
+      "required_functions": [
+        "parse_size",
+        "format_size",
+        "to_bytes",
+        "to_bits",
+        "compare_sizes"
+      ]
     }
   ]
 }

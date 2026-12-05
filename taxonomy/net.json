@@ -22,6 +22,30 @@
         "u32_to_ipv4",
         "is_private_ipv4"
       ]
+    },
+    {
+      "id": "net_net_ipv6_addr",
+      "canonical_name": "net_ipv6_addr",
+      "title": "IPv6 Address Parsing, Formatting & Compression",
+      "required_functions": [
+        "parse_ipv6",
+        "format_ipv6",
+        "compress_ipv6",
+        "is_loopback",
+        "is_link_local"
+      ]
+    },
+    {
+      "id": "net_net_dns_name",
+      "canonical_name": "net_dns_name",
+      "title": "DNS Name Validation & IDNA Punycode Conversion",
+      "required_functions": [
+        "validate_label",
+        "to_ascii",
+        "to_unicode",
+        "normalize_name",
+        "is_valid_name"
+      ]
     }
   ]
 }
