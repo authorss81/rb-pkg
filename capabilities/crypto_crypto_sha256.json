@@ -1,0 +1,8 @@
+{
+  "concept_id": "crypto_crypto_sha256",
+  "owner": "authorss81",
+  "primary_package": "crypto_sha256",
+  "description": "SHA-256 digest",
+  "registered_at_epoch": 1796448857,
+  "registered_at_utc": "2026-12-05T05:34:17Z"
+}
