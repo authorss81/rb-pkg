@@ -1,0 +1,8 @@
+{
+  "concept_id": "sys_sys_semver",
+  "owner": "authorss81",
+  "primary_package": "sys_semver",
+  "description": "Semantic version parser",
+  "registered_at_epoch": 1796448202,
+  "registered_at_utc": "2026-12-05T05:23:22Z"
+}
