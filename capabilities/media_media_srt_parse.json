@@ -1,0 +1,8 @@
+{
+  "concept_id": "media_media_srt_parse",
+  "owner": "authorss81",
+  "primary_package": "media_srt_parse",
+  "description": "SubRip subtitle parser",
+  "registered_at_epoch": 1796568598,
+  "registered_at_utc": "2026-12-06T14:49:58Z"
+}
