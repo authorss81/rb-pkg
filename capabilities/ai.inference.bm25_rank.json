@@ -1,0 +1,8 @@
+{
+  "concept_id": "ai.inference.bm25_rank",
+  "owner": "authorss81",
+  "primary_package": "ai_bm25_rank",
+  "description": "Pure-Redblue TF-IDF / BM25 Lexical Retrieval Scorer",
+  "registered_at_epoch": 1796526669,
+  "registered_at_utc": "2026-12-06T03:11:09Z"
+}
