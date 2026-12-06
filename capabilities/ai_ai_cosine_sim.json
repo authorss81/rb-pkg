@@ -1,0 +1,8 @@
+{
+  "concept_id": "ai_ai_cosine_sim",
+  "owner": "authorss81",
+  "primary_package": "ai_cosine_sim",
+  "description": "Cosine similarity scorer",
+  "registered_at_epoch": 1796558658,
+  "registered_at_utc": "2026-12-06T12:04:18Z"
+}
