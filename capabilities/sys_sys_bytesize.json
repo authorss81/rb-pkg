@@ -1,0 +1,8 @@
+{
+  "concept_id": "sys_sys_bytesize",
+  "owner": "authorss81",
+  "primary_package": "sys_bytesize",
+  "description": "Human-readable byte sizes",
+  "registered_at_epoch": 1796558816,
+  "registered_at_utc": "2026-12-06T12:06:56Z"
+}
