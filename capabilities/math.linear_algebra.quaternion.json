@@ -1,0 +1,8 @@
+{
+  "concept_id": "math.linear_algebra.quaternion",
+  "owner": "authorss81",
+  "primary_package": "quaternion",
+  "description": "Hamiltonian Quaternions & Normalized Rotations",
+  "registered_at_epoch": 1796525909,
+  "registered_at_utc": "2026-12-06T02:58:29Z"
+}
