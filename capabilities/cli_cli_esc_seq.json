@@ -1,0 +1,8 @@
+{
+  "concept_id": "cli_cli_esc_seq",
+  "owner": "authorss81",
+  "primary_package": "cli_esc_seq",
+  "description": "ANSI escape sequence tools",
+  "registered_at_epoch": 1796568820,
+  "registered_at_utc": "2026-12-06T14:53:40Z"
+}
