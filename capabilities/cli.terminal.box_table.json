@@ -1,0 +1,8 @@
+{
+  "concept_id": "cli.terminal.box_table",
+  "owner": "authorss81",
+  "primary_package": "cli_box_table",
+  "description": "Unicode Box-Drawing Frame & Aligned Column Table Renderer",
+  "registered_at_epoch": 1796534942,
+  "registered_at_utc": "2026-12-06T05:29:02Z"
+}
