@@ -1,0 +1,8 @@
+{
+  "concept_id": "ai.inference.activations",
+  "owner": "authorss81",
+  "primary_package": "ai_activations",
+  "description": "Neural Activation Functions (ReLU, Sigmoid, Tanh, Softmax)",
+  "registered_at_epoch": 1796525436,
+  "registered_at_utc": "2026-12-06T02:50:36Z"
+}
