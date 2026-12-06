@@ -1,0 +1,8 @@
+{
+  "concept_id": "sys_sys_cron_parse",
+  "owner": "authorss81",
+  "primary_package": "sys_cron_parse",
+  "description": "Cron expression parser",
+  "registered_at_epoch": 1796577148,
+  "registered_at_utc": "2026-12-06T17:12:28Z"
+}
