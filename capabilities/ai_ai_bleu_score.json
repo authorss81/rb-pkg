@@ -1,0 +1,8 @@
+{
+  "concept_id": "ai_ai_bleu_score",
+  "owner": "authorss81",
+  "primary_package": "ai_bleu_score",
+  "description": "BLEU text metric",
+  "registered_at_epoch": 1796534238,
+  "registered_at_utc": "2026-12-06T05:17:18Z"
+}
