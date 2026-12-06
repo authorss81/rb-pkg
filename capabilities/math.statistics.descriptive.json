@@ -1,0 +1,8 @@
+{
+  "concept_id": "math.statistics.descriptive",
+  "owner": "authorss81",
+  "primary_package": "stats_descriptive",
+  "description": "Descriptive Statistics: Mean, Variance, Stddev & Quantiles",
+  "registered_at_epoch": 1796541590,
+  "registered_at_utc": "2026-12-06T07:19:50Z"
+}
