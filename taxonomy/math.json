@@ -103,6 +103,28 @@
         "r_squared",
         "slope_intercept"
       ]
+    },
+    {
+      "id": "math_math_decimal",
+      "canonical_name": "math_decimal",
+      "title": "Fixed-point decimal arithmetic",
+      "required_functions": [
+        "parse_decimal",
+        "add_decimal",
+        "mul_decimal",
+        "format_decimal"
+      ]
+    },
+    {
+      "id": "math_math_geo_distance",
+      "canonical_name": "math_geo_distance",
+      "title": "Geographic distance calculations",
+      "required_functions": [
+        "haversine_distance",
+        "vincenty_distance",
+        "initial_bearing",
+        "destination_point"
+      ]
     }
   ]
 }

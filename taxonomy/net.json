@@ -79,6 +79,17 @@
         "split_email",
         "local_part_valid"
       ]
+    },
+    {
+      "id": "net_net_idna_label",
+      "canonical_name": "net_idna_label",
+      "title": "IDNA hostname labels",
+      "required_functions": [
+        "validate_label",
+        "to_ascii",
+        "to_unicode",
+        "normalize_label"
+      ]
     }
   ]
 }

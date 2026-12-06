@@ -65,6 +65,28 @@
         "is_executable",
         "find_in_path"
       ]
+    },
+    {
+      "id": "sys_sys_bytesize",
+      "canonical_name": "sys_bytesize",
+      "title": "Human-readable byte sizes",
+      "required_functions": [
+        "parse_size",
+        "format_size",
+        "parse_duration",
+        "format_duration"
+      ]
+    },
+    {
+      "id": "sys_sys_cron_parse",
+      "canonical_name": "sys_cron_parse",
+      "title": "Cron expression parser",
+      "required_functions": [
+        "parse_cron",
+        "validate_cron",
+        "next_after",
+        "matches_time"
+      ]
     }
   ]
 }

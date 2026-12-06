@@ -56,6 +56,28 @@
         "qr_version",
         "qr_mask"
       ]
+    },
+    {
+      "id": "media_media_png_chunk",
+      "canonical_name": "media_png_chunk",
+      "title": "PNG chunk reader",
+      "required_functions": [
+        "parse_png_header",
+        "decode_png_chunk",
+        "read_png_chunks",
+        "chunk_type"
+      ]
+    },
+    {
+      "id": "media_media_srt_parse",
+      "canonical_name": "media_srt_parse",
+      "title": "SubRip subtitle parser",
+      "required_functions": [
+        "parse_srt",
+        "format_srt",
+        "shift_timing",
+        "merge_cues"
+      ]
     }
   ]
 }

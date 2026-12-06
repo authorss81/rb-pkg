@@ -43,6 +43,17 @@
         "crc32_hex",
         "crc32_verify"
       ]
+    },
+    {
+      "id": "crypto_crypto_base58",
+      "canonical_name": "crypto_base58",
+      "title": "Base58 and Base58Check",
+      "required_functions": [
+        "base58_encode",
+        "base58_decode",
+        "base58check_encode",
+        "base58check_decode"
+      ]
     }
   ]
 }

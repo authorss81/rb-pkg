@@ -45,6 +45,17 @@
         "indent_text",
         "truncate_text"
       ]
+    },
+    {
+      "id": "cli_cli_esc_seq",
+      "canonical_name": "cli_esc_seq",
+      "title": "ANSI escape sequence tools",
+      "required_functions": [
+        "strip_ansi",
+        "has_ansi",
+        "split_ansi",
+        "ansi_length"
+      ]
     }
   ]
 }

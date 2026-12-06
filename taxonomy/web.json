@@ -89,6 +89,28 @@
         "os_name",
         "device_type"
       ]
+    },
+    {
+      "id": "web_web_html_sanitize",
+      "canonical_name": "web_html_sanitize",
+      "title": "HTML sanitizer",
+      "required_functions": [
+        "sanitize_html",
+        "strip_tags",
+        "escape_attr",
+        "allow_tag"
+      ]
+    },
+    {
+      "id": "web_web_qs_parse",
+      "canonical_name": "web_qs_parse",
+      "title": "Query string parser",
+      "required_functions": [
+        "parse_qs",
+        "stringify_qs",
+        "parse_nested",
+        "merge_params"
+      ]
     }
   ]
 }
