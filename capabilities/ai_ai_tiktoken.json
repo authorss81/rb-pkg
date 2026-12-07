@@ -2,7 +2,7 @@
   "concept_id": "ai_ai_tiktoken",
   "owner": "authorss81",
   "primary_package": "ai_tiktoken",
-  "description": "BPE Tokenizer",
-  "registered_at_epoch": 1796507848,
-  "registered_at_utc": "2026-12-05T21:57:28Z"
+  "description": "ai_tiktoken Slice 2 Hardening: Edge cases, malformed inputs, spec compliance & stress tests",
+  "registered_at_epoch": 1796652887,
+  "registered_at_utc": "2026-12-07T14:14:47Z"
 }
