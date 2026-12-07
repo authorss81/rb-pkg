@@ -2,7 +2,7 @@
   "concept_id": "net_net_uri_parse",
   "owner": "authorss81",
   "primary_package": "net_uri_parse",
-  "description": "URI Parsing",
-  "registered_at_epoch": 1796481354,
-  "registered_at_utc": "2026-12-05T14:35:54Z"
+  "description": "net_uri_parse Slice 2 Hardening: Edge cases, malformed inputs, spec compliance & stress tests",
+  "registered_at_epoch": 1796644783,
+  "registered_at_utc": "2026-12-07T11:59:43Z"
 }
