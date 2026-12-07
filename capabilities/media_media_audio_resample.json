@@ -2,7 +2,7 @@
   "concept_id": "media_media_audio_resample",
   "owner": "authorss81",
   "primary_package": "media_audio_resample",
-  "description": "Audio Resampling",
-  "registered_at_epoch": 1796486731,
-  "registered_at_utc": "2026-12-05T16:05:31Z"
+  "description": "media_audio_resample Slice 2 Hardening: Edge cases, malformed inputs, spec compliance & stress tests",
+  "registered_at_epoch": 1796674516,
+  "registered_at_utc": "2026-12-07T20:15:16Z"
 }
