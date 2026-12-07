@@ -1,0 +1,9 @@
+{
+  "name": "media_bmp_decode",
+  "raw_name": "media_bmp_decode",
+  "owner": "authorss81",
+  "worker_id": "worker-3",
+  "leased_at_epoch": 1796661326,
+  "leased_at": "2026-12-07T16:35:26Z",
+  "status": "reserved"
+}
