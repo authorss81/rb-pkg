@@ -65,6 +65,94 @@
         "escape_json_string",
         "canonicalize"
       ]
+    },
+    {
+      "id": "data_data_hex_codec",
+      "canonical_name": "data_hex_codec",
+      "title": "Hex Codec",
+      "required_functions": [
+        "hex_encode",
+        "hex_decode",
+        "hex_encode_upper",
+        "hex_decode_upper",
+        "hex_is_valid",
+        "hex_encoded_len"
+      ]
+    },
+    {
+      "id": "data_data_base64_codec",
+      "canonical_name": "data_base64_codec",
+      "title": "Base64 Codec",
+      "required_functions": [
+        "base64_encode",
+        "base64_decode",
+        "base64_encode_url_safe",
+        "base64_decode_url_safe",
+        "base64_is_valid",
+        "base64_encoded_len"
+      ]
+    },
+    {
+      "id": "data_data_crc32_checksum",
+      "canonical_name": "data_crc32_checksum",
+      "title": "CRC32 Checksum",
+      "required_functions": [
+        "crc32_ieee",
+        "crc32_castagnoli",
+        "crc32_update",
+        "crc32_hex",
+        "crc32_verify"
+      ]
+    },
+    {
+      "id": "data_data_levenshtein",
+      "canonical_name": "data_levenshtein",
+      "title": "Edit Distance",
+      "required_functions": [
+        "levenshtein",
+        "damerau_levenshtein",
+        "hamming",
+        "levenshtein_normalized",
+        "levenshtein_within"
+      ]
+    },
+    {
+      "id": "data_data_jaro_winkler",
+      "canonical_name": "data_jaro_winkler",
+      "title": "Jaro Winkler",
+      "required_functions": [
+        "jaro",
+        "jaro_winkler",
+        "jaro_winkler_with_prefix",
+        "jaro_winkler_with_scaling",
+        "jaro_is_match"
+      ]
+    },
+    {
+      "id": "data_data_semver_parse",
+      "canonical_name": "data_semver_parse",
+      "title": "Semver Parse",
+      "required_functions": [
+        "semver_parse",
+        "semver_compare",
+        "semver_satisfies",
+        "semver_is_valid",
+        "semver_sort",
+        "semver_max_satisfying"
+      ]
+    },
+    {
+      "id": "data_data_ipv4_parse",
+      "canonical_name": "data_ipv4_parse",
+      "title": "IPv4 Parse",
+      "required_functions": [
+        "ipv4_parse",
+        "ipv4_format",
+        "ipv4_to_int",
+        "ipv4_from_int",
+        "ipv4_is_private",
+        "ipv4_is_valid"
+      ]
     }
   ]
 }
