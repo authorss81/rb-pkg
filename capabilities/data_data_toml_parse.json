@@ -2,7 +2,7 @@
   "concept_id": "data_data_toml_parse",
   "owner": "authorss81",
   "primary_package": "data_toml_parse",
-  "description": "TOML Parsing",
-  "registered_at_epoch": 1796502211,
-  "registered_at_utc": "2026-12-05T20:23:31Z"
+  "description": "data_toml_parse Slice 2 Hardening: Edge cases, malformed inputs, spec compliance & stress tests",
+  "registered_at_epoch": 1796654294,
+  "registered_at_utc": "2026-12-07T14:38:14Z"
 }
