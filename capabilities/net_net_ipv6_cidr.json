@@ -1,0 +1,8 @@
+{
+  "concept_id": "net_net_ipv6_cidr",
+  "owner": "authorss81",
+  "primary_package": "net_ipv6_cidr",
+  "description": "IPv6 Address & CIDR Prefix Toolkit",
+  "registered_at_epoch": 1796676490,
+  "registered_at_utc": "2026-12-07T20:48:10Z"
+}
