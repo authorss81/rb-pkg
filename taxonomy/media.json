@@ -90,6 +90,102 @@
         "read_pixel",
         "to_rgba"
       ]
+    },
+    {
+      "id": "media_media_gif_lzw",
+      "canonical_name": "media_gif_lzw",
+      "title": "GIF LZW codec",
+      "required_functions": [
+        "lzw_decode",
+        "lzw_encode",
+        "code_width",
+        "reset_dictionary",
+        "validate_min_code_size"
+      ]
+    },
+    {
+      "id": "media_media_id3_parse",
+      "canonical_name": "media_id3_parse",
+      "title": "ID3v2 tag parser",
+      "required_functions": [
+        "parse_id3v2_header",
+        "read_syncsafe",
+        "parse_frame_header",
+        "decode_text_frame",
+        "remove_unsync"
+      ]
+    },
+    {
+      "id": "media_media_exif_orient",
+      "canonical_name": "media_exif_orient",
+      "title": "EXIF orientation reader",
+      "required_functions": [
+        "parse_tiff_header",
+        "find_orientation",
+        "apply_orientation",
+        "swap_dimensions",
+        "read_ifd_entry"
+      ]
+    },
+    {
+      "id": "media_media_ogg_page",
+      "canonical_name": "media_ogg_page",
+      "title": "Ogg page codec",
+      "required_functions": [
+        "parse_page_header",
+        "compute_crc32",
+        "validate_crc",
+        "lacing_segments",
+        "build_page"
+      ]
+    },
+    {
+      "id": "media_media_ebml_varint",
+      "canonical_name": "media_ebml_varint",
+      "title": "EBML variable integers",
+      "required_functions": [
+        "read_vint",
+        "write_vint",
+        "read_element_id",
+        "read_uint",
+        "is_unknown_size"
+      ]
+    },
+    {
+      "id": "media_media_mp4_box",
+      "canonical_name": "media_mp4_box",
+      "title": "ISO BMFF box parser",
+      "required_functions": [
+        "parse_box_header",
+        "read_full_box",
+        "iter_boxes",
+        "box_type",
+        "validate_box_size"
+      ]
+    },
+    {
+      "id": "media_media_flac_frame",
+      "canonical_name": "media_flac_frame",
+      "title": "FLAC frame header parser",
+      "required_functions": [
+        "parse_frame_header",
+        "decode_utf8_number",
+        "frame_sample_count",
+        "crc8",
+        "crc16"
+      ]
+    },
+    {
+      "id": "media_media_vorbis_comment",
+      "canonical_name": "media_vorbis_comment",
+      "title": "Vorbis comment block",
+      "required_functions": [
+        "parse_vorbis_comment",
+        "read_little_u32",
+        "validate_utf8",
+        "vendor_string",
+        "user_comments"
+      ]
     }
   ]
 }
