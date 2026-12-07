@@ -2,7 +2,7 @@
   "concept_id": "ai_ai_edit_distance",
   "owner": "authorss81",
   "primary_package": "ai_edit_distance",
-  "description": "String Distance Metrics for Fuzzy Search",
-  "registered_at_epoch": 1796472132,
-  "registered_at_utc": "2026-12-05T12:02:12Z"
+  "description": "ai_edit_distance Slice 2 Hardening: Edge cases, malformed inputs, spec compliance & stress tests",
+  "registered_at_epoch": 1796621029,
+  "registered_at_utc": "2026-12-07T05:23:49Z"
 }
