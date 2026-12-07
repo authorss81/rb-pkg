@@ -2,7 +2,7 @@
   "concept_id": "ai_ai_kmeans",
   "owner": "authorss81",
   "primary_package": "ai_kmeans",
-  "description": "K-Means Clustering & Centroid Assignment",
-  "registered_at_epoch": 1796471414,
-  "registered_at_utc": "2026-12-05T11:50:14Z"
+  "description": "ai_kmeans Slice 2 Hardening: Edge cases, malformed inputs, spec compliance & stress tests",
+  "registered_at_epoch": 1796619505,
+  "registered_at_utc": "2026-12-07T04:58:25Z"
 }
