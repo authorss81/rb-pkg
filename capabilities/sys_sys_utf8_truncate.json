@@ -1,0 +1,8 @@
+{
+  "concept_id": "sys_sys_utf8_truncate",
+  "owner": "authorss81",
+  "primary_package": "sys_utf8_truncate",
+  "description": "UTF-8 Safe Truncation & Display Width",
+  "registered_at_epoch": 1796665602,
+  "registered_at_utc": "2026-12-07T17:46:42Z"
+}
