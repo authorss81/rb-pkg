@@ -78,6 +78,18 @@
         "brevity_penalty",
         "ngram_counts"
       ]
+    },
+    {
+      "id": "ai_ai_rouge_score",
+      "canonical_name": "ai_rouge_score",
+      "title": "ROUGE-N and ROUGE-L Summarization Metrics",
+      "required_functions": [
+        "tokenize",
+        "lcs_length",
+        "rouge_n",
+        "rouge_l",
+        "score"
+      ]
     }
   ]
 }

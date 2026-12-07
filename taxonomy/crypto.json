@@ -54,6 +54,18 @@
         "base58check_encode",
         "base58check_decode"
       ]
+    },
+    {
+      "id": "crypto_crypto_sha256_hash",
+      "canonical_name": "crypto_sha256_hash",
+      "title": "SHA-256 Digest, HMAC & Constant-Time Compare",
+      "required_functions": [
+        "sha256",
+        "sha256_hex",
+        "sha256_hmac",
+        "verify_hmac",
+        "constant_time_eq"
+      ]
     }
   ]
 }

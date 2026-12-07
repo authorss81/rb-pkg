@@ -54,6 +54,17 @@
         "uuid_version",
         "uuid_is_nil"
       ]
+    },
+    {
+      "id": "data_data_stable_stringify",
+      "canonical_name": "data_stable_stringify",
+      "title": "Deterministic JSON Canonical Serialization",
+      "required_functions": [
+        "stable_stringify",
+        "sort_keys",
+        "escape_json_string",
+        "canonicalize"
+      ]
     }
   ]
 }

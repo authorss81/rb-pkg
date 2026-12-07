@@ -90,6 +90,32 @@
         "to_unicode",
         "normalize_label"
       ]
+    },
+    {
+      "id": "net_net_ipv6_cidr",
+      "canonical_name": "net_ipv6_cidr",
+      "title": "IPv6 Address & CIDR Prefix Toolkit",
+      "required_functions": [
+        "parse_ipv6",
+        "format_ipv6",
+        "parse_cidr6",
+        "contains",
+        "prefix_mask",
+        "normalize"
+      ]
+    },
+    {
+      "id": "net_net_arp_packet",
+      "canonical_name": "net_arp_packet",
+      "title": "Ethernet II & ARP Frame Codec",
+      "required_functions": [
+        "parse_ethernet",
+        "parse_arp",
+        "build_arp",
+        "build_ethernet",
+        "is_gratuitous_arp",
+        "checksum_valid"
+      ]
     }
   ]
 }

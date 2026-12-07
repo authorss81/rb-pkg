@@ -111,6 +111,18 @@
         "parse_nested",
         "merge_params"
       ]
+    },
+    {
+      "id": "web_web_http_date",
+      "canonical_name": "web_http_date",
+      "title": "RFC 7231 HTTP Date Parsing & Formatting",
+      "required_functions": [
+        "format_http_date",
+        "parse_http_date",
+        "parse_imf_fixdate",
+        "parse_rfc850",
+        "parse_asctime"
+      ]
     }
   ]
 }

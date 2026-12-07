@@ -56,6 +56,29 @@
         "split_ansi",
         "ansi_length"
       ]
+    },
+    {
+      "id": "cli_cli_fuzzy_match",
+      "canonical_name": "cli_fuzzy_match",
+      "title": "Fuzzy Subsequence Matching & Ranking",
+      "required_functions": [
+        "fuzzy_match",
+        "fuzzy_score",
+        "fuzzy_filter",
+        "match_positions"
+      ]
+    },
+    {
+      "id": "cli_cli_unicode_width",
+      "canonical_name": "cli_unicode_width",
+      "title": "Unicode Terminal Display Width",
+      "required_functions": [
+        "char_width",
+        "str_width",
+        "truncate_width",
+        "pad_width",
+        "is_wide"
+      ]
     }
   ]
 }

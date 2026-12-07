@@ -87,6 +87,19 @@
         "next_after",
         "matches_time"
       ]
+    },
+    {
+      "id": "sys_sys_utf8_truncate",
+      "canonical_name": "sys_utf8_truncate",
+      "title": "UTF-8 Safe Truncation & Display Width",
+      "required_functions": [
+        "byte_len",
+        "char_count",
+        "char_width",
+        "str_width",
+        "truncate_bytes",
+        "truncate_width"
+      ]
     }
   ]
 }

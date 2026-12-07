@@ -78,6 +78,18 @@
         "shift_timing",
         "merge_cues"
       ]
+    },
+    {
+      "id": "media_media_bmp_decode",
+      "canonical_name": "media_bmp_decode",
+      "title": "BMP Header Parsing & Pixel Decoding",
+      "required_functions": [
+        "parse_bmp_header",
+        "row_stride",
+        "decode_bmp",
+        "read_pixel",
+        "to_rgba"
+      ]
     }
   ]
 }
