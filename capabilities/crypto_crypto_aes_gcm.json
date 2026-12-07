@@ -2,7 +2,7 @@
   "concept_id": "crypto_crypto_aes_gcm",
   "owner": "authorss81",
   "primary_package": "crypto_aes_gcm",
-  "description": "AES-GCM Encryption",
-  "registered_at_epoch": 1796480122,
-  "registered_at_utc": "2026-12-05T14:15:22Z"
+  "description": "crypto_aes_gcm Slice 2 Hardening: Edge cases, malformed inputs, spec compliance & stress tests",
+  "registered_at_epoch": 1796649653,
+  "registered_at_utc": "2026-12-07T13:20:53Z"
 }
