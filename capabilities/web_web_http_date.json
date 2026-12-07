@@ -1,0 +1,8 @@
+{
+  "concept_id": "web_web_http_date",
+  "owner": "authorss81",
+  "primary_package": "web_http_date",
+  "description": "RFC 7231 HTTP Date Parsing & Formatting",
+  "registered_at_epoch": 1796649943,
+  "registered_at_utc": "2026-12-07T13:25:43Z"
+}
