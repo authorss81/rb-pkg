@@ -2,7 +2,7 @@
   "concept_id": "media_media_color_convert",
   "owner": "authorss81",
   "primary_package": "media_color_convert",
-  "description": "RGB, HSL & Hex Color Space Conversion",
-  "registered_at_epoch": 1796478333,
-  "registered_at_utc": "2026-12-05T13:45:33Z"
+  "description": "media_color_convert Slice 2 Hardening: Edge cases, malformed inputs, spec compliance & stress tests",
+  "registered_at_epoch": 1796620279,
+  "registered_at_utc": "2026-12-07T05:11:19Z"
 }
