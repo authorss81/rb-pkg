@@ -2,7 +2,7 @@
   "concept_id": "math_math_rational",
   "owner": "authorss81",
   "primary_package": "math_rational",
-  "description": "Rational Arithmetic",
-  "registered_at_epoch": 1796480695,
-  "registered_at_utc": "2026-12-05T14:24:55Z"
+  "description": "math_rational Slice 2 Hardening: Edge cases, malformed inputs, spec compliance & stress tests",
+  "registered_at_epoch": 1796637895,
+  "registered_at_utc": "2026-12-07T10:04:55Z"
 }
