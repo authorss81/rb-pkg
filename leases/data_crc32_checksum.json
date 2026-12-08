@@ -1,0 +1,9 @@
+{
+  "name": "data_crc32_checksum",
+  "raw_name": "data_crc32_checksum",
+  "owner": "authorss81",
+  "worker_id": "worker-2",
+  "leased_at_epoch": 1796691249,
+  "leased_at": "2026-12-08T00:54:09Z",
+  "status": "reserved"
+}
