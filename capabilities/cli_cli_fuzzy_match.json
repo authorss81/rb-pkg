@@ -1,0 +1,8 @@
+{
+  "concept_id": "cli_cli_fuzzy_match",
+  "owner": "authorss81",
+  "primary_package": "cli_fuzzy_match",
+  "description": "Fuzzy Subsequence Matching & Ranking",
+  "registered_at_epoch": 1796691244,
+  "registered_at_utc": "2026-12-08T00:54:04Z"
+}
