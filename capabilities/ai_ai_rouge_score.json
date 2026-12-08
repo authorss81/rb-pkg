@@ -1,0 +1,8 @@
+{
+  "concept_id": "ai_ai_rouge_score",
+  "owner": "authorss81",
+  "primary_package": "ai_rouge_score",
+  "description": "ROUGE-N and ROUGE-L Summarization Metrics",
+  "registered_at_epoch": 1796690670,
+  "registered_at_utc": "2026-12-08T00:44:30Z"
+}
