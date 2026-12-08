@@ -1,0 +1,9 @@
+{
+  "name": "data_jaro_winkler",
+  "raw_name": "data_jaro_winkler",
+  "owner": "authorss81",
+  "worker_id": "worker-2",
+  "leased_at_epoch": 1796720919,
+  "leased_at": "2026-12-08T09:08:39Z",
+  "status": "reserved"
+}
