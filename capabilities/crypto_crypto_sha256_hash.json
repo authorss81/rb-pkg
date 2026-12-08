@@ -1,0 +1,8 @@
+{
+  "concept_id": "crypto_crypto_sha256_hash",
+  "owner": "authorss81",
+  "primary_package": "crypto_sha256_hash",
+  "description": "SHA-256 Digest, HMAC & Constant-Time Compare",
+  "registered_at_epoch": 1796702917,
+  "registered_at_utc": "2026-12-08T04:08:37Z"
+}
