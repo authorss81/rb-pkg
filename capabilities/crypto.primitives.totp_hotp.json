@@ -2,7 +2,7 @@
   "concept_id": "crypto.primitives.totp_hotp",
   "owner": "authorss81",
   "primary_package": "crypto_otp_frame",
-  "description": "RFC 4226 / 6238 OTP Counter Window & URI Builder",
-  "registered_at_epoch": 1796527315,
-  "registered_at_utc": "2026-12-06T03:21:55Z"
+  "description": "crypto_otp_frame Slice 3 Hardening: Edge cases, malformed inputs, spec compliance & stress tests",
+  "registered_at_epoch": 1796789488,
+  "registered_at_utc": "2026-12-09T04:11:28Z"
 }
