@@ -2,7 +2,7 @@
   "concept_id": "media.graphics.ppm_raster",
   "owner": "authorss81",
   "primary_package": "media_ppm_raster",
-  "description": "In-Memory 2D Pixel Framebuffer & Plain PPM P3 Exporter",
-  "registered_at_epoch": 1796535810,
-  "registered_at_utc": "2026-12-06T05:43:30Z"
+  "description": "media_ppm_raster Slice 3 Hardening: Edge cases, malformed inputs, spec compliance & stress tests",
+  "registered_at_epoch": 1796779286,
+  "registered_at_utc": "2026-12-09T01:21:26Z"
 }
