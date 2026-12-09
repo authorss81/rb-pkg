@@ -100,6 +100,18 @@
         "truncate_bytes",
         "truncate_width"
       ]
+    },
+    {
+      "id": "sys_sys_shell_quote",
+      "canonical_name": "sys_shell_quote",
+      "title": "POSIX shell word splitting and quoting",
+      "required_functions": [
+        "split_shell_words",
+        "quote_shell_arg",
+        "join_shell_args",
+        "is_shell_safe",
+        "unescape_shell_word"
+      ]
     }
   ]
 }
