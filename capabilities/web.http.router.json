@@ -2,7 +2,7 @@
   "concept_id": "web.http.router",
   "owner": "authorss81",
   "primary_package": "web_router",
-  "description": "web_router Slice 2 Hardening: Edge cases, malformed inputs, spec compliance & stress tests",
-  "registered_at_epoch": 1796511159,
-  "registered_at_utc": "2026-12-05T22:52:39Z"
+  "description": "web_router Slice 3 Hardening: Edge cases, malformed inputs, spec compliance & stress tests",
+  "registered_at_epoch": 1796792421,
+  "registered_at_utc": "2026-12-09T05:00:21Z"
 }
