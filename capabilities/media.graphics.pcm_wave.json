@@ -2,7 +2,7 @@
   "concept_id": "media.graphics.pcm_wave",
   "owner": "authorss81",
   "primary_package": "media_pcm_wave",
-  "description": "Sine, Square & Triangle PCM Audio Sample Generator",
-  "registered_at_epoch": 1796525520,
-  "registered_at_utc": "2026-12-06T02:52:00Z"
+  "description": "media_pcm_wave Slice 3 Hardening: Edge cases, malformed inputs, spec compliance & stress tests",
+  "registered_at_epoch": 1796784355,
+  "registered_at_utc": "2026-12-09T02:45:55Z"
 }
