@@ -1,0 +1,9 @@
+{
+  "name": "crypto_hmac_sha256",
+  "raw_name": "crypto_hmac_sha256",
+  "owner": "authorss81",
+  "worker_id": "worker-12",
+  "leased_at_epoch": 1796858375,
+  "leased_at": "2026-12-09T23:19:35Z",
+  "status": "reserved"
+}
