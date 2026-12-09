@@ -1,0 +1,9 @@
+{
+  "name": "crypto_ed25519",
+  "raw_name": "crypto_ed25519",
+  "owner": "authorss81",
+  "worker_id": "worker-9",
+  "leased_at_epoch": 1796836787,
+  "leased_at": "2026-12-09T17:19:47Z",
+  "status": "reserved"
+}
