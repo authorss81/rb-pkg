@@ -2,7 +2,7 @@
   "concept_id": "web.http.html_escape",
   "owner": "authorss81",
   "primary_package": "web_html_escape",
-  "description": "web_html_escape Slice 2 Hardening: Edge cases, malformed inputs, spec compliance & stress tests",
-  "registered_at_epoch": 1796499847,
-  "registered_at_utc": "2026-12-05T19:44:07Z"
+  "description": "web_html_escape Slice 3 Hardening: Edge cases, malformed inputs, spec compliance & stress tests",
+  "registered_at_epoch": 1796789494,
+  "registered_at_utc": "2026-12-09T04:11:34Z"
 }
