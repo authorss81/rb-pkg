@@ -2,7 +2,7 @@
   "concept_id": "sys.posix.path_walk",
   "owner": "authorss81",
   "primary_package": "sys_path_walk",
-  "description": "sys_path_walk Slice 2 Hardening: Edge cases, malformed inputs, spec compliance & stress tests",
-  "registered_at_epoch": 1796492379,
-  "registered_at_utc": "2026-12-05T17:39:39Z"
+  "description": "sys_path_walk Slice 3 Hardening: Edge cases, malformed inputs, spec compliance & stress tests",
+  "registered_at_epoch": 1796795186,
+  "registered_at_utc": "2026-12-09T05:46:26Z"
 }
