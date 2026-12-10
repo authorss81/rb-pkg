@@ -2,8 +2,8 @@
   "name": "sys_shell_quote",
   "raw_name": "sys_shell_quote",
   "owner": "authorss81",
-  "worker_id": "worker-12",
-  "leased_at_epoch": 1796898364,
-  "leased_at": "2026-12-10T10:26:04Z",
+  "worker_id": "worker-9",
+  "leased_at_epoch": 1796944508,
+  "leased_at": "2026-12-10T23:15:08Z",
   "status": "reserved"
 }
