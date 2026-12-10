@@ -2,8 +2,8 @@
   "name": "crypto_blake3",
   "raw_name": "crypto_blake3",
   "owner": "authorss81",
-  "worker_id": "worker-11",
-  "leased_at_epoch": 1796832918,
-  "leased_at": "2026-12-09T16:15:18Z",
+  "worker_id": "worker-9",
+  "leased_at_epoch": 1796872305,
+  "leased_at": "2026-12-10T03:11:45Z",
   "status": "reserved"
 }
