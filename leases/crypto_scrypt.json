@@ -2,8 +2,8 @@
   "name": "crypto_scrypt",
   "raw_name": "crypto_scrypt",
   "owner": "authorss81",
-  "worker_id": "worker-10",
-  "leased_at_epoch": 1796898783,
-  "leased_at": "2026-12-10T10:33:03Z",
+  "worker_id": "worker-8",
+  "leased_at_epoch": 1796944470,
+  "leased_at": "2026-12-10T23:14:30Z",
   "status": "reserved"
 }
