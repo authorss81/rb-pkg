@@ -1,0 +1,9 @@
+{
+  "name": "net_query_string",
+  "raw_name": "net_query_string",
+  "owner": "authorss81",
+  "worker_id": "worker-11",
+  "leased_at_epoch": 1797002835,
+  "leased_at": "2026-12-11T15:27:15Z",
+  "status": "reserved"
+}
