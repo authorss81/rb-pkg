@@ -1,0 +1,9 @@
+{
+  "name": "web_etag",
+  "raw_name": "web_etag",
+  "owner": "authorss81",
+  "worker_id": "worker-11",
+  "leased_at_epoch": 1797001956,
+  "leased_at": "2026-12-11T15:12:36Z",
+  "status": "reserved"
+}
