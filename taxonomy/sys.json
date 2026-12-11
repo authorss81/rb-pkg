@@ -112,6 +112,129 @@
         "is_shell_safe",
         "unescape_shell_word"
       ]
+    },
+    {
+      "id": "sys_sys_ipnet",
+      "canonical_name": "sys_ipnet",
+      "title": "IP network CIDR math",
+      "required_functions": [
+        "parse_ip",
+        "parse_cidr",
+        "contains",
+        "network_addr",
+        "broadcast_addr",
+        "prefix_mask"
+      ]
+    },
+    {
+      "id": "sys_sys_shellexpand",
+      "canonical_name": "sys_shellexpand",
+      "title": "Tilde and environment expansion",
+      "required_functions": [
+        "expand_tilde",
+        "expand_env",
+        "expand_full",
+        "expand_str",
+        "lookup_var"
+      ]
+    },
+    {
+      "id": "sys_sys_humantime",
+      "canonical_name": "sys_humantime",
+      "title": "Human duration parse/format",
+      "required_functions": [
+        "parse_duration",
+        "format_duration",
+        "parse_secs",
+        "format_secs",
+        "duration_nanos"
+      ]
+    },
+    {
+      "id": "sys_sys_byteorder",
+      "canonical_name": "sys_byteorder",
+      "title": "Endian read/write primitives",
+      "required_functions": [
+        "read_u16_le",
+        "read_u32_be",
+        "write_u64_le",
+        "read_i32_be",
+        "write_i16_le"
+      ]
+    },
+    {
+      "id": "sys_sys_mime_guess",
+      "canonical_name": "sys_mime_guess",
+      "title": "File extension MIME lookup",
+      "required_functions": [
+        "guess_mime",
+        "from_extension",
+        "mime_by_path",
+        "extension_of",
+        "is_known_extension"
+      ]
+    },
+    {
+      "id": "sys_sys_os_release",
+      "canonical_name": "sys_os_release",
+      "title": "/etc/os-release parser",
+      "required_functions": [
+        "parse_os_release",
+        "get_value",
+        "parse_line",
+        "unquote_value",
+        "parse_file"
+      ]
+    },
+    {
+      "id": "sys_sys_macaddr",
+      "canonical_name": "sys_macaddr",
+      "title": "MAC address parse/format",
+      "required_functions": [
+        "parse_mac",
+        "format_mac",
+        "is_multicast",
+        "is_local",
+        "normalize_mac",
+        "to_bytes"
+      ]
+    },
+    {
+      "id": "sys_sys_version_compare",
+      "canonical_name": "sys_version_compare",
+      "title": "Debian-friendly version ordering",
+      "required_functions": [
+        "compare_versions",
+        "cmp_equal",
+        "cmp_less",
+        "sort_versions",
+        "normalize_version"
+      ]
+    },
+    {
+      "id": "sys_sys_syslog_parse",
+      "canonical_name": "sys_syslog_parse",
+      "title": "RFC 5424/3164 syslog parser",
+      "required_functions": [
+        "parse_syslog",
+        "parse_priority",
+        "parse_rfc5424",
+        "parse_rfc3164",
+        "severity_of",
+        "facility_of"
+      ]
+    },
+    {
+      "id": "sys_sys_path_clean",
+      "canonical_name": "sys_path_clean",
+      "title": "Lexical path normalization",
+      "required_functions": [
+        "clean_path",
+        "is_absolute",
+        "join_paths",
+        "split_path",
+        "path_components"
+      ]
     }
   ]
 }

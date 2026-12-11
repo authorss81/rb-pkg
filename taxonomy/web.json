@@ -123,6 +123,136 @@
         "parse_rfc850",
         "parse_asctime"
       ]
+    },
+    {
+      "id": "web_web_httparse",
+      "canonical_name": "web_httparse",
+      "title": "HTTP/1.x message parser",
+      "required_functions": [
+        "parse_request_line",
+        "parse_status_line",
+        "parse_headers",
+        "find_header",
+        "header_values",
+        "validate_token"
+      ]
+    },
+    {
+      "id": "web_web_content_type",
+      "canonical_name": "web_content_type",
+      "title": "Content-Type parser and formatter",
+      "required_functions": [
+        "parse_content_type",
+        "format_content_type",
+        "get_mime_type",
+        "get_charset",
+        "get_parameter",
+        "has_parameter"
+      ]
+    },
+    {
+      "id": "web_web_set_cookie",
+      "canonical_name": "web_set_cookie",
+      "title": "Set-Cookie serializer and parser",
+      "required_functions": [
+        "serialize_cookie",
+        "parse_set_cookie",
+        "validate_cookie_name",
+        "validate_cookie_value",
+        "format_expires",
+        "parse_same_site"
+      ]
+    },
+    {
+      "id": "web_web_range_parser",
+      "canonical_name": "web_range_parser",
+      "title": "HTTP Range header parser",
+      "required_functions": [
+        "parse_range_header",
+        "normalize_ranges",
+        "is_satisfiable",
+        "merge_ranges",
+        "parse_if_range",
+        "format_content_range"
+      ]
+    },
+    {
+      "id": "web_web_accept_language",
+      "canonical_name": "web_accept_language",
+      "title": "Accept-Language negotiator",
+      "required_functions": [
+        "parse_accept_language",
+        "best_match",
+        "rank_languages",
+        "parse_quality",
+        "matches_language",
+        "normalize_language_tag"
+      ]
+    },
+    {
+      "id": "web_web_content_disposition",
+      "canonical_name": "web_content_disposition",
+      "title": "Content-Disposition parser",
+      "required_functions": [
+        "parse_content_disposition",
+        "format_content_disposition",
+        "encode_filename",
+        "decode_filename",
+        "get_filename",
+        "is_attachment"
+      ]
+    },
+    {
+      "id": "web_web_cache_control",
+      "canonical_name": "web_cache_control",
+      "title": "Cache-Control directive parser",
+      "required_functions": [
+        "parse_cache_control",
+        "serialize_cache_control",
+        "has_directive",
+        "get_directive_value",
+        "get_max_age",
+        "is_cacheable"
+      ]
+    },
+    {
+      "id": "web_web_link_header",
+      "canonical_name": "web_link_header",
+      "title": "RFC 8288 Link header parser",
+      "required_functions": [
+        "parse_link_header",
+        "format_link_header",
+        "find_link_by_rel",
+        "resolve_link_url",
+        "get_link_param",
+        "has_link_rel"
+      ]
+    },
+    {
+      "id": "web_web_forwarded_parse",
+      "canonical_name": "web_forwarded_parse",
+      "title": "Forwarded and X-Forwarded-* parser",
+      "required_functions": [
+        "parse_forwarded",
+        "parse_x_forwarded_for",
+        "client_ip",
+        "first_hop",
+        "validate_ip_literal",
+        "trusted_chain"
+      ]
+    },
+    {
+      "id": "web_web_etag",
+      "canonical_name": "web_etag",
+      "title": "HTTP entity-tag generator and comparator",
+      "required_functions": [
+        "generate_etag",
+        "parse_etag",
+        "is_weak_etag",
+        "compare_etag",
+        "format_etag",
+        "matches_if_none_match"
+      ]
     }
   ]
 }

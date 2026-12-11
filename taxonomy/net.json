@@ -116,6 +116,96 @@
         "is_gratuitous_arp",
         "checksum_valid"
       ]
+    },
+    {
+      "id": "net_net_query_string",
+      "canonical_name": "net_query_string",
+      "title": "Query string parser and serializer",
+      "required_functions": [
+        "parse_query",
+        "stringify_query",
+        "parse_pair",
+        "decode_component",
+        "encode_component",
+        "merge_queries"
+      ]
+    },
+    {
+      "id": "net_net_http_date",
+      "canonical_name": "net_http_date",
+      "title": "HTTP date parsing and formatting",
+      "required_functions": [
+        "parse_http_date",
+        "format_http_date",
+        "parse_rfc850",
+        "parse_asctime",
+        "format_imf_fixdate"
+      ]
+    },
+    {
+      "id": "net_net_netmask",
+      "canonical_name": "net_netmask",
+      "title": "IPv4 netmask and CIDR conversion",
+      "required_functions": [
+        "netmask_to_cidr",
+        "cidr_to_netmask",
+        "wildcard_to_netmask",
+        "netmask_to_wildcard",
+        "is_valid_netmask",
+        "cidr_host_count"
+      ]
+    },
+    {
+      "id": "net_net_url_encode",
+      "canonical_name": "net_url_encode",
+      "title": "RFC 3986 percent encoding",
+      "required_functions": [
+        "path_escape",
+        "path_unescape",
+        "query_escape",
+        "query_unescape",
+        "encode_segment",
+        "decode_component"
+      ]
+    },
+    {
+      "id": "net_net_socket_addr",
+      "canonical_name": "net_socket_addr",
+      "title": "host:port socket address parsing",
+      "required_functions": [
+        "split_host_port",
+        "join_host_port",
+        "parse_socket_addr",
+        "format_socket_addr",
+        "is_valid_port",
+        "normalize_host"
+      ]
+    },
+    {
+      "id": "net_net_cidr_ops",
+      "canonical_name": "net_cidr_ops",
+      "title": "IPv4 and IPv6 CIDR operations",
+      "required_functions": [
+        "parse_cidr",
+        "network_addr",
+        "broadcast_addr",
+        "contains_addr",
+        "overlaps",
+        "host_count"
+      ]
+    },
+    {
+      "id": "net_net_http_auth",
+      "canonical_name": "net_http_auth",
+      "title": "HTTP Authorization header parsing",
+      "required_functions": [
+        "parse_authorization",
+        "encode_basic",
+        "decode_basic",
+        "parse_bearer",
+        "is_valid_token",
+        "redact_header"
+      ]
     }
   ]
 }
