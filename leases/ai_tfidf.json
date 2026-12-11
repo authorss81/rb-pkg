@@ -1,0 +1,9 @@
+{
+  "name": "ai_tfidf",
+  "raw_name": "ai_tfidf",
+  "owner": "authorss81",
+  "worker_id": "worker-10",
+  "leased_at_epoch": 1797023942,
+  "leased_at": "2026-12-11T21:19:02Z",
+  "status": "reserved"
+}
