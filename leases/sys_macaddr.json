@@ -1,0 +1,9 @@
+{
+  "name": "sys_macaddr",
+  "raw_name": "sys_macaddr",
+  "owner": "authorss81",
+  "worker_id": "worker-4",
+  "leased_at_epoch": 1797002257,
+  "leased_at": "2026-12-11T15:17:37Z",
+  "status": "reserved"
+}
