@@ -1,0 +1,9 @@
+{
+  "name": "sys_syslog_parse",
+  "raw_name": "sys_syslog_parse",
+  "owner": "authorss81",
+  "worker_id": "worker-4",
+  "leased_at_epoch": 1797002542,
+  "leased_at": "2026-12-11T15:22:22Z",
+  "status": "reserved"
+}
