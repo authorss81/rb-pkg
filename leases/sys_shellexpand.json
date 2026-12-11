@@ -1,0 +1,9 @@
+{
+  "name": "sys_shellexpand",
+  "raw_name": "sys_shellexpand",
+  "owner": "authorss81",
+  "worker_id": "worker-2",
+  "leased_at_epoch": 1797001026,
+  "leased_at": "2026-12-11T14:57:06Z",
+  "status": "reserved"
+}
