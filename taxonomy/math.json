@@ -125,6 +125,119 @@
         "initial_bearing",
         "destination_point"
       ]
+    },
+    {
+      "id": "math_math_statistics",
+      "canonical_name": "math_statistics",
+      "title": "Descriptive statistics",
+      "required_functions": [
+        "mean",
+        "median",
+        "variance",
+        "standard_deviation",
+        "quantile",
+        "mode"
+      ]
+    },
+    {
+      "id": "math_math_matrix",
+      "canonical_name": "math_matrix",
+      "title": "Dense matrix algebra",
+      "required_functions": [
+        "matrix_multiply",
+        "matrix_transpose",
+        "matrix_determinant",
+        "matrix_inverse",
+        "matrix_identity"
+      ]
+    },
+    {
+      "id": "math_math_special_functions",
+      "canonical_name": "math_special_functions",
+      "title": "Special functions",
+      "required_functions": [
+        "gamma",
+        "ln_gamma",
+        "beta",
+        "erf",
+        "erfc",
+        "digamma"
+      ]
+    },
+    {
+      "id": "math_math_polynomial",
+      "canonical_name": "math_polynomial",
+      "title": "Polynomial arithmetic",
+      "required_functions": [
+        "poly_eval",
+        "poly_add",
+        "poly_sub",
+        "poly_mul",
+        "poly_derivative",
+        "poly_divmod"
+      ]
+    },
+    {
+      "id": "math_math_root_finding",
+      "canonical_name": "math_root_finding",
+      "title": "Scalar root finding",
+      "required_functions": [
+        "bisection",
+        "newton_raphson",
+        "secant",
+        "brentq",
+        "find_root"
+      ]
+    },
+    {
+      "id": "math_math_combinatorics",
+      "canonical_name": "math_combinatorics",
+      "title": "Combinatorial counts",
+      "required_functions": [
+        "factorial",
+        "binomial",
+        "permutations",
+        "combinations",
+        "catalan",
+        "derangements"
+      ]
+    },
+    {
+      "id": "math_math_finance",
+      "canonical_name": "math_finance",
+      "title": "Time value of money",
+      "required_functions": [
+        "present_value",
+        "future_value",
+        "net_present_value",
+        "internal_rate_of_return",
+        "payment"
+      ]
+    },
+    {
+      "id": "math_math_interpolate",
+      "canonical_name": "math_interpolate",
+      "title": "One-dimensional interpolation",
+      "required_functions": [
+        "linear_interpolate",
+        "polynomial_interpolate",
+        "cubic_spline",
+        "barycentric_interpolate",
+        "divided_differences"
+      ]
+    },
+    {
+      "id": "math_math_bigint",
+      "canonical_name": "math_bigint",
+      "title": "Arbitrary-precision integers",
+      "required_functions": [
+        "bigint_add",
+        "bigint_sub",
+        "bigint_mul",
+        "bigint_divmod",
+        "bigint_pow",
+        "bigint_compare"
+      ]
     }
   ]
 }

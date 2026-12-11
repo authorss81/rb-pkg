@@ -153,6 +153,128 @@
         "ipv4_is_private",
         "ipv4_is_valid"
       ]
+    },
+    {
+      "id": "data_data_base32_codec",
+      "canonical_name": "data_base32_codec",
+      "title": "Base32 RFC 4648 Codec",
+      "required_functions": [
+        "encode_base32",
+        "decode_base32",
+        "encode_base32_nopad",
+        "decode_base32_nopad",
+        "validate_base32"
+      ]
+    },
+    {
+      "id": "data_data_duration_parse",
+      "canonical_name": "data_duration_parse",
+      "title": "Go-style Duration Parser",
+      "required_functions": [
+        "parse_duration",
+        "format_duration",
+        "duration_to_nanos",
+        "validate_duration"
+      ]
+    },
+    {
+      "id": "data_data_html_escape",
+      "canonical_name": "data_html_escape",
+      "title": "HTML Entity Escape and Unescape",
+      "required_functions": [
+        "escape_html",
+        "unescape_html",
+        "escape_attribute",
+        "unescape_entities",
+        "is_escaped"
+      ]
+    },
+    {
+      "id": "data_data_unicode_normalize",
+      "canonical_name": "data_unicode_normalize",
+      "title": "Unicode NFC and NFD Normalization",
+      "required_functions": [
+        "normalize_nfc",
+        "normalize_nfd",
+        "normalize_nfkc",
+        "normalize_nfkd",
+        "is_normalized",
+        "quick_check"
+      ]
+    },
+    {
+      "id": "data_data_glob_match",
+      "canonical_name": "data_glob_match",
+      "title": "Shell Glob Matcher",
+      "required_functions": [
+        "compile_glob",
+        "glob_match",
+        "glob_is_match",
+        "glob_escape",
+        "expand_braces"
+      ]
+    },
+    {
+      "id": "data_data_deep_merge",
+      "canonical_name": "data_deep_merge",
+      "title": "Recursive JSON Deep Merge",
+      "required_functions": [
+        "deep_merge",
+        "deep_merge_all",
+        "merge_with_strategy",
+        "is_mergeable",
+        "clone_value"
+      ]
+    },
+    {
+      "id": "data_data_slugify",
+      "canonical_name": "data_slugify",
+      "title": "Unicode-aware Slug Generator",
+      "required_functions": [
+        "slugify",
+        "slugify_with_fallback",
+        "transliterate",
+        "collapse_separators",
+        "truncate_slug"
+      ]
+    },
+    {
+      "id": "data_data_human_bytes",
+      "canonical_name": "data_human_bytes",
+      "title": "Human-readable Byte Sizes",
+      "required_functions": [
+        "format_bytes",
+        "parse_bytes",
+        "format_bytes_binary",
+        "parse_bytes_binary",
+        "humanize_size"
+      ]
+    },
+    {
+      "id": "data_data_json_patch",
+      "canonical_name": "data_json_patch",
+      "title": "RFC 6902 JSON Patch",
+      "required_functions": [
+        "apply_patch",
+        "apply_operation",
+        "generate_patch",
+        "pointer_parse",
+        "pointer_escape",
+        "test_operation"
+      ]
+    },
+    {
+      "id": "data_data_text_diff",
+      "canonical_name": "data_text_diff",
+      "title": "Text Diff and Patch",
+      "required_functions": [
+        "diff_text",
+        "diff_lines",
+        "apply_patch",
+        "make_patch",
+        "patch_apply",
+        "diff_cleanup_semantic"
+      ]
     }
   ]
 }

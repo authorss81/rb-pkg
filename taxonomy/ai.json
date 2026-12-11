@@ -90,6 +90,93 @@
         "rouge_l",
         "score"
       ]
+    },
+    {
+      "id": "ai_ai_softmax",
+      "canonical_name": "ai_softmax",
+      "title": "Numerically stable softmax",
+      "required_functions": [
+        "softmax",
+        "log_softmax",
+        "softmax_temperature",
+        "softmax_inplace",
+        "softmax_batch"
+      ]
+    },
+    {
+      "id": "ai_ai_top_p_sampling",
+      "canonical_name": "ai_top_p_sampling",
+      "title": "Nucleus top-p sampling",
+      "required_functions": [
+        "top_k_filter",
+        "top_p_filter",
+        "sample_token",
+        "apply_temperature",
+        "filtered_distribution"
+      ]
+    },
+    {
+      "id": "ai_ai_porter_stemmer",
+      "canonical_name": "ai_porter_stemmer",
+      "title": "Porter stemming algorithm",
+      "required_functions": [
+        "porter_stem",
+        "porter_stem_tokens",
+        "is_consonant",
+        "measure_m",
+        "ends_with_cvc",
+        "replace_suffix"
+      ]
+    },
+    {
+      "id": "ai_ai_tfidf",
+      "canonical_name": "ai_tfidf",
+      "title": "TF-IDF vectorizer",
+      "required_functions": [
+        "fit_tfidf",
+        "transform_tfidf",
+        "fit_transform_tfidf",
+        "inverse_document_frequency",
+        "l2_normalize",
+        "build_vocabulary"
+      ]
+    },
+    {
+      "id": "ai_ai_confusion_matrix",
+      "canonical_name": "ai_confusion_matrix",
+      "title": "Classification metrics",
+      "required_functions": [
+        "confusion_matrix",
+        "accuracy_score",
+        "precision_recall_f1",
+        "macro_average",
+        "micro_average",
+        "weighted_average"
+      ]
+    },
+    {
+      "id": "ai_ai_minhash",
+      "canonical_name": "ai_minhash",
+      "title": "MinHash near-duplicate sketch",
+      "required_functions": [
+        "shingle_text",
+        "minhash_signature",
+        "jaccard_estimate",
+        "merge_signatures",
+        "signature_length"
+      ]
+    },
+    {
+      "id": "ai_ai_beam_search",
+      "canonical_name": "ai_beam_search",
+      "title": "Beam search decoder",
+      "required_functions": [
+        "beam_search",
+        "expand_beams",
+        "apply_length_penalty",
+        "select_top_beams",
+        "finalize_beams"
+      ]
     }
   ]
 }
