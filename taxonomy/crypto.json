@@ -166,6 +166,130 @@
         "siphash_hash",
         "siphash_finish"
       ]
+    },
+    {
+      "id": "crypto_crypto_blake2b",
+      "canonical_name": "crypto_blake2b",
+      "title": "BLAKE2b hash",
+      "required_functions": [
+        "blake2b_hash",
+        "blake2b_keyed_hash",
+        "blake2b_init",
+        "blake2b_update",
+        "blake2b_final",
+        "blake2b_verify"
+      ]
+    },
+    {
+      "id": "crypto_crypto_sha3_256",
+      "canonical_name": "crypto_sha3_256",
+      "title": "SHA3-256 and SHAKE256",
+      "required_functions": [
+        "sha3_256",
+        "shake256",
+        "keccak_f1600",
+        "sha3_init",
+        "sha3_update",
+        "sha3_final"
+      ]
+    },
+    {
+      "id": "crypto_crypto_pbkdf2_hmac",
+      "canonical_name": "crypto_pbkdf2_hmac",
+      "title": "PBKDF2 with HMAC",
+      "required_functions": [
+        "pbkdf2_hmac_sha256",
+        "pbkdf2_hmac_sha512",
+        "pbkdf2_derive",
+        "pbkdf2_verify",
+        "pbkdf2_parse_params"
+      ]
+    },
+    {
+      "id": "crypto_crypto_hmac_sha512",
+      "canonical_name": "crypto_hmac_sha512",
+      "title": "HMAC-SHA512",
+      "required_functions": [
+        "hmac_sha512",
+        "hmac_sha512_init",
+        "hmac_sha512_update",
+        "hmac_sha512_final",
+        "hmac_sha512_verify"
+      ]
+    },
+    {
+      "id": "crypto_crypto_aes_ccm",
+      "canonical_name": "crypto_aes_ccm",
+      "title": "AES-CCM AEAD",
+      "required_functions": [
+        "aes_ccm_encrypt",
+        "aes_ccm_decrypt",
+        "aes_ccm_seal",
+        "aes_ccm_open",
+        "aes_ccm_validate_params"
+      ]
+    },
+    {
+      "id": "crypto_crypto_shamir_secret_sharing",
+      "canonical_name": "crypto_shamir_secret_sharing",
+      "title": "Shamir secret sharing",
+      "required_functions": [
+        "sss_split",
+        "sss_combine",
+        "sss_validate_shares",
+        "sss_generate_coefficients",
+        "sss_share_to_hex",
+        "sss_share_from_hex"
+      ]
+    },
+    {
+      "id": "crypto_crypto_secp256k1_ecdsa",
+      "canonical_name": "crypto_secp256k1_ecdsa",
+      "title": "secp256k1 ECDSA",
+      "required_functions": [
+        "secp256k1_sign",
+        "secp256k1_verify",
+        "secp256k1_pubkey_from_secret",
+        "secp256k1_recover",
+        "secp256k1_signature_der_encode"
+      ]
+    },
+    {
+      "id": "crypto_crypto_rsa_pkcs1_v15",
+      "canonical_name": "crypto_rsa_pkcs1_v15",
+      "title": "RSA PKCS#1 v1.5",
+      "required_functions": [
+        "rsa_pkcs1_sign",
+        "rsa_pkcs1_verify",
+        "rsa_pkcs1_encrypt",
+        "rsa_pkcs1_decrypt",
+        "rsa_key_parse_pem"
+      ]
+    },
+    {
+      "id": "crypto_crypto_totp",
+      "canonical_name": "crypto_totp",
+      "title": "TOTP and HOTP",
+      "required_functions": [
+        "totp_generate",
+        "totp_verify",
+        "totp_at_time",
+        "totp_provisioning_uri",
+        "hotp_generate",
+        "totp_time_step"
+      ]
+    },
+    {
+      "id": "crypto_crypto_bip39_mnemonic",
+      "canonical_name": "crypto_bip39_mnemonic",
+      "title": "BIP-39 mnemonics",
+      "required_functions": [
+        "bip39_generate_mnemonic",
+        "bip39_validate_mnemonic",
+        "bip39_to_seed",
+        "bip39_entropy_to_mnemonic",
+        "bip39_mnemonic_to_entropy"
+      ]
     }
   ]
 }

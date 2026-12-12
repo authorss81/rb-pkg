@@ -177,6 +177,128 @@
         "select_top_beams",
         "finalize_beams"
       ]
+    },
+    {
+      "id": "ai_ai_metaphone",
+      "canonical_name": "ai_metaphone",
+      "title": "Metaphone phonetic encoder",
+      "required_functions": [
+        "metaphone",
+        "metaphone_equal",
+        "normalize_word",
+        "encode_tokens",
+        "max_code_length"
+      ]
+    },
+    {
+      "id": "ai_ai_soundex",
+      "canonical_name": "ai_soundex",
+      "title": "American Soundex encoder",
+      "required_functions": [
+        "soundex",
+        "soundex_equal",
+        "soundex_code",
+        "normalize_name",
+        "is_soundex_valid"
+      ]
+    },
+    {
+      "id": "ai_ai_hnsw",
+      "canonical_name": "ai_hnsw",
+      "title": "HNSW approximate nearest neighbors",
+      "required_functions": [
+        "hnsw_new",
+        "hnsw_add",
+        "hnsw_search",
+        "hnsw_delete",
+        "hnsw_size",
+        "hnsw_clear"
+      ]
+    },
+    {
+      "id": "ai_ai_random_projection",
+      "canonical_name": "ai_random_projection",
+      "title": "Random projection LSH index",
+      "required_functions": [
+        "rp_init",
+        "rp_index",
+        "rp_query",
+        "rp_remove",
+        "rp_serialize",
+        "rp_deserialize"
+      ]
+    },
+    {
+      "id": "ai_ai_wordpiece",
+      "canonical_name": "ai_wordpiece",
+      "title": "WordPiece tokenizer",
+      "required_functions": [
+        "wordpiece_init",
+        "wordpiece_tokenize",
+        "wordpiece_encode",
+        "wordpiece_decode",
+        "wordpiece_vocab_size"
+      ]
+    },
+    {
+      "id": "ai_ai_ngram_lm",
+      "canonical_name": "ai_ngram_lm",
+      "title": "Smoothed n-gram language model",
+      "required_functions": [
+        "ngram_fit",
+        "ngram_logprob",
+        "ngram_prob",
+        "ngram_perplexity",
+        "ngram_vocab"
+      ]
+    },
+    {
+      "id": "ai_ai_viterbi",
+      "canonical_name": "ai_viterbi",
+      "title": "HMM inference primitives",
+      "required_functions": [
+        "viterbi_decode",
+        "hmm_forward",
+        "hmm_backward",
+        "hmm_posteriors",
+        "hmm_log_likelihood"
+      ]
+    },
+    {
+      "id": "ai_ai_naive_bayes",
+      "canonical_name": "ai_naive_bayes",
+      "title": "Multinomial Naive Bayes classifier",
+      "required_functions": [
+        "nb_fit",
+        "nb_partial_fit",
+        "nb_predict",
+        "nb_predict_proba",
+        "nb_class_log_prior"
+      ]
+    },
+    {
+      "id": "ai_ai_dbscan",
+      "canonical_name": "ai_dbscan",
+      "title": "DBSCAN density clustering",
+      "required_functions": [
+        "dbscan_fit",
+        "dbscan_labels",
+        "dbscan_core_sample_indices",
+        "dbscan_noise_mask",
+        "dbscan_components"
+      ]
+    },
+    {
+      "id": "ai_ai_pca",
+      "canonical_name": "ai_pca",
+      "title": "Principal component analysis",
+      "required_functions": [
+        "pca_fit",
+        "pca_transform",
+        "pca_inverse_transform",
+        "pca_explained_variance_ratio",
+        "pca_components"
+      ]
     }
   ]
 }

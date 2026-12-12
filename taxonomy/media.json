@@ -186,6 +186,90 @@
         "vendor_string",
         "user_comments"
       ]
+    },
+    {
+      "id": "media_media_svg_path",
+      "canonical_name": "media_svg_path",
+      "title": "SVG path data parser",
+      "required_functions": [
+        "parse_path_data",
+        "parse_number",
+        "arc_to_cubics",
+        "normalize_commands",
+        "path_bounds"
+      ]
+    },
+    {
+      "id": "media_media_ttf_glyph",
+      "canonical_name": "media_ttf_glyph",
+      "title": "TrueType glyph metrics",
+      "required_functions": [
+        "parse_face",
+        "glyph_index",
+        "glyph_advance",
+        "glyph_bbox",
+        "units_per_em"
+      ]
+    },
+    {
+      "id": "media_media_jpeg_huffman",
+      "canonical_name": "media_jpeg_huffman",
+      "title": "JPEG Huffman decoder",
+      "required_functions": [
+        "build_huffman_table",
+        "decode_huffman_symbol",
+        "decode_block",
+        "consume_restart_marker",
+        "bit_reader_reset"
+      ]
+    },
+    {
+      "id": "media_media_tiff_lzw",
+      "canonical_name": "media_tiff_lzw",
+      "title": "TIFF LZW codec",
+      "required_functions": [
+        "lzw_decode",
+        "lzw_encode",
+        "reset_dictionary",
+        "code_width_for",
+        "validate_stream"
+      ]
+    },
+    {
+      "id": "media_media_timecode",
+      "canonical_name": "media_timecode",
+      "title": "SMPTE timecode arithmetic",
+      "required_functions": [
+        "parse_timecode",
+        "format_timecode",
+        "to_frames",
+        "from_frames",
+        "add_frames"
+      ]
+    },
+    {
+      "id": "media_media_webvtt_parse",
+      "canonical_name": "media_webvtt_parse",
+      "title": "WebVTT subtitle parser",
+      "required_functions": [
+        "parse_webvtt",
+        "parse_timestamp",
+        "parse_cue_settings",
+        "format_timestamp",
+        "validate_cues"
+      ]
+    },
+    {
+      "id": "media_media_mp3_header",
+      "canonical_name": "media_mp3_header",
+      "title": "MP3 frame header parser",
+      "required_functions": [
+        "find_sync",
+        "parse_frame_header",
+        "frame_length",
+        "skip_id3v2",
+        "bitrate_kbps"
+      ]
     }
   ]
 }
