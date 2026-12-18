@@ -2,7 +2,7 @@
   "concept_id": "math.linear_algebra.quaternion",
   "owner": "authorss81",
   "primary_package": "quaternion",
-  "description": "Hamiltonian Quaternions & Normalized Rotations",
-  "registered_at_epoch": 1796525909,
-  "registered_at_utc": "2026-12-06T02:58:29Z"
+  "description": "quaternion Slice 3 Hardening: Edge cases, malformed inputs, spec compliance & stress tests",
+  "registered_at_epoch": 1797584742,
+  "registered_at_utc": "2026-12-18T09:05:42Z"
 }
