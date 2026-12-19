@@ -1,0 +1,8 @@
+{
+  "concept_id": "crypto_crypto_x25519",
+  "owner": "authorss81",
+  "primary_package": "crypto_x25519",
+  "description": "X25519 key agreement",
+  "registered_at_epoch": 1797643376,
+  "registered_at_utc": "2026-12-19T01:22:56Z"
+}
