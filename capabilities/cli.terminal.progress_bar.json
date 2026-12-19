@@ -2,7 +2,7 @@
   "concept_id": "cli.terminal.progress_bar",
   "owner": "authorss81",
   "primary_package": "cli_progress_bar",
-  "description": "Deterministic Progress Bar, Percentage & Spinner Formatter",
-  "registered_at_epoch": 1796534981,
-  "registered_at_utc": "2026-12-06T05:29:41Z"
+  "description": "cli_progress_bar Slice 3 Hardening: Edge cases, malformed inputs, spec compliance & stress tests",
+  "registered_at_epoch": 1797691262,
+  "registered_at_utc": "2026-12-19T14:41:02Z"
 }
