@@ -1,0 +1,8 @@
+{
+  "concept_id": "media_media_flac_frame",
+  "owner": "authorss81",
+  "primary_package": "media_flac_frame",
+  "description": "FLAC frame header parser",
+  "registered_at_epoch": 1797658534,
+  "registered_at_utc": "2026-12-19T05:35:34Z"
+}
