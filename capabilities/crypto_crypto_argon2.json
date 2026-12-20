@@ -1,0 +1,8 @@
+{
+  "concept_id": "crypto_crypto_argon2",
+  "owner": "authorss81",
+  "primary_package": "crypto_argon2",
+  "description": "Argon2 password hashing",
+  "registered_at_epoch": 1797749904,
+  "registered_at_utc": "2026-12-20T06:58:24Z"
+}
