@@ -1,0 +1,9 @@
+{
+  "name": "sys_macaddr",
+  "display_name": "sys_macaddr",
+  "org": "authorss81",
+  "version": "0.1.0",
+  "blake3": "e446544fa839d996d561cfb1b9b047dd62d4c61d9899f57f39f7ea06cf54f76d",
+  "published_at": "2026-12-20T20:49:29Z",
+  "status": "published"
+}
