@@ -1,0 +1,8 @@
+{
+  "concept_id": "media_media_bmp_decode",
+  "owner": "authorss81",
+  "primary_package": "media_bmp_decode",
+  "description": "BMP Header Parsing & Pixel Decoding",
+  "registered_at_epoch": 1797970691,
+  "registered_at_utc": "2026-12-22T20:18:11Z"
+}
