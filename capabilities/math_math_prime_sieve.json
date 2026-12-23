@@ -2,7 +2,7 @@
   "concept_id": "math_math_prime_sieve",
   "owner": "authorss81",
   "primary_package": "math_prime_sieve",
-  "description": "math_prime_sieve Slice 2 Hardening: Edge cases, malformed inputs, spec compliance & stress tests",
-  "registered_at_epoch": 1797965245,
-  "registered_at_utc": "2026-12-22T18:47:25Z"
+  "description": "math_prime_sieve Slice 3 Hardening: Edge cases, malformed inputs, spec compliance & stress tests",
+  "registered_at_epoch": 1797997309,
+  "registered_at_utc": "2026-12-23T03:41:49Z"
 }
