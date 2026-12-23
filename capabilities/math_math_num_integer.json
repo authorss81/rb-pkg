@@ -2,7 +2,7 @@
   "concept_id": "math_math_num_integer",
   "owner": "authorss81",
   "primary_package": "math_num_integer",
-  "description": "Integer number theory",
-  "registered_at_epoch": 1796517850,
-  "registered_at_utc": "2026-12-06T00:44:10Z"
+  "description": "math_num_integer Slice 2 Hardening: Edge cases, malformed inputs, spec compliance & stress tests",
+  "registered_at_epoch": 1798023765,
+  "registered_at_utc": "2026-12-23T11:02:45Z"
 }
