@@ -1,0 +1,8 @@
+{
+  "concept_id": "web_web_range_parser",
+  "owner": "authorss81",
+  "primary_package": "web_range_parser",
+  "description": "HTTP Range header parser",
+  "registered_at_epoch": 1798088383,
+  "registered_at_utc": "2026-12-24T04:59:43Z"
+}
