@@ -1,0 +1,8 @@
+{
+  "concept_id": "web_web_cache_control",
+  "owner": "authorss81",
+  "primary_package": "web_cache_control",
+  "description": "Cache-Control directive parser",
+  "registered_at_epoch": 1798090945,
+  "registered_at_utc": "2026-12-24T05:42:25Z"
+}
