@@ -2,7 +2,7 @@
   "concept_id": "media.graphics.pcm_wave",
   "owner": "authorss81",
   "primary_package": "media_pcm_wave",
-  "description": "media_pcm_wave Slice 3 Hardening: Edge cases, malformed inputs, spec compliance & stress tests",
-  "registered_at_epoch": 1796784355,
-  "registered_at_utc": "2026-12-09T02:45:55Z"
+  "description": "media_pcm_wave Slice 4 Hardening: Harden `_mpw_wrap01`/phase reduction so negative sub-ULP phases preserve the cor",
+  "registered_at_epoch": 1798095128,
+  "registered_at_utc": "2026-12-24T06:52:08Z"
 }
