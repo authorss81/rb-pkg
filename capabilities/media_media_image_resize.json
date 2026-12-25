@@ -2,7 +2,7 @@
   "concept_id": "media_media_image_resize",
   "owner": "authorss81",
   "primary_package": "media_image_resize",
-  "description": "media_image_resize Slice 2 Hardening: Edge cases, malformed inputs, spec compliance & stress tests",
-  "registered_at_epoch": 1796682196,
-  "registered_at_utc": "2026-12-07T22:23:16Z"
+  "description": "media_image_resize Slice 3 Hardening: Edge cases, malformed inputs, spec compliance & stress tests",
+  "registered_at_epoch": 1798171069,
+  "registered_at_utc": "2026-12-25T03:57:49Z"
 }
