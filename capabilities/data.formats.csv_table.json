@@ -2,7 +2,7 @@
   "concept_id": "data.formats.csv_table",
   "owner": "authorss81",
   "primary_package": "data_csv_table",
-  "description": "data_csv_table Slice 2 Hardening: Edge cases, malformed inputs, spec compliance & stress tests",
-  "registered_at_epoch": 1796536900,
-  "registered_at_utc": "2026-12-06T06:01:40Z"
+  "description": "data_csv_table Slice 3 Hardening: Edge cases, malformed inputs, spec compliance & stress tests",
+  "registered_at_epoch": 1798197800,
+  "registered_at_utc": "2026-12-25T11:23:20Z"
 }
