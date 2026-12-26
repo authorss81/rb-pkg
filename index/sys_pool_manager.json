@@ -1,0 +1,10 @@
+{
+  "name": "sys_pool_manager",
+  "version": "0.1.0",
+  "domain": "sys",
+  "concept_id": "sys_sys_pool_manager",
+  "description": "Resource and connection pool state machine with idle eviction",
+  "repo": "authorss81/rb-packages",
+  "path": "packages/sys_pool_manager",
+  "registered_at": "2026-12-26T17:21:10Z"
+}

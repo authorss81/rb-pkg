@@ -1,0 +1,9 @@
+{
+  "concept_id": "ai_ai_chunk_splitter",
+  "domain": "ai",
+  "canonical_package": "ai_chunk_splitter",
+  "packages": [
+    "ai_chunk_splitter"
+  ],
+  "updated_at": "2026-12-26T17:21:10Z"
+}

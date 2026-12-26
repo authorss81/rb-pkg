@@ -1,0 +1,10 @@
+{
+  "name": "data_cron_next",
+  "version": "0.1.0",
+  "domain": "data",
+  "concept_id": "data_data_cron_next",
+  "description": "5-field cron expression parser and calendar-aware next-N trigger calculator",
+  "repo": "authorss81/rb-packages",
+  "path": "packages/data_cron_next",
+  "registered_at": "2026-12-26T17:21:10Z"
+}

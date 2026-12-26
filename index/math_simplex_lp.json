@@ -1,0 +1,10 @@
+{
+  "name": "math_simplex_lp",
+  "version": "0.1.0",
+  "domain": "math",
+  "concept_id": "math_math_simplex_lp",
+  "description": "Tableau Simplex linear programming solver with unboundedness detection",
+  "repo": "authorss81/rb-packages",
+  "path": "packages/math_simplex_lp",
+  "registered_at": "2026-12-26T17:21:10Z"
+}

@@ -1,0 +1,9 @@
+{
+  "concept_id": "data_data_lz77_codec",
+  "domain": "data",
+  "canonical_package": "data_lz77_codec",
+  "packages": [
+    "data_lz77_codec"
+  ],
+  "updated_at": "2026-12-26T17:21:10Z"
+}

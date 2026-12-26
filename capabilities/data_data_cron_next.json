@@ -1,0 +1,9 @@
+{
+  "concept_id": "data_data_cron_next",
+  "domain": "data",
+  "canonical_package": "data_cron_next",
+  "packages": [
+    "data_cron_next"
+  ],
+  "updated_at": "2026-12-26T17:21:10Z"
+}

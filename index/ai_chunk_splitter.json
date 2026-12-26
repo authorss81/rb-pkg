@@ -1,0 +1,10 @@
+{
+  "name": "ai_chunk_splitter",
+  "version": "0.1.0",
+  "domain": "ai",
+  "concept_id": "ai_ai_chunk_splitter",
+  "description": "Boundary-aware RAG document chunker with configurable overlap",
+  "repo": "authorss81/rb-packages",
+  "path": "packages/ai_chunk_splitter",
+  "registered_at": "2026-12-26T17:21:10Z"
+}

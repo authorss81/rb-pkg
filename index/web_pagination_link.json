@@ -1,0 +1,10 @@
+{
+  "name": "web_pagination_link",
+  "version": "0.1.0",
+  "domain": "web",
+  "concept_id": "web_web_pagination_link",
+  "description": "Offset pagination calculator and RFC 8288 Link header builder",
+  "repo": "authorss81/rb-packages",
+  "path": "packages/web_pagination_link",
+  "registered_at": "2026-12-26T17:21:10Z"
+}

@@ -1,0 +1,9 @@
+{
+  "concept_id": "ai_ai_bm25_index",
+  "domain": "ai",
+  "canonical_package": "ai_bm25_index",
+  "packages": [
+    "ai_bm25_index"
+  ],
+  "updated_at": "2026-12-26T17:21:10Z"
+}

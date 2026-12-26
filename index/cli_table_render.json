@@ -1,0 +1,10 @@
+{
+  "name": "cli_table_render",
+  "version": "0.1.0",
+  "domain": "cli",
+  "concept_id": "cli_cli_table_render",
+  "description": "Box-drawing CLI table renderer with alignment and truncation",
+  "repo": "authorss81/rb-packages",
+  "path": "packages/cli_table_render",
+  "registered_at": "2026-12-26T17:21:10Z"
+}

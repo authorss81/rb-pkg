@@ -1,0 +1,9 @@
+{
+  "concept_id": "web_web_template_html",
+  "domain": "web",
+  "canonical_package": "web_template_html",
+  "packages": [
+    "web_template_html"
+  ],
+  "updated_at": "2026-12-26T17:21:10Z"
+}

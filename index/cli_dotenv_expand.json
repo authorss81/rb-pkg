@@ -1,0 +1,10 @@
+{
+  "name": "cli_dotenv_expand",
+  "version": "0.1.0",
+  "domain": "cli",
+  "concept_id": "cli_cli_dotenv_expand",
+  "description": "Multi-layer .env loader with ${VAR:-default} expansion and cycle detection",
+  "repo": "authorss81/rb-packages",
+  "path": "packages/cli_dotenv_expand",
+  "registered_at": "2026-12-26T17:21:10Z"
+}

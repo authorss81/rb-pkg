@@ -1,0 +1,10 @@
+{
+  "name": "data_cbor_codec",
+  "version": "0.1.0",
+  "domain": "data",
+  "concept_id": "data_data_cbor_codec",
+  "description": "RFC 8949 CBOR binary encoder and decoder",
+  "repo": "authorss81/rb-packages",
+  "path": "packages/data_cbor_codec",
+  "registered_at": "2026-12-26T17:21:10Z"
+}

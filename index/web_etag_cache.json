@@ -1,0 +1,10 @@
+{
+  "name": "web_etag_cache",
+  "version": "0.1.0",
+  "domain": "web",
+  "concept_id": "web_web_etag_cache",
+  "description": "RFC 9110 ETag generator and conditional cache evaluator (304/412)",
+  "repo": "authorss81/rb-packages",
+  "path": "packages/web_etag_cache",
+  "registered_at": "2026-12-26T17:21:10Z"
+}

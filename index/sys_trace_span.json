@@ -1,0 +1,10 @@
+{
+  "name": "sys_trace_span",
+  "version": "0.1.0",
+  "domain": "sys",
+  "concept_id": "sys_sys_trace_span",
+  "description": "W3C traceparent parser/injector and distributed span collector",
+  "repo": "authorss81/rb-packages",
+  "path": "packages/sys_trace_span",
+  "registered_at": "2026-12-26T17:21:10Z"
+}

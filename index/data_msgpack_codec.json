@@ -1,0 +1,10 @@
+{
+  "name": "data_msgpack_codec",
+  "version": "0.1.0",
+  "domain": "data",
+  "concept_id": "data_data_msgpack_codec",
+  "description": "MessagePack binary byte-list encoder and decoder",
+  "repo": "authorss81/rb-packages",
+  "path": "packages/data_msgpack_codec",
+  "registered_at": "2026-12-26T17:21:10Z"
+}

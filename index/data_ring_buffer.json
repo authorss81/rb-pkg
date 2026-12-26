@@ -1,0 +1,10 @@
+{
+  "name": "data_ring_buffer",
+  "version": "0.1.0",
+  "domain": "data",
+  "concept_id": "data_data_ring_buffer",
+  "description": "Fixed-capacity circular ring buffer with drop_oldest, drop_newest, and error policies",
+  "repo": "authorss81/rb-packages",
+  "path": "packages/data_ring_buffer",
+  "registered_at": "2026-12-26T17:21:10Z"
+}

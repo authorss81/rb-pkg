@@ -1,0 +1,9 @@
+{
+  "concept_id": "data_data_ring_buffer",
+  "domain": "data",
+  "canonical_package": "data_ring_buffer",
+  "packages": [
+    "data_ring_buffer"
+  ],
+  "updated_at": "2026-12-26T17:21:10Z"
+}

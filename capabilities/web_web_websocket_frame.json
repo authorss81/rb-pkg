@@ -1,0 +1,9 @@
+{
+  "concept_id": "web_web_websocket_frame",
+  "domain": "web",
+  "canonical_package": "web_websocket_frame",
+  "packages": [
+    "web_websocket_frame"
+  ],
+  "updated_at": "2026-12-26T17:21:10Z"
+}

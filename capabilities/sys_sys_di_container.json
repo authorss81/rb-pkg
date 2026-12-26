@@ -1,0 +1,9 @@
+{
+  "concept_id": "sys_sys_di_container",
+  "domain": "sys",
+  "canonical_package": "sys_di_container",
+  "packages": [
+    "sys_di_container"
+  ],
+  "updated_at": "2026-12-26T17:21:10Z"
+}

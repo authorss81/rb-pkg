@@ -1,0 +1,10 @@
+{
+  "name": "web_session_store",
+  "version": "0.1.0",
+  "domain": "web",
+  "concept_id": "web_web_session_store",
+  "description": "Signed session store with idle/absolute TTL and token rotation",
+  "repo": "authorss81/rb-packages",
+  "path": "packages/web_session_store",
+  "registered_at": "2026-12-26T17:21:10Z"
+}

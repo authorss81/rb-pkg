@@ -1,0 +1,10 @@
+{
+  "name": "data_bplus_tree",
+  "version": "0.1.0",
+  "domain": "data",
+  "concept_id": "data_data_bplus_tree",
+  "description": "Ordered key-value B-Tree index with binary search and range queries",
+  "repo": "authorss81/rb-packages",
+  "path": "packages/data_bplus_tree",
+  "registered_at": "2026-12-26T17:21:10Z"
+}

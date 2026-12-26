@@ -1,0 +1,10 @@
+{
+  "name": "data_regex_engine",
+  "version": "0.1.0",
+  "domain": "data",
+  "concept_id": "data_data_regex_engine",
+  "description": "Regex compiler and backtracking matcher with ReDoS step budget",
+  "repo": "authorss81/rb-packages",
+  "path": "packages/data_regex_engine",
+  "registered_at": "2026-12-26T17:21:10Z"
+}

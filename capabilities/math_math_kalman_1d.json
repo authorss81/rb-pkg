@@ -1,0 +1,9 @@
+{
+  "concept_id": "math_math_kalman_1d",
+  "domain": "math",
+  "canonical_package": "math_kalman_1d",
+  "packages": [
+    "math_kalman_1d"
+  ],
+  "updated_at": "2026-12-26T17:21:10Z"
+}

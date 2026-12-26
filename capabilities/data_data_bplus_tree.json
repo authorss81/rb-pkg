@@ -1,0 +1,9 @@
+{
+  "concept_id": "data_data_bplus_tree",
+  "domain": "data",
+  "canonical_package": "data_bplus_tree",
+  "packages": [
+    "data_bplus_tree"
+  ],
+  "updated_at": "2026-12-26T17:21:10Z"
+}

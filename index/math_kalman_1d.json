@@ -1,0 +1,10 @@
+{
+  "name": "math_kalman_1d",
+  "version": "0.1.0",
+  "domain": "math",
+  "concept_id": "math_math_kalman_1d",
+  "description": "1D Kalman filter with predict/update cycle and NIS outlier gating",
+  "repo": "authorss81/rb-packages",
+  "path": "packages/math_kalman_1d",
+  "registered_at": "2026-12-26T17:21:10Z"
+}

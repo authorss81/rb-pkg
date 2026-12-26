@@ -1,0 +1,10 @@
+{
+  "name": "data_merkle_tree",
+  "version": "0.1.0",
+  "domain": "data",
+  "concept_id": "data_data_merkle_tree",
+  "description": "Merkle hash tree builder, inclusion proof generator, and verifier",
+  "repo": "authorss81/rb-packages",
+  "path": "packages/data_merkle_tree",
+  "registered_at": "2026-12-26T17:21:10Z"
+}

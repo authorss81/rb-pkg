@@ -1,0 +1,9 @@
+{
+  "concept_id": "sys_sys_metrics_prom",
+  "domain": "sys",
+  "canonical_package": "sys_metrics_prom",
+  "packages": [
+    "sys_metrics_prom"
+  ],
+  "updated_at": "2026-12-26T17:21:10Z"
+}

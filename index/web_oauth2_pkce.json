@@ -1,0 +1,10 @@
+{
+  "name": "web_oauth2_pkce",
+  "version": "0.1.0",
+  "domain": "web",
+  "concept_id": "web_web_oauth2_pkce",
+  "description": "OAuth 2.0 + PKCE S256 challenge/verifier and CSRF state validator",
+  "repo": "authorss81/rb-packages",
+  "path": "packages/web_oauth2_pkce",
+  "registered_at": "2026-12-26T17:21:10Z"
+}

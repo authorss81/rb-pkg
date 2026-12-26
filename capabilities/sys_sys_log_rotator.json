@@ -1,0 +1,9 @@
+{
+  "concept_id": "sys_sys_log_rotator",
+  "domain": "sys",
+  "canonical_package": "sys_log_rotator",
+  "packages": [
+    "sys_log_rotator"
+  ],
+  "updated_at": "2026-12-26T17:21:10Z"
+}

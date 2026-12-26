@@ -1,0 +1,9 @@
+{
+  "concept_id": "data_data_msgpack_codec",
+  "domain": "data",
+  "canonical_package": "data_msgpack_codec",
+  "packages": [
+    "data_msgpack_codec"
+  ],
+  "updated_at": "2026-12-26T17:21:10Z"
+}

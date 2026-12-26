@@ -1,0 +1,10 @@
+{
+  "name": "ai_bm25_index",
+  "version": "0.1.0",
+  "domain": "ai",
+  "concept_id": "ai_ai_bm25_index",
+  "description": "BM25 inverted-index search engine with IDF and length normalization",
+  "repo": "authorss81/rb-packages",
+  "path": "packages/ai_bm25_index",
+  "registered_at": "2026-12-26T17:21:10Z"
+}

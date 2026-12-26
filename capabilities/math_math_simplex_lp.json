@@ -1,0 +1,9 @@
+{
+  "concept_id": "math_math_simplex_lp",
+  "domain": "math",
+  "canonical_package": "math_simplex_lp",
+  "packages": [
+    "math_simplex_lp"
+  ],
+  "updated_at": "2026-12-26T17:21:10Z"
+}

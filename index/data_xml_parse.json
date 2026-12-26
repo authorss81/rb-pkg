@@ -1,0 +1,10 @@
+{
+  "name": "data_xml_parse",
+  "version": "0.1.0",
+  "domain": "data",
+  "concept_id": "data_data_xml_parse",
+  "description": "XML parser, attribute/tag query, and entity codec",
+  "repo": "authorss81/rb-packages",
+  "path": "packages/data_xml_parse",
+  "registered_at": "2026-12-26T17:21:10Z"
+}

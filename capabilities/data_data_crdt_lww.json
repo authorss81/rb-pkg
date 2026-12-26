@@ -1,0 +1,9 @@
+{
+  "concept_id": "data_data_crdt_lww",
+  "domain": "data",
+  "canonical_package": "data_crdt_lww",
+  "packages": [
+    "data_crdt_lww"
+  ],
+  "updated_at": "2026-12-26T17:21:10Z"
+}

@@ -1,0 +1,10 @@
+{
+  "name": "cli_repl_history",
+  "version": "0.1.0",
+  "domain": "cli",
+  "concept_id": "cli_cli_repl_history",
+  "description": "Interactive REPL command history with dedup, navigation, and prefix search",
+  "repo": "authorss81/rb-packages",
+  "path": "packages/cli_repl_history",
+  "registered_at": "2026-12-26T17:21:10Z"
+}

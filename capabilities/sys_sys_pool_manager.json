@@ -1,0 +1,9 @@
+{
+  "concept_id": "sys_sys_pool_manager",
+  "domain": "sys",
+  "canonical_package": "sys_pool_manager",
+  "packages": [
+    "sys_pool_manager"
+  ],
+  "updated_at": "2026-12-26T17:21:10Z"
+}

@@ -1,0 +1,10 @@
+{
+  "name": "web_csrf_token",
+  "version": "0.1.0",
+  "domain": "web",
+  "concept_id": "web_web_csrf_token",
+  "description": "Constant-time CSRF token issuer, verifier, and Origin checker",
+  "repo": "authorss81/rb-packages",
+  "path": "packages/web_csrf_token",
+  "registered_at": "2026-12-26T17:21:10Z"
+}

@@ -1,0 +1,10 @@
+{
+  "name": "web_websocket_frame",
+  "version": "0.1.0",
+  "domain": "web",
+  "concept_id": "web_web_websocket_frame",
+  "description": "RFC 6455 WebSocket frame encoder and decoder with masking XOR",
+  "repo": "authorss81/rb-packages",
+  "path": "packages/web_websocket_frame",
+  "registered_at": "2026-12-26T17:21:10Z"
+}

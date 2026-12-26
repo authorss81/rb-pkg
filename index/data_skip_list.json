@@ -1,0 +1,10 @@
+{
+  "name": "data_skip_list",
+  "version": "0.1.0",
+  "domain": "data",
+  "concept_id": "data_data_skip_list",
+  "description": "Probabilistic ordered skip-list map with range scans",
+  "repo": "authorss81/rb-packages",
+  "path": "packages/data_skip_list",
+  "registered_at": "2026-12-26T17:21:10Z"
+}

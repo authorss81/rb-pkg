@@ -1,0 +1,9 @@
+{
+  "concept_id": "cli_cli_table_render",
+  "domain": "cli",
+  "canonical_package": "cli_table_render",
+  "packages": [
+    "cli_table_render"
+  ],
+  "updated_at": "2026-12-26T17:21:10Z"
+}

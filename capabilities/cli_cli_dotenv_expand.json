@@ -1,0 +1,9 @@
+{
+  "concept_id": "cli_cli_dotenv_expand",
+  "domain": "cli",
+  "canonical_package": "cli_dotenv_expand",
+  "packages": [
+    "cli_dotenv_expand"
+  ],
+  "updated_at": "2026-12-26T17:21:10Z"
+}

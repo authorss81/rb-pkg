@@ -1,0 +1,10 @@
+{
+  "name": "sys_feature_flags",
+  "version": "0.1.0",
+  "domain": "sys",
+  "concept_id": "sys_sys_feature_flags",
+  "description": "Feature flag evaluator with kill switches, allowlists, and deterministic rollout bucketing",
+  "repo": "authorss81/rb-packages",
+  "path": "packages/sys_feature_flags",
+  "registered_at": "2026-12-26T17:21:10Z"
+}
