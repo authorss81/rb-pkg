@@ -1,0 +1,9 @@
+{
+  "concept_id": "math_math_graph_algo",
+  "domain": "math",
+  "canonical_package": "math_graph_algo",
+  "packages": [
+    "math_graph_algo"
+  ],
+  "updated_at": "2026-12-26T16:23:52Z"
+}

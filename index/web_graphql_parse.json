@@ -1,0 +1,10 @@
+{
+  "name": "web_graphql_parse",
+  "version": "0.1.0",
+  "domain": "web",
+  "concept_id": "web_web_graphql_parse",
+  "description": "GraphQL query and mutation lexer/parser with variables, aliases, fragments, and depth guard",
+  "repo": "authorss81/rb-packages",
+  "path": "packages/web_graphql_parse",
+  "registered_at": "2026-12-26T16:23:52Z"
+}

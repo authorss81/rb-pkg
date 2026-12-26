@@ -1,0 +1,10 @@
+{
+  "name": "data_event_bus",
+  "version": "0.1.0",
+  "domain": "data",
+  "concept_id": "data_data_event_bus",
+  "description": "Pub/sub EventEmitter with priority ordering, wildcard matching, once, and leak warnings",
+  "repo": "authorss81/rb-packages",
+  "path": "packages/data_event_bus",
+  "registered_at": "2026-12-26T16:23:52Z"
+}

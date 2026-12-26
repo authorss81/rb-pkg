@@ -1,0 +1,9 @@
+{
+  "concept_id": "web_web_openapi_router",
+  "domain": "web",
+  "canonical_package": "web_openapi_router",
+  "packages": [
+    "web_openapi_router"
+  ],
+  "updated_at": "2026-12-26T16:23:52Z"
+}

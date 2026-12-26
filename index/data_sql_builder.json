@@ -1,0 +1,10 @@
+{
+  "name": "data_sql_builder",
+  "version": "0.1.0",
+  "domain": "data",
+  "concept_id": "data_data_sql_builder",
+  "description": "Parameterized SQL query builder with JOIN/WHERE/ORDER/LIMIT and identifier injection guard",
+  "repo": "authorss81/rb-packages",
+  "path": "packages/data_sql_builder",
+  "registered_at": "2026-12-26T16:23:52Z"
+}

@@ -1,0 +1,10 @@
+{
+  "name": "math_graph_algo",
+  "version": "0.1.0",
+  "domain": "math",
+  "concept_id": "math_math_graph_algo",
+  "description": "Weighted graph algorithms: BFS, Dijkstra shortest path, Bellman-Ford, and connected components",
+  "repo": "authorss81/rb-packages",
+  "path": "packages/math_graph_algo",
+  "registered_at": "2026-12-26T16:23:52Z"
+}

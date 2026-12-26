@@ -1,0 +1,9 @@
+{
+  "concept_id": "web_web_graphql_parse",
+  "domain": "web",
+  "canonical_package": "web_graphql_parse",
+  "packages": [
+    "web_graphql_parse"
+  ],
+  "updated_at": "2026-12-26T16:23:52Z"
+}

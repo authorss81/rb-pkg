@@ -1,0 +1,10 @@
+{
+  "name": "data_trie_index",
+  "version": "0.1.0",
+  "domain": "data",
+  "concept_id": "data_data_trie_index",
+  "description": "Prefix tree (Trie) and weighted autocomplete engine with LCP and delete",
+  "repo": "authorss81/rb-packages",
+  "path": "packages/data_trie_index",
+  "registered_at": "2026-12-26T16:23:52Z"
+}

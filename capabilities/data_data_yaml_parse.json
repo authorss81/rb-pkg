@@ -1,0 +1,9 @@
+{
+  "concept_id": "data_data_yaml_parse",
+  "domain": "data",
+  "canonical_package": "data_yaml_parse",
+  "packages": [
+    "data_yaml_parse"
+  ],
+  "updated_at": "2026-12-26T16:23:52Z"
+}

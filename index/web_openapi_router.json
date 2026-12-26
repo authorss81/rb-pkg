@@ -1,0 +1,10 @@
+{
+  "name": "web_openapi_router",
+  "version": "0.1.0",
+  "domain": "web",
+  "concept_id": "web_web_openapi_router",
+  "description": "Specificity-ranked HTTP router with 405 Allow and OpenAPI path export",
+  "repo": "authorss81/rb-packages",
+  "path": "packages/web_openapi_router",
+  "registered_at": "2026-12-26T16:23:52Z"
+}

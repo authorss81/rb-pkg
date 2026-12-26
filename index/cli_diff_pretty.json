@@ -1,0 +1,10 @@
+{
+  "name": "cli_diff_pretty",
+  "version": "0.1.0",
+  "domain": "cli",
+  "concept_id": "cli_cli_diff_pretty",
+  "description": "LCS line diff engine and unified diff formatter",
+  "repo": "authorss81/rb-packages",
+  "path": "packages/cli_diff_pretty",
+  "registered_at": "2026-12-26T16:23:52Z"
+}

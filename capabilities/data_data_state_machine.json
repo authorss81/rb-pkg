@@ -1,0 +1,9 @@
+{
+  "concept_id": "data_data_state_machine",
+  "domain": "data",
+  "canonical_package": "data_state_machine",
+  "packages": [
+    "data_state_machine"
+  ],
+  "updated_at": "2026-12-26T16:23:52Z"
+}

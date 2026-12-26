@@ -1,0 +1,10 @@
+{
+  "name": "data_markdown_render",
+  "version": "0.1.0",
+  "domain": "data",
+  "concept_id": "data_data_markdown_render",
+  "description": "CommonMark-subset Markdown to HTML renderer with XSS URL sanitization",
+  "repo": "authorss81/rb-packages",
+  "path": "packages/data_markdown_render",
+  "registered_at": "2026-12-26T16:23:52Z"
+}

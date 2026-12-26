@@ -1,0 +1,9 @@
+{
+  "concept_id": "sys_sys_proc_supervisor",
+  "domain": "sys",
+  "canonical_package": "sys_proc_supervisor",
+  "packages": [
+    "sys_proc_supervisor"
+  ],
+  "updated_at": "2026-12-26T16:23:52Z"
+}

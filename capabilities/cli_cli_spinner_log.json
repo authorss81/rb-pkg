@@ -1,0 +1,9 @@
+{
+  "concept_id": "cli_cli_spinner_log",
+  "domain": "cli",
+  "canonical_package": "cli_spinner_log",
+  "packages": [
+    "cli_spinner_log"
+  ],
+  "updated_at": "2026-12-26T16:23:52Z"
+}

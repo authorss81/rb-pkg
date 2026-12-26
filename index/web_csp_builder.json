@@ -1,0 +1,10 @@
+{
+  "name": "web_csp_builder",
+  "version": "0.1.0",
+  "domain": "web",
+  "concept_id": "web_web_csp_builder",
+  "description": "Content-Security-Policy header parser, builder, and security auditor",
+  "repo": "authorss81/rb-packages",
+  "path": "packages/web_csp_builder",
+  "registered_at": "2026-12-26T16:23:52Z"
+}

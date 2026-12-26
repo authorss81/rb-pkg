@@ -1,0 +1,9 @@
+{
+  "concept_id": "cli_cli_diff_pretty",
+  "domain": "cli",
+  "canonical_package": "cli_diff_pretty",
+  "packages": [
+    "cli_diff_pretty"
+  ],
+  "updated_at": "2026-12-26T16:23:52Z"
+}

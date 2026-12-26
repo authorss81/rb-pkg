@@ -1,0 +1,10 @@
+{
+  "name": "data_state_machine",
+  "version": "0.1.0",
+  "domain": "data",
+  "concept_id": "data_data_state_machine",
+  "description": "Finite State Machine engine with guards, lifecycle effects, history, and reachability validator",
+  "repo": "authorss81/rb-packages",
+  "path": "packages/data_state_machine",
+  "registered_at": "2026-12-26T16:23:52Z"
+}

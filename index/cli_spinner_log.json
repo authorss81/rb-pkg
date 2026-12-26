@@ -1,0 +1,10 @@
+{
+  "name": "cli_spinner_log",
+  "version": "0.1.0",
+  "domain": "cli",
+  "concept_id": "cli_cli_spinner_log",
+  "description": "Structured JSON logger with secret redaction, spinner frames, and progress bar",
+  "repo": "authorss81/rb-packages",
+  "path": "packages/cli_spinner_log",
+  "registered_at": "2026-12-26T16:23:52Z"
+}
