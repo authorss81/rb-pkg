@@ -1,0 +1,9 @@
+{
+  "concept_id": "sys_sys_vfs_memory",
+  "domain": "sys",
+  "canonical_package": "sys_vfs_memory",
+  "packages": [
+    "sys_vfs_memory"
+  ],
+  "updated_at": "2026-12-26T17:41:26Z"
+}

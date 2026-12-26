@@ -1,0 +1,10 @@
+{
+  "name": "data_lru_ttl_cache",
+  "version": "0.1.0",
+  "domain": "data",
+  "concept_id": "data_data_lru_ttl_cache",
+  "description": "Bounded LRU cache with per-key TTL expiration and hit/miss/eviction metrics",
+  "repo": "authorss81/rb-packages",
+  "path": "packages/data_lru_ttl_cache",
+  "registered_at": "2026-12-26T17:41:26Z"
+}

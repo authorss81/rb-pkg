@@ -1,0 +1,10 @@
+{
+  "name": "web_form_urlencoded",
+  "version": "0.1.0",
+  "domain": "web",
+  "concept_id": "web_web_form_urlencoded",
+  "description": "RFC 1866/WHATWG application/x-www-form-urlencoded parser & encoder",
+  "repo": "authorss81/rb-packages",
+  "path": "packages/web_form_urlencoded",
+  "registered_at": "2026-12-26T17:41:26Z"
+}

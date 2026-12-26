@@ -1,0 +1,10 @@
+{
+  "name": "ai_vector_hnsw_lite",
+  "version": "0.1.0",
+  "domain": "ai",
+  "concept_id": "ai_ai_vector_hnsw_lite",
+  "description": "Vector similarity index (cosine, L2, dot) with metadata filtering and top-k search",
+  "repo": "authorss81/rb-packages",
+  "path": "packages/ai_vector_hnsw_lite",
+  "registered_at": "2026-12-26T17:41:26Z"
+}

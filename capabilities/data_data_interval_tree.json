@@ -1,0 +1,9 @@
+{
+  "concept_id": "data_data_interval_tree",
+  "domain": "data",
+  "canonical_package": "data_interval_tree",
+  "packages": [
+    "data_interval_tree"
+  ],
+  "updated_at": "2026-12-26T17:41:26Z"
+}

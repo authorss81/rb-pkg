@@ -1,0 +1,10 @@
+{
+  "name": "web_mime_negotiate",
+  "version": "0.1.0",
+  "domain": "web",
+  "concept_id": "web_web_mime_negotiate",
+  "description": "RFC 9110 Accept, Accept-Encoding, and Accept-Language content negotiation",
+  "repo": "authorss81/rb-packages",
+  "path": "packages/web_mime_negotiate",
+  "registered_at": "2026-12-26T17:41:26Z"
+}

@@ -1,0 +1,9 @@
+{
+  "concept_id": "data_data_aho_corasick",
+  "domain": "data",
+  "canonical_package": "data_aho_corasick",
+  "packages": [
+    "data_aho_corasick"
+  ],
+  "updated_at": "2026-12-26T17:41:26Z"
+}

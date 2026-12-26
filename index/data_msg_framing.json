@@ -1,0 +1,10 @@
+{
+  "name": "data_msg_framing",
+  "version": "0.1.0",
+  "domain": "data",
+  "concept_id": "data_data_msg_framing",
+  "description": "Length-prefixed wire framing, varints, CRC-16, and stream deframing",
+  "repo": "authorss81/rb-packages",
+  "path": "packages/data_msg_framing",
+  "registered_at": "2026-12-26T17:41:26Z"
+}

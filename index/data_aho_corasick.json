@@ -1,0 +1,10 @@
+{
+  "name": "data_aho_corasick",
+  "version": "0.1.0",
+  "domain": "data",
+  "concept_id": "data_data_aho_corasick",
+  "description": "Multi-pattern Aho-Corasick automaton with BFS failure links and replace-all",
+  "repo": "authorss81/rb-packages",
+  "path": "packages/data_aho_corasick",
+  "registered_at": "2026-12-26T17:41:26Z"
+}

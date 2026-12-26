@@ -1,0 +1,10 @@
+{
+  "name": "data_suffix_array",
+  "version": "0.1.0",
+  "domain": "data",
+  "concept_id": "data_data_suffix_array",
+  "description": "Suffix array, Kasai LCP array, O(m log n) substring search, and LRS finder",
+  "repo": "authorss81/rb-packages",
+  "path": "packages/data_suffix_array",
+  "registered_at": "2026-12-26T17:41:26Z"
+}

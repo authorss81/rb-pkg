@@ -1,0 +1,10 @@
+{
+  "name": "math_geom_2d",
+  "version": "0.1.0",
+  "domain": "math",
+  "concept_id": "math_math_geom_2d",
+  "description": "2D computational geometry: segment intersection, point-in-polygon, convex hull, area",
+  "repo": "authorss81/rb-packages",
+  "path": "packages/math_geom_2d",
+  "registered_at": "2026-12-26T17:41:26Z"
+}

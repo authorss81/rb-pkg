@@ -1,0 +1,9 @@
+{
+  "concept_id": "math_math_stats_infer",
+  "domain": "math",
+  "canonical_package": "math_stats_infer",
+  "packages": [
+    "math_stats_infer"
+  ],
+  "updated_at": "2026-12-26T17:41:26Z"
+}

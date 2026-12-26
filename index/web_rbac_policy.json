@@ -1,0 +1,10 @@
+{
+  "name": "web_rbac_policy",
+  "version": "0.1.0",
+  "domain": "web",
+  "concept_id": "web_web_rbac_policy",
+  "description": "Role-Based & Attribute-Based Access Control with DAG inheritance, wildcards, and deny-overrides",
+  "repo": "authorss81/rb-packages",
+  "path": "packages/web_rbac_policy",
+  "registered_at": "2026-12-26T17:41:26Z"
+}

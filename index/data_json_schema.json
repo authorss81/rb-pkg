@@ -1,0 +1,10 @@
+{
+  "name": "data_json_schema",
+  "version": "0.1.0",
+  "domain": "data",
+  "concept_id": "data_data_json_schema",
+  "description": "JSON Schema Draft-07 subset validator with iterative path traversal",
+  "repo": "authorss81/rb-packages",
+  "path": "packages/data_json_schema",
+  "registered_at": "2026-12-26T17:41:26Z"
+}

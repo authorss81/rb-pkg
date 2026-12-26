@@ -1,0 +1,10 @@
+{
+  "name": "math_matrix_linalg",
+  "version": "0.1.0",
+  "domain": "math",
+  "concept_id": "math_math_matrix_linalg",
+  "description": "Dense matrix arithmetic, transpose, determinant, and Gaussian elimination solver",
+  "repo": "authorss81/rb-packages",
+  "path": "packages/math_matrix_linalg",
+  "registered_at": "2026-12-26T17:41:26Z"
+}

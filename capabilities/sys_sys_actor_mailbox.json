@@ -1,0 +1,9 @@
+{
+  "concept_id": "sys_sys_actor_mailbox",
+  "domain": "sys",
+  "canonical_package": "sys_actor_mailbox",
+  "packages": [
+    "sys_actor_mailbox"
+  ],
+  "updated_at": "2026-12-26T17:41:26Z"
+}

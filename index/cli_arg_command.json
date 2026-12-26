@@ -1,0 +1,10 @@
+{
+  "name": "cli_arg_command",
+  "version": "0.1.0",
+  "domain": "cli",
+  "concept_id": "cli_cli_arg_command",
+  "description": "Subcommand CLI argument parser with flags, options, positionals, `--`, and help text",
+  "repo": "authorss81/rb-packages",
+  "path": "packages/cli_arg_command",
+  "registered_at": "2026-12-26T17:41:26Z"
+}

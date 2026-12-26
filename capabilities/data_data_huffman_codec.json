@@ -1,0 +1,9 @@
+{
+  "concept_id": "data_data_huffman_codec",
+  "domain": "data",
+  "canonical_package": "data_huffman_codec",
+  "packages": [
+    "data_huffman_codec"
+  ],
+  "updated_at": "2026-12-26T17:41:26Z"
+}

@@ -1,0 +1,9 @@
+{
+  "concept_id": "data_data_json_schema",
+  "domain": "data",
+  "canonical_package": "data_json_schema",
+  "packages": [
+    "data_json_schema"
+  ],
+  "updated_at": "2026-12-26T17:41:26Z"
+}

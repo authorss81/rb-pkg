@@ -1,0 +1,9 @@
+{
+  "concept_id": "cli_cli_ansi_theme",
+  "domain": "cli",
+  "canonical_package": "cli_ansi_theme",
+  "packages": [
+    "cli_ansi_theme"
+  ],
+  "updated_at": "2026-12-26T17:41:26Z"
+}

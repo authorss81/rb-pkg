@@ -1,0 +1,10 @@
+{
+  "name": "web_cookie_jar",
+  "version": "0.1.0",
+  "domain": "web",
+  "concept_id": "web_web_cookie_jar",
+  "description": "RFC 6265 Set-Cookie parser, domain/path/secure matcher, and Cookie header builder",
+  "repo": "authorss81/rb-packages",
+  "path": "packages/web_cookie_jar",
+  "registered_at": "2026-12-26T17:41:26Z"
+}

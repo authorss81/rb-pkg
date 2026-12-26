@@ -1,0 +1,10 @@
+{
+  "name": "data_huffman_codec",
+  "version": "0.1.0",
+  "domain": "data",
+  "concept_id": "data_data_huffman_codec",
+  "description": "Huffman tree builder, bitstream encoder, and lossless decoder",
+  "repo": "authorss81/rb-packages",
+  "path": "packages/data_huffman_codec",
+  "registered_at": "2026-12-26T17:41:26Z"
+}

@@ -1,0 +1,10 @@
+{
+  "name": "cli_tui_layout",
+  "version": "0.1.0",
+  "domain": "cli",
+  "concept_id": "cli_cli_tui_layout",
+  "description": "Constraint-based flexbox split engine and Unicode/ASCII box-drawing renderer",
+  "repo": "authorss81/rb-packages",
+  "path": "packages/cli_tui_layout",
+  "registered_at": "2026-12-26T17:41:26Z"
+}

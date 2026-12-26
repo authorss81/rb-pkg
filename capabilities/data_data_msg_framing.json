@@ -1,0 +1,9 @@
+{
+  "concept_id": "data_data_msg_framing",
+  "domain": "data",
+  "canonical_package": "data_msg_framing",
+  "packages": [
+    "data_msg_framing"
+  ],
+  "updated_at": "2026-12-26T17:41:26Z"
+}

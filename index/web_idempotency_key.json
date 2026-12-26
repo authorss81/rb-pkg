@@ -1,0 +1,10 @@
+{
+  "name": "web_idempotency_key",
+  "version": "0.1.0",
+  "domain": "web",
+  "concept_id": "web_web_idempotency_key",
+  "description": "API idempotency key store with payload fingerprinting, in-flight locking, and TTL",
+  "repo": "authorss81/rb-packages",
+  "path": "packages/web_idempotency_key",
+  "registered_at": "2026-12-26T17:41:26Z"
+}

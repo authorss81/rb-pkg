@@ -1,0 +1,10 @@
+{
+  "name": "web_http_router_radix",
+  "version": "0.1.0",
+  "domain": "web",
+  "concept_id": "web_web_http_router_radix",
+  "description": "Segment-tree HTTP router with static > :param > *wildcard priority & 405 detection",
+  "repo": "authorss81/rb-packages",
+  "path": "packages/web_http_router_radix",
+  "registered_at": "2026-12-26T17:41:26Z"
+}

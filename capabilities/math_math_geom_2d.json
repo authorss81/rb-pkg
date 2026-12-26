@@ -1,0 +1,9 @@
+{
+  "concept_id": "math_math_geom_2d",
+  "domain": "math",
+  "canonical_package": "math_geom_2d",
+  "packages": [
+    "math_geom_2d"
+  ],
+  "updated_at": "2026-12-26T17:41:26Z"
+}

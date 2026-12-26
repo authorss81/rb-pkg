@@ -1,0 +1,9 @@
+{
+  "concept_id": "web_web_mime_negotiate",
+  "domain": "web",
+  "canonical_package": "web_mime_negotiate",
+  "packages": [
+    "web_mime_negotiate"
+  ],
+  "updated_at": "2026-12-26T17:41:26Z"
+}

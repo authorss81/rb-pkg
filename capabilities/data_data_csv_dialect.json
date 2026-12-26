@@ -1,0 +1,9 @@
+{
+  "concept_id": "data_data_csv_dialect",
+  "domain": "data",
+  "canonical_package": "data_csv_dialect",
+  "packages": [
+    "data_csv_dialect"
+  ],
+  "updated_at": "2026-12-26T17:41:26Z"
+}

@@ -1,0 +1,10 @@
+{
+  "name": "math_stats_infer",
+  "version": "0.1.0",
+  "domain": "math",
+  "concept_id": "math_math_stats_infer",
+  "description": "Descriptive & inferential statistics: quantiles, variance, Pearson r, OLS regression, and z-scores",
+  "repo": "authorss81/rb-packages",
+  "path": "packages/math_stats_infer",
+  "registered_at": "2026-12-26T17:41:26Z"
+}

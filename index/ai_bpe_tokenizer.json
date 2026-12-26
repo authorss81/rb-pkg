@@ -1,0 +1,10 @@
+{
+  "name": "ai_bpe_tokenizer",
+  "version": "0.1.0",
+  "domain": "ai",
+  "concept_id": "ai_ai_bpe_tokenizer",
+  "description": "Byte-Pair Encoding (BPE) trainer, encoder, and decoder",
+  "repo": "authorss81/rb-packages",
+  "path": "packages/ai_bpe_tokenizer",
+  "registered_at": "2026-12-26T17:41:26Z"
+}

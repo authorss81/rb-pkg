@@ -1,0 +1,9 @@
+{
+  "concept_id": "math_math_matrix_linalg",
+  "domain": "math",
+  "canonical_package": "math_matrix_linalg",
+  "packages": [
+    "math_matrix_linalg"
+  ],
+  "updated_at": "2026-12-26T17:41:26Z"
+}

@@ -1,0 +1,9 @@
+{
+  "concept_id": "data_data_suffix_array",
+  "domain": "data",
+  "canonical_package": "data_suffix_array",
+  "packages": [
+    "data_suffix_array"
+  ],
+  "updated_at": "2026-12-26T17:41:26Z"
+}

@@ -1,0 +1,9 @@
+{
+  "concept_id": "ai_ai_vector_hnsw_lite",
+  "domain": "ai",
+  "canonical_package": "ai_vector_hnsw_lite",
+  "packages": [
+    "ai_vector_hnsw_lite"
+  ],
+  "updated_at": "2026-12-26T17:41:26Z"
+}

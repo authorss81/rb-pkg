@@ -1,0 +1,9 @@
+{
+  "concept_id": "sys_sys_circuit_pool",
+  "domain": "sys",
+  "canonical_package": "sys_circuit_pool",
+  "packages": [
+    "sys_circuit_pool"
+  ],
+  "updated_at": "2026-12-26T17:41:26Z"
+}

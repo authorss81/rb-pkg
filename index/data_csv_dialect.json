@@ -1,0 +1,10 @@
+{
+  "name": "data_csv_dialect",
+  "version": "0.1.0",
+  "domain": "data",
+  "concept_id": "data_data_csv_dialect",
+  "description": "RFC 4180 + custom-dialect CSV/TSV parser, writer, and record mapper",
+  "repo": "authorss81/rb-packages",
+  "path": "packages/data_csv_dialect",
+  "registered_at": "2026-12-26T17:41:26Z"
+}

@@ -1,0 +1,9 @@
+{
+  "concept_id": "cli_cli_arg_command",
+  "domain": "cli",
+  "canonical_package": "cli_arg_command",
+  "packages": [
+    "cli_arg_command"
+  ],
+  "updated_at": "2026-12-26T17:41:26Z"
+}

@@ -1,0 +1,9 @@
+{
+  "concept_id": "cli_cli_tui_layout",
+  "domain": "cli",
+  "canonical_package": "cli_tui_layout",
+  "packages": [
+    "cli_tui_layout"
+  ],
+  "updated_at": "2026-12-26T17:41:26Z"
+}
