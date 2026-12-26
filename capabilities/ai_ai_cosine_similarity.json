@@ -2,7 +2,7 @@
   "concept_id": "ai_ai_cosine_similarity",
   "owner": "authorss81",
   "primary_package": "ai_cosine_similarity",
-  "description": "ai_cosine_similarity Slice 2 Hardening: Edge cases, malformed inputs, spec compliance & stress tests",
-  "registered_at_epoch": 1797584311,
-  "registered_at_utc": "2026-12-18T08:58:31Z"
+  "description": "ai_cosine_similarity Slice 3 Hardening: Edge cases, malformed inputs, spec compliance & stress tests",
+  "registered_at_epoch": 1798255721,
+  "registered_at_utc": "2026-12-26T03:28:41Z"
 }
