@@ -1,0 +1,10 @@
+{
+  "name": "data_schema_form",
+  "version": "0.1.0",
+  "domain": "data",
+  "concept_id": "data_data_schema_form",
+  "description": "Declarative record and config schema validator with defaults",
+  "repo": "authorss81/rb-packages",
+  "path": "packages/data_schema_form",
+  "registered_at": "2026-12-26T13:10:53Z"
+}

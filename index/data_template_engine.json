@@ -1,0 +1,10 @@
+{
+  "name": "data_template_engine",
+  "version": "0.1.0",
+  "domain": "data",
+  "concept_id": "data_data_template_engine",
+  "description": "Safe string and HTML template renderer with conditionals and loops",
+  "repo": "authorss81/rb-packages",
+  "path": "packages/data_template_engine",
+  "registered_at": "2026-12-26T13:10:53Z"
+}

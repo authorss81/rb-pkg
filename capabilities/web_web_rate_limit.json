@@ -1,0 +1,9 @@
+{
+  "concept_id": "web_web_rate_limit",
+  "domain": "web",
+  "canonical_package": "web_rate_limit",
+  "packages": [
+    "web_rate_limit"
+  ],
+  "updated_at": "2026-12-26T13:10:53Z"
+}

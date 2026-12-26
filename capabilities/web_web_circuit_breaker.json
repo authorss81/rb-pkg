@@ -1,0 +1,9 @@
+{
+  "concept_id": "web_web_circuit_breaker",
+  "domain": "web",
+  "canonical_package": "web_circuit_breaker",
+  "packages": [
+    "web_circuit_breaker"
+  ],
+  "updated_at": "2026-12-26T13:10:53Z"
+}

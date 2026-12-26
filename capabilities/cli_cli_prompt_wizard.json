@@ -1,0 +1,9 @@
+{
+  "concept_id": "cli_cli_prompt_wizard",
+  "domain": "cli",
+  "canonical_package": "cli_prompt_wizard",
+  "packages": [
+    "cli_prompt_wizard"
+  ],
+  "updated_at": "2026-12-26T13:10:53Z"
+}

@@ -1,0 +1,10 @@
+{
+  "name": "web_rate_limit",
+  "version": "0.1.0",
+  "domain": "web",
+  "concept_id": "web_web_rate_limit",
+  "description": "Token bucket and sliding window rate limiter",
+  "repo": "authorss81/rb-packages",
+  "path": "packages/web_rate_limit",
+  "registered_at": "2026-12-26T13:10:53Z"
+}

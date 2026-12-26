@@ -1,0 +1,9 @@
+{
+  "concept_id": "sys_sys_lockfile",
+  "domain": "sys",
+  "canonical_package": "sys_lockfile",
+  "packages": [
+    "sys_lockfile"
+  ],
+  "updated_at": "2026-12-26T13:10:53Z"
+}

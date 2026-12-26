@@ -1,0 +1,9 @@
+{
+  "concept_id": "sys_sys_dotenv",
+  "domain": "sys",
+  "canonical_package": "sys_dotenv",
+  "packages": [
+    "sys_dotenv"
+  ],
+  "updated_at": "2026-12-26T13:10:53Z"
+}

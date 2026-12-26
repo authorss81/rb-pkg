@@ -1,0 +1,10 @@
+{
+  "name": "net_webhook_sig",
+  "version": "0.1.0",
+  "domain": "net",
+  "concept_id": "net_net_webhook_sig",
+  "description": "Webhook signature signer, verifier, and replay-protection guard",
+  "repo": "authorss81/rb-packages",
+  "path": "packages/net_webhook_sig",
+  "registered_at": "2026-12-26T13:10:53Z"
+}

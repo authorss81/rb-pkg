@@ -1,0 +1,10 @@
+{
+  "name": "cli_prompt_wizard",
+  "version": "0.1.0",
+  "domain": "cli",
+  "concept_id": "cli_cli_prompt_wizard",
+  "description": "Declarative CLI form wizard with validation, defaults, and conditional steps",
+  "repo": "authorss81/rb-packages",
+  "path": "packages/cli_prompt_wizard",
+  "registered_at": "2026-12-26T13:10:53Z"
+}

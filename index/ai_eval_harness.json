@@ -1,0 +1,10 @@
+{
+  "name": "ai_eval_harness",
+  "version": "0.1.0",
+  "domain": "ai",
+  "concept_id": "ai_ai_eval_harness",
+  "description": "LLM and prompt evaluation harness with rubrics, JSON checks, and scorecards",
+  "repo": "authorss81/rb-packages",
+  "path": "packages/ai_eval_harness",
+  "registered_at": "2026-12-26T13:10:53Z"
+}

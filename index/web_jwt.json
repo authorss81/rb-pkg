@@ -1,0 +1,10 @@
+{
+  "name": "web_jwt",
+  "version": "0.1.0",
+  "domain": "web",
+  "concept_id": "web_web_jwt",
+  "description": "JWT (JSON Web Token) builder, parser, and HS256 verifier",
+  "repo": "authorss81/rb-packages",
+  "path": "packages/web_jwt",
+  "registered_at": "2026-12-26T13:10:53Z"
+}

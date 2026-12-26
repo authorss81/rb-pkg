@@ -1,0 +1,9 @@
+{
+  "concept_id": "data_data_template_engine",
+  "domain": "data",
+  "canonical_package": "data_template_engine",
+  "packages": [
+    "data_template_engine"
+  ],
+  "updated_at": "2026-12-26T13:10:53Z"
+}
