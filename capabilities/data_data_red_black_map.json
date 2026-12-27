@@ -1,0 +1,9 @@
+{
+  "concept_id": "data_data_red_black_map",
+  "domain": "data",
+  "canonical_package": "data_red_black_map",
+  "packages": [
+    "data_red_black_map"
+  ],
+  "updated_at": "2026-12-27T14:02:20Z"
+}

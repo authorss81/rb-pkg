@@ -1,0 +1,10 @@
+{
+  "name": "web_url_builder",
+  "version": "0.1.0",
+  "domain": "web",
+  "concept_id": "web_web_url_builder",
+  "description": "WHATWG-style URL parser, query builder, percent-encoder, and relative URL resolver",
+  "repo": "authorss81/rb-packages",
+  "path": "packages/web_url_builder",
+  "registered_at": "2026-12-27T14:02:20Z"
+}

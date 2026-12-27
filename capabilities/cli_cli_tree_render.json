@@ -1,0 +1,9 @@
+{
+  "concept_id": "cli_cli_tree_render",
+  "domain": "cli",
+  "canonical_package": "cli_tree_render",
+  "packages": [
+    "cli_tree_render"
+  ],
+  "updated_at": "2026-12-27T14:02:20Z"
+}

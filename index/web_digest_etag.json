@@ -1,0 +1,10 @@
+{
+  "name": "web_digest_etag",
+  "version": "0.1.0",
+  "domain": "web",
+  "concept_id": "web_web_digest_etag",
+  "description": "RFC 9110 strong/weak ETag formatter, If-None-Match / If-Match conditional evaluator",
+  "repo": "authorss81/rb-packages",
+  "path": "packages/web_digest_etag",
+  "registered_at": "2026-12-27T14:02:20Z"
+}

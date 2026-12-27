@@ -1,0 +1,9 @@
+{
+  "concept_id": "cli_cli_progress_multi",
+  "domain": "cli",
+  "canonical_package": "cli_progress_multi",
+  "packages": [
+    "cli_progress_multi"
+  ],
+  "updated_at": "2026-12-27T14:02:20Z"
+}

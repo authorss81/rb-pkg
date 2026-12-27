@@ -1,0 +1,10 @@
+{
+  "name": "net_mqtt_packet",
+  "version": "0.1.0",
+  "domain": "net",
+  "concept_id": "net_net_mqtt_packet",
+  "description": "MQTT 3.1.1 / 5.0 fixed-header Remaining Length & CONNECT/PUBLISH/SUBSCRIBE packet codec",
+  "repo": "authorss81/rb-packages",
+  "path": "packages/net_mqtt_packet",
+  "registered_at": "2026-12-27T14:02:20Z"
+}

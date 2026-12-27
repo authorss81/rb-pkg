@@ -1,0 +1,10 @@
+{
+  "name": "cli_tree_render",
+  "version": "0.1.0",
+  "domain": "cli",
+  "concept_id": "cli_cli_tree_render",
+  "description": "Unicode/ASCII directory and hierarchy tree renderer with depth limit and size annotations",
+  "repo": "authorss81/rb-packages",
+  "path": "packages/cli_tree_render",
+  "registered_at": "2026-12-27T14:02:20Z"
+}

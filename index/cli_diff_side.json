@@ -1,0 +1,10 @@
+{
+  "name": "cli_diff_side",
+  "version": "0.1.0",
+  "domain": "cli",
+  "concept_id": "cli_cli_diff_side",
+  "description": "Side-by-side two-column diff renderer with line numbers, change markers, and truncation",
+  "repo": "authorss81/rb-packages",
+  "path": "packages/cli_diff_side",
+  "registered_at": "2026-12-27T14:02:20Z"
+}

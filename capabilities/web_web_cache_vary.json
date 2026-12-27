@@ -1,0 +1,9 @@
+{
+  "concept_id": "web_web_cache_vary",
+  "domain": "web",
+  "canonical_package": "web_cache_vary",
+  "packages": [
+    "web_cache_vary"
+  ],
+  "updated_at": "2026-12-27T14:02:20Z"
+}

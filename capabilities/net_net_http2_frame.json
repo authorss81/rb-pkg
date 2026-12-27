@@ -1,0 +1,9 @@
+{
+  "concept_id": "net_net_http2_frame",
+  "domain": "net",
+  "canonical_package": "net_http2_frame",
+  "packages": [
+    "net_http2_frame"
+  ],
+  "updated_at": "2026-12-27T14:02:20Z"
+}

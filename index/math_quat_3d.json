@@ -1,0 +1,10 @@
+{
+  "name": "math_quat_3d",
+  "version": "0.1.0",
+  "domain": "math",
+  "concept_id": "math_math_quat_3d",
+  "description": "3D quaternion & 3x3 rotation matrix algebra with SLERP, Euler conversion, and vector rotation",
+  "repo": "authorss81/rb-packages",
+  "path": "packages/math_quat_3d",
+  "registered_at": "2026-12-27T14:02:20Z"
+}

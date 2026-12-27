@@ -1,0 +1,9 @@
+{
+  "concept_id": "net_net_mqtt_packet",
+  "domain": "net",
+  "canonical_package": "net_mqtt_packet",
+  "packages": [
+    "net_mqtt_packet"
+  ],
+  "updated_at": "2026-12-27T14:02:20Z"
+}

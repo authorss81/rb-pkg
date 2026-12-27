@@ -1,0 +1,9 @@
+{
+  "concept_id": "sys_sys_lease_table",
+  "domain": "sys",
+  "canonical_package": "sys_lease_table",
+  "packages": [
+    "sys_lease_table"
+  ],
+  "updated_at": "2026-12-27T14:02:20Z"
+}

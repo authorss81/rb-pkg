@@ -1,0 +1,10 @@
+{
+  "name": "data_count_min_sketch",
+  "version": "0.1.0",
+  "domain": "data",
+  "concept_id": "data_data_count_min_sketch",
+  "description": "Count-Min Sketch & Conservative Update frequency estimator with heavy-hitter query",
+  "repo": "authorss81/rb-packages",
+  "path": "packages/data_count_min_sketch",
+  "registered_at": "2026-12-27T14:02:20Z"
+}

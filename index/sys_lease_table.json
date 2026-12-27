@@ -1,0 +1,10 @@
+{
+  "name": "sys_lease_table",
+  "version": "0.1.0",
+  "domain": "sys",
+  "concept_id": "sys_sys_lease_table",
+  "description": "Distributed lease manager with fencing tokens, TTL renewal, expiry sweep, and takeover",
+  "repo": "authorss81/rb-packages",
+  "path": "packages/sys_lease_table",
+  "registered_at": "2026-12-27T14:02:20Z"
+}

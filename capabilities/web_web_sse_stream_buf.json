@@ -1,0 +1,9 @@
+{
+  "concept_id": "web_web_sse_stream_buf",
+  "domain": "web",
+  "canonical_package": "web_sse_stream_buf",
+  "packages": [
+    "web_sse_stream_buf"
+  ],
+  "updated_at": "2026-12-27T14:02:20Z"
+}

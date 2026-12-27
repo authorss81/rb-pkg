@@ -1,0 +1,10 @@
+{
+  "name": "data_yaml_emit",
+  "version": "0.1.0",
+  "domain": "data",
+  "concept_id": "data_data_yaml_emit",
+  "description": "YAML 1.2 block/flow serializer with multi-document stream and anchor-safe formatting",
+  "repo": "authorss81/rb-packages",
+  "path": "packages/data_yaml_emit",
+  "registered_at": "2026-12-27T14:02:20Z"
+}

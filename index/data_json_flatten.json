@@ -1,0 +1,10 @@
+{
+  "name": "data_json_flatten",
+  "version": "0.1.0",
+  "domain": "data",
+  "concept_id": "data_data_json_flatten",
+  "description": "Flatten nested JSON-like records/lists into dotted/bracketed paths and unflatten back",
+  "repo": "authorss81/rb-packages",
+  "path": "packages/data_json_flatten",
+  "registered_at": "2026-12-27T14:02:20Z"
+}

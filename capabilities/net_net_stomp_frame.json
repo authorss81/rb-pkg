@@ -1,0 +1,9 @@
+{
+  "concept_id": "net_net_stomp_frame",
+  "domain": "net",
+  "canonical_package": "net_stomp_frame",
+  "packages": [
+    "net_stomp_frame"
+  ],
+  "updated_at": "2026-12-27T14:02:20Z"
+}

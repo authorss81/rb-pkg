@@ -1,0 +1,9 @@
+{
+  "concept_id": "math_math_bayes_naive",
+  "domain": "math",
+  "canonical_package": "math_bayes_naive",
+  "packages": [
+    "math_bayes_naive"
+  ],
+  "updated_at": "2026-12-27T14:02:20Z"
+}

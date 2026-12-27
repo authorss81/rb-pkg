@@ -1,0 +1,9 @@
+{
+  "concept_id": "sys_sys_audit_trail",
+  "domain": "sys",
+  "canonical_package": "sys_audit_trail",
+  "packages": [
+    "sys_audit_trail"
+  ],
+  "updated_at": "2026-12-27T14:02:20Z"
+}

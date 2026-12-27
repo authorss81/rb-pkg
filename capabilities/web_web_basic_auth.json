@@ -1,0 +1,9 @@
+{
+  "concept_id": "web_web_basic_auth",
+  "domain": "web",
+  "canonical_package": "web_basic_auth",
+  "packages": [
+    "web_basic_auth"
+  ],
+  "updated_at": "2026-12-27T14:02:20Z"
+}

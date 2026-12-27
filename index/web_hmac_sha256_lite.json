@@ -1,0 +1,10 @@
+{
+  "name": "web_hmac_sha256_lite",
+  "version": "0.1.0",
+  "domain": "web",
+  "concept_id": "web_web_hmac_sha256_lite",
+  "description": "Pure-Redblue SHA-256 and RFC 2104 HMAC-SHA256 message authentication with constant-time compare",
+  "repo": "authorss81/rb-packages",
+  "path": "packages/web_hmac_sha256_lite",
+  "registered_at": "2026-12-27T14:02:20Z"
+}

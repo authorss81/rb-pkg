@@ -1,0 +1,10 @@
+{
+  "name": "data_bitarray_pack",
+  "version": "0.1.0",
+  "domain": "data",
+  "concept_id": "data_data_bitarray_pack",
+  "description": "Fixed/dynamic bitset with bit_and, bit_or, bit_xor, popcount, and byte packing",
+  "repo": "authorss81/rb-packages",
+  "path": "packages/data_bitarray_pack",
+  "registered_at": "2026-12-27T14:02:20Z"
+}

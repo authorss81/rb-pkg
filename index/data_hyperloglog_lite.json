@@ -1,0 +1,10 @@
+{
+  "name": "data_hyperloglog_lite",
+  "version": "0.1.0",
+  "domain": "data",
+  "concept_id": "data_data_hyperloglog_lite",
+  "description": "HyperLogLog cardinality estimator with small-range linear counting and sketch merge",
+  "repo": "authorss81/rb-packages",
+  "path": "packages/data_hyperloglog_lite",
+  "registered_at": "2026-12-27T14:02:20Z"
+}

@@ -1,0 +1,9 @@
+{
+  "concept_id": "sys_sys_fsm_workflow",
+  "domain": "sys",
+  "canonical_package": "sys_fsm_workflow",
+  "packages": [
+    "sys_fsm_workflow"
+  ],
+  "updated_at": "2026-12-27T14:02:20Z"
+}

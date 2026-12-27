@@ -1,0 +1,9 @@
+{
+  "concept_id": "web_web_hmac_sha256_lite",
+  "domain": "web",
+  "canonical_package": "web_hmac_sha256_lite",
+  "packages": [
+    "web_hmac_sha256_lite"
+  ],
+  "updated_at": "2026-12-27T14:02:20Z"
+}

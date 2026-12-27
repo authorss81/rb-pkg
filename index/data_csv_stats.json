@@ -1,0 +1,10 @@
+{
+  "name": "data_csv_stats",
+  "version": "0.1.0",
+  "domain": "data",
+  "concept_id": "data_data_csv_stats",
+  "description": "CSV column profiler computing count, nulls, min/max, mean, stddev, and quantiles",
+  "repo": "authorss81/rb-packages",
+  "path": "packages/data_csv_stats",
+  "registered_at": "2026-12-27T14:02:20Z"
+}

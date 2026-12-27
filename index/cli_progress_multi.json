@@ -1,0 +1,10 @@
+{
+  "name": "cli_progress_multi",
+  "version": "0.1.0",
+  "domain": "cli",
+  "concept_id": "cli_cli_progress_multi",
+  "description": "Multi-bar terminal progress renderer with ETA, throughput, bytes formatting, and state badges",
+  "repo": "authorss81/rb-packages",
+  "path": "packages/cli_progress_multi",
+  "registered_at": "2026-12-27T14:02:20Z"
+}

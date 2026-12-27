@@ -1,0 +1,9 @@
+{
+  "concept_id": "data_data_json_flatten",
+  "domain": "data",
+  "canonical_package": "data_json_flatten",
+  "packages": [
+    "data_json_flatten"
+  ],
+  "updated_at": "2026-12-27T14:02:20Z"
+}

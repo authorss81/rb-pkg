@@ -1,0 +1,9 @@
+{
+  "concept_id": "web_web_rate_sliding_log",
+  "domain": "web",
+  "canonical_package": "web_rate_sliding_log",
+  "packages": [
+    "web_rate_sliding_log"
+  ],
+  "updated_at": "2026-12-27T14:02:20Z"
+}

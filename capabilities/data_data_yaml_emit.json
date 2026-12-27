@@ -1,0 +1,9 @@
+{
+  "concept_id": "data_data_yaml_emit",
+  "domain": "data",
+  "canonical_package": "data_yaml_emit",
+  "packages": [
+    "data_yaml_emit"
+  ],
+  "updated_at": "2026-12-27T14:02:20Z"
+}

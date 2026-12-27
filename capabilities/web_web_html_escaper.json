@@ -1,0 +1,9 @@
+{
+  "concept_id": "web_web_html_escaper",
+  "domain": "web",
+  "canonical_package": "web_html_escaper",
+  "packages": [
+    "web_html_escaper"
+  ],
+  "updated_at": "2026-12-27T14:02:20Z"
+}

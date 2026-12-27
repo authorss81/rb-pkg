@@ -1,0 +1,9 @@
+{
+  "concept_id": "web_web_graphql_vars",
+  "domain": "web",
+  "canonical_package": "web_graphql_vars",
+  "packages": [
+    "web_graphql_vars"
+  ],
+  "updated_at": "2026-12-27T14:02:20Z"
+}

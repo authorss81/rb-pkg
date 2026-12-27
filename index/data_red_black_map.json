@@ -1,0 +1,10 @@
+{
+  "name": "data_red_black_map",
+  "version": "0.1.0",
+  "domain": "data",
+  "concept_id": "data_data_red_black_map",
+  "description": "Ordered balanced map (2-3 / red-black semantics) with floor, ceiling, and range queries",
+  "repo": "authorss81/rb-packages",
+  "path": "packages/data_red_black_map",
+  "registered_at": "2026-12-27T14:02:20Z"
+}

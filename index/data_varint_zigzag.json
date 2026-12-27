@@ -1,0 +1,10 @@
+{
+  "name": "data_varint_zigzag",
+  "version": "0.1.0",
+  "domain": "data",
+  "concept_id": "data_data_varint_zigzag",
+  "description": "LEB128 unsigned varint and Protobuf ZigZag signed 53-bit integer codec",
+  "repo": "authorss81/rb-packages",
+  "path": "packages/data_varint_zigzag",
+  "registered_at": "2026-12-27T14:02:20Z"
+}

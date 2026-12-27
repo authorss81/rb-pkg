@@ -1,0 +1,10 @@
+{
+  "name": "net_redis_resp3",
+  "version": "0.1.0",
+  "domain": "net",
+  "concept_id": "net_net_redis_resp3",
+  "description": "Redis RESP2/RESP3 incremental frame parser and command serializer",
+  "repo": "authorss81/rb-packages",
+  "path": "packages/net_redis_resp3",
+  "registered_at": "2026-12-27T14:02:20Z"
+}

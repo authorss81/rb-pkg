@@ -1,0 +1,9 @@
+{
+  "concept_id": "web_web_digest_etag",
+  "domain": "web",
+  "canonical_package": "web_digest_etag",
+  "packages": [
+    "web_digest_etag"
+  ],
+  "updated_at": "2026-12-27T14:02:20Z"
+}

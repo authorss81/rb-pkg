@@ -1,0 +1,10 @@
+{
+  "name": "cli_markdown_ansi",
+  "version": "0.1.0",
+  "domain": "cli",
+  "concept_id": "cli_cli_markdown_ansi",
+  "description": "Markdown-to-ANSI terminal renderer supporting headings, lists, code fences, and inline styles",
+  "repo": "authorss81/rb-packages",
+  "path": "packages/cli_markdown_ansi",
+  "registered_at": "2026-12-27T14:02:20Z"
+}

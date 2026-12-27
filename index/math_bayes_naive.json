@@ -1,0 +1,10 @@
+{
+  "name": "math_bayes_naive",
+  "version": "0.1.0",
+  "domain": "math",
+  "concept_id": "math_math_bayes_naive",
+  "description": "Gaussian & Multinomial Naive Bayes classifier with log-sum-exp normalization and CV metrics",
+  "repo": "authorss81/rb-packages",
+  "path": "packages/math_bayes_naive",
+  "registered_at": "2026-12-27T14:02:20Z"
+}

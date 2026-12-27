@@ -1,0 +1,10 @@
+{
+  "name": "math_ode_rk4",
+  "version": "0.1.0",
+  "domain": "math",
+  "concept_id": "math_math_ode_rk4",
+  "description": "4th-order Runge-Kutta (RK4) ODE system integrator with adaptive step-doubling and convergence checks",
+  "repo": "authorss81/rb-packages",
+  "path": "packages/math_ode_rk4",
+  "registered_at": "2026-12-27T14:02:20Z"
+}

@@ -1,0 +1,10 @@
+{
+  "name": "web_cache_vary",
+  "version": "0.1.0",
+  "domain": "web",
+  "concept_id": "web_web_cache_vary",
+  "description": "RFC 9111 Cache-Control directive parser, Vary header matcher, and freshness calculator",
+  "repo": "authorss81/rb-packages",
+  "path": "packages/web_cache_vary",
+  "registered_at": "2026-12-27T14:02:20Z"
+}

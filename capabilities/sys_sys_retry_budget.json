@@ -1,0 +1,9 @@
+{
+  "concept_id": "sys_sys_retry_budget",
+  "domain": "sys",
+  "canonical_package": "sys_retry_budget",
+  "packages": [
+    "sys_retry_budget"
+  ],
+  "updated_at": "2026-12-27T14:02:20Z"
+}

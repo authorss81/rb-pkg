@@ -1,0 +1,9 @@
+{
+  "concept_id": "data_data_rabin_karp",
+  "domain": "data",
+  "canonical_package": "data_rabin_karp",
+  "packages": [
+    "data_rabin_karp"
+  ],
+  "updated_at": "2026-12-27T14:02:20Z"
+}

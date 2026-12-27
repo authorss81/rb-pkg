@@ -1,0 +1,10 @@
+{
+  "name": "net_http2_frame",
+  "version": "0.1.0",
+  "domain": "net",
+  "concept_id": "net_net_http2_frame",
+  "description": "RFC 9113 HTTP/2 9-byte frame header & DATA/HEADERS/SETTINGS/PING/WINDOW_UPDATE wire codec",
+  "repo": "authorss81/rb-packages",
+  "path": "packages/net_http2_frame",
+  "registered_at": "2026-12-27T14:02:20Z"
+}

@@ -1,0 +1,10 @@
+{
+  "name": "data_lru_k_cache",
+  "version": "0.1.0",
+  "domain": "data",
+  "concept_id": "data_data_lru_k_cache",
+  "description": "LRU-K eviction cache tracking K-th backward access distance with TTL support",
+  "repo": "authorss81/rb-packages",
+  "path": "packages/data_lru_k_cache",
+  "registered_at": "2026-12-27T14:02:20Z"
+}

@@ -1,0 +1,10 @@
+{
+  "name": "ai_edit_rerank",
+  "version": "0.1.0",
+  "domain": "ai",
+  "concept_id": "ai_ai_edit_rerank",
+  "description": "Hybrid BM25 + vector Reciprocal Rank Fusion (RRF), MMR diversity reranker, and MRR/NDCG metrics",
+  "repo": "authorss81/rb-packages",
+  "path": "packages/ai_edit_rerank",
+  "registered_at": "2026-12-27T14:02:20Z"
+}

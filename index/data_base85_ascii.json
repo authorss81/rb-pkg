@@ -1,0 +1,10 @@
+{
+  "name": "data_base85_ascii",
+  "version": "0.1.0",
+  "domain": "data",
+  "concept_id": "data_data_base85_ascii",
+  "description": "RFC 1924 / Ascii85 (~<...~>) encoder and decoder with whitespace tolerance",
+  "repo": "authorss81/rb-packages",
+  "path": "packages/data_base85_ascii",
+  "registered_at": "2026-12-27T14:02:20Z"
+}

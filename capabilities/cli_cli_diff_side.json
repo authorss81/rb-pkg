@@ -1,0 +1,9 @@
+{
+  "concept_id": "cli_cli_diff_side",
+  "domain": "cli",
+  "canonical_package": "cli_diff_side",
+  "packages": [
+    "cli_diff_side"
+  ],
+  "updated_at": "2026-12-27T14:02:20Z"
+}

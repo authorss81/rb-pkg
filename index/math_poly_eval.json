@@ -1,0 +1,10 @@
+{
+  "name": "math_poly_eval",
+  "version": "0.1.0",
+  "domain": "math",
+  "concept_id": "math_math_poly_eval",
+  "description": "Dense polynomial arithmetic: Horner evaluation, add/mul/divmod, derivative, integral, and Lagrange",
+  "repo": "authorss81/rb-packages",
+  "path": "packages/math_poly_eval",
+  "registered_at": "2026-12-27T14:02:20Z"
+}

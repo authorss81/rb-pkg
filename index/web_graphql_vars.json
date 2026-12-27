@@ -1,0 +1,10 @@
+{
+  "name": "web_graphql_vars",
+  "version": "0.1.0",
+  "domain": "web",
+  "concept_id": "web_web_graphql_vars",
+  "description": "GraphQL variable validator, default coercer, and selection-set path projector",
+  "repo": "authorss81/rb-packages",
+  "path": "packages/web_graphql_vars",
+  "registered_at": "2026-12-27T14:02:20Z"
+}

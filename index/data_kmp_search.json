@@ -1,0 +1,10 @@
+{
+  "name": "data_kmp_search",
+  "version": "0.1.0",
+  "domain": "data",
+  "concept_id": "data_data_kmp_search",
+  "description": "Knuth-Morris-Pratt linear-time substring matcher with LPS table and Z-algorithm",
+  "repo": "authorss81/rb-packages",
+  "path": "packages/data_kmp_search",
+  "registered_at": "2026-12-27T14:02:20Z"
+}

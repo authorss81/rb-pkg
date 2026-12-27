@@ -1,0 +1,9 @@
+{
+  "concept_id": "data_data_segment_tree",
+  "domain": "data",
+  "canonical_package": "data_segment_tree",
+  "packages": [
+    "data_segment_tree"
+  ],
+  "updated_at": "2026-12-27T14:02:20Z"
+}

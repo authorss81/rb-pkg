@@ -1,0 +1,10 @@
+{
+  "name": "data_graph_topo",
+  "version": "0.1.0",
+  "domain": "data",
+  "concept_id": "data_data_graph_topo",
+  "description": "Directed/weighted graph algorithms: topological sort, SCC Tarjan, Dijkstra, and Bellman-Ford",
+  "repo": "authorss81/rb-packages",
+  "path": "packages/data_graph_topo",
+  "registered_at": "2026-12-27T14:02:20Z"
+}

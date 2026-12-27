@@ -1,0 +1,10 @@
+{
+  "name": "data_segment_tree",
+  "version": "0.1.0",
+  "domain": "data",
+  "concept_id": "data_data_segment_tree",
+  "description": "Iterative segment tree with lazy propagation for range sum/min/max and range updates",
+  "repo": "authorss81/rb-packages",
+  "path": "packages/data_segment_tree",
+  "registered_at": "2026-12-27T14:02:20Z"
+}

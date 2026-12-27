@@ -1,0 +1,9 @@
+{
+  "concept_id": "data_data_kmp_search",
+  "domain": "data",
+  "canonical_package": "data_kmp_search",
+  "packages": [
+    "data_kmp_search"
+  ],
+  "updated_at": "2026-12-27T14:02:20Z"
+}

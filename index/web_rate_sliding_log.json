@@ -1,0 +1,10 @@
+{
+  "name": "web_rate_sliding_log",
+  "version": "0.1.0",
+  "domain": "web",
+  "concept_id": "web_web_rate_sliding_log",
+  "description": "Sliding-window request log rate limiter with burst allowance and Retry-After computation",
+  "repo": "authorss81/rb-packages",
+  "path": "packages/web_rate_sliding_log",
+  "registered_at": "2026-12-27T14:02:20Z"
+}

@@ -1,0 +1,10 @@
+{
+  "name": "data_xml_builder",
+  "version": "0.1.0",
+  "domain": "data",
+  "concept_id": "data_data_xml_builder",
+  "description": "XML 1.0 programmatic document builder with namespaces, attributes, CDATA, and escaping",
+  "repo": "authorss81/rb-packages",
+  "path": "packages/data_xml_builder",
+  "registered_at": "2026-12-27T14:02:20Z"
+}

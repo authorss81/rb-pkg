@@ -1,0 +1,10 @@
+{
+  "name": "ai_guardrail_pii",
+  "version": "0.1.0",
+  "domain": "ai",
+  "concept_id": "ai_ai_guardrail_pii",
+  "description": "PII detector and redactor (email, phone, SSN, card Luhn, API keys) with overlap resolution",
+  "repo": "authorss81/rb-packages",
+  "path": "packages/ai_guardrail_pii",
+  "registered_at": "2026-12-27T14:02:20Z"
+}

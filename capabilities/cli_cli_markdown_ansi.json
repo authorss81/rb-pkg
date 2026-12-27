@@ -1,0 +1,9 @@
+{
+  "concept_id": "cli_cli_markdown_ansi",
+  "domain": "cli",
+  "canonical_package": "cli_markdown_ansi",
+  "packages": [
+    "cli_markdown_ansi"
+  ],
+  "updated_at": "2026-12-27T14:02:20Z"
+}

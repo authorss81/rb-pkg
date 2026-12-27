@@ -1,0 +1,9 @@
+{
+  "concept_id": "data_data_graph_topo",
+  "domain": "data",
+  "canonical_package": "data_graph_topo",
+  "packages": [
+    "data_graph_topo"
+  ],
+  "updated_at": "2026-12-27T14:02:20Z"
+}

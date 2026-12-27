@@ -1,0 +1,10 @@
+{
+  "name": "web_sse_stream_buf",
+  "version": "0.1.0",
+  "domain": "web",
+  "concept_id": "web_web_sse_stream_buf",
+  "description": "Server-Sent Events (SSE) incremental stream parser, event formatter, and Last-Event-ID replay buffer",
+  "repo": "authorss81/rb-packages",
+  "path": "packages/web_sse_stream_buf",
+  "registered_at": "2026-12-27T14:02:20Z"
+}

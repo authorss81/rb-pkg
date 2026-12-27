@@ -1,0 +1,10 @@
+{
+  "name": "math_complex_ops",
+  "version": "0.1.0",
+  "domain": "math",
+  "concept_id": "math_math_complex_ops",
+  "description": "Complex number arithmetic, polar conversion, roots, exp/log/trig, and Mandelbrot/DFT helpers",
+  "repo": "authorss81/rb-packages",
+  "path": "packages/math_complex_ops",
+  "registered_at": "2026-12-27T14:02:20Z"
+}

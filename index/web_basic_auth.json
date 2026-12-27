@@ -1,0 +1,10 @@
+{
+  "name": "web_basic_auth",
+  "version": "0.1.0",
+  "domain": "web",
+  "concept_id": "web_web_basic_auth",
+  "description": "HTTP Basic & Bearer Authorization header parser, builder, and constant-time verifier",
+  "repo": "authorss81/rb-packages",
+  "path": "packages/web_basic_auth",
+  "registered_at": "2026-12-27T14:02:20Z"
+}

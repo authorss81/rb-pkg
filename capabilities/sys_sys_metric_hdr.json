@@ -1,0 +1,9 @@
+{
+  "concept_id": "sys_sys_metric_hdr",
+  "domain": "sys",
+  "canonical_package": "sys_metric_hdr",
+  "packages": [
+    "sys_metric_hdr"
+  ],
+  "updated_at": "2026-12-27T14:02:20Z"
+}

@@ -1,0 +1,10 @@
+{
+  "name": "net_stomp_frame",
+  "version": "0.1.0",
+  "domain": "net",
+  "concept_id": "net_net_stomp_frame",
+  "description": "STOMP 1.2 frame parser and serializer with header escaping and heartbeat handling",
+  "repo": "authorss81/rb-packages",
+  "path": "packages/net_stomp_frame",
+  "registered_at": "2026-12-27T14:02:20Z"
+}

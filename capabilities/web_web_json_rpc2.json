@@ -1,0 +1,9 @@
+{
+  "concept_id": "web_web_json_rpc2",
+  "domain": "web",
+  "canonical_package": "web_json_rpc2",
+  "packages": [
+    "web_json_rpc2"
+  ],
+  "updated_at": "2026-12-27T14:02:20Z"
+}
