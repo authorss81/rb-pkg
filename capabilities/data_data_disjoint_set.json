@@ -1,0 +1,9 @@
+{
+  "concept_id": "data_data_disjoint_set",
+  "domain": "data",
+  "canonical_package": "data_disjoint_set",
+  "packages": [
+    "data_disjoint_set"
+  ],
+  "updated_at": "2026-12-27T02:25:09Z"
+}

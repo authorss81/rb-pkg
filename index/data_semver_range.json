@@ -1,0 +1,10 @@
+{
+  "name": "data_semver_range",
+  "version": "0.1.0",
+  "domain": "data",
+  "concept_id": "data_data_semver_range",
+  "description": "SemVer 2.0.0 parser, comparator, and npm/Cargo range matcher",
+  "repo": "authorss81/rb-packages",
+  "path": "packages/data_semver_range",
+  "registered_at": "2026-12-27T02:25:09Z"
+}

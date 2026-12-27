@@ -1,0 +1,10 @@
+{
+  "name": "math_fft_radix2",
+  "version": "0.1.0",
+  "domain": "math",
+  "concept_id": "math_math_fft_radix2",
+  "description": "Iterative Cooley-Tukey Radix-2 FFT, IFFT, zero-padding, and magnitude spectrum",
+  "repo": "authorss81/rb-packages",
+  "path": "packages/math_fft_radix2",
+  "registered_at": "2026-12-27T02:25:09Z"
+}

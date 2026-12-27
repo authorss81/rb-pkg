@@ -1,0 +1,9 @@
+{
+  "concept_id": "net_net_dns_wire",
+  "domain": "net",
+  "canonical_package": "net_dns_wire",
+  "packages": [
+    "net_dns_wire"
+  ],
+  "updated_at": "2026-12-27T02:25:09Z"
+}

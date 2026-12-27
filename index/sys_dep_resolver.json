@@ -1,0 +1,10 @@
+{
+  "name": "sys_dep_resolver",
+  "version": "0.1.0",
+  "domain": "sys",
+  "concept_id": "sys_sys_dep_resolver",
+  "description": "Topological dependency resolver (Kahn's algorithm) with missing-dep & cycle detection",
+  "repo": "authorss81/rb-packages",
+  "path": "packages/sys_dep_resolver",
+  "registered_at": "2026-12-27T02:25:09Z"
+}

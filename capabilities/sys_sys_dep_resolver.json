@@ -1,0 +1,9 @@
+{
+  "concept_id": "sys_sys_dep_resolver",
+  "domain": "sys",
+  "canonical_package": "sys_dep_resolver",
+  "packages": [
+    "sys_dep_resolver"
+  ],
+  "updated_at": "2026-12-27T02:25:09Z"
+}

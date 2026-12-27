@@ -1,0 +1,9 @@
+{
+  "concept_id": "data_data_rope_text",
+  "domain": "data",
+  "canonical_package": "data_rope_text",
+  "packages": [
+    "data_rope_text"
+  ],
+  "updated_at": "2026-12-27T02:25:09Z"
+}

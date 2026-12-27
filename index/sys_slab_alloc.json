@@ -1,0 +1,10 @@
+{
+  "name": "sys_slab_alloc",
+  "version": "0.1.0",
+  "domain": "sys",
+  "concept_id": "sys_sys_slab_alloc",
+  "description": "Fixed-slot Slab / Free-list allocator simulator with double-free detection & stats",
+  "repo": "authorss81/rb-packages",
+  "path": "packages/sys_slab_alloc",
+  "registered_at": "2026-12-27T02:25:09Z"
+}

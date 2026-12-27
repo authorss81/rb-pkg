@@ -1,0 +1,9 @@
+{
+  "concept_id": "math_math_fft_radix2",
+  "domain": "math",
+  "canonical_package": "math_fft_radix2",
+  "packages": [
+    "math_fft_radix2"
+  ],
+  "updated_at": "2026-12-27T02:25:09Z"
+}

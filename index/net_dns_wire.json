@@ -1,0 +1,10 @@
+{
+  "name": "net_dns_wire",
+  "version": "0.1.0",
+  "domain": "net",
+  "concept_id": "net_net_dns_wire",
+  "description": "RFC 1035 DNS wire packet builder and parser with QNAME label compression",
+  "repo": "authorss81/rb-packages",
+  "path": "packages/net_dns_wire",
+  "registered_at": "2026-12-27T02:25:09Z"
+}

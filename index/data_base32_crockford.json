@@ -1,0 +1,10 @@
+{
+  "name": "data_base32_crockford",
+  "version": "0.1.0",
+  "domain": "data",
+  "concept_id": "data_data_base32_crockford",
+  "description": "Crockford Base32 encoder/decoder with normalization & mod-37 check symbol",
+  "repo": "authorss81/rb-packages",
+  "path": "packages/data_base32_crockford",
+  "registered_at": "2026-12-27T02:25:09Z"
+}

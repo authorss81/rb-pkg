@@ -1,0 +1,9 @@
+{
+  "concept_id": "crypto_crypto_totp_hotp",
+  "domain": "crypto",
+  "canonical_package": "crypto_totp_hotp",
+  "packages": [
+    "crypto_totp_hotp"
+  ],
+  "updated_at": "2026-12-27T02:25:09Z"
+}

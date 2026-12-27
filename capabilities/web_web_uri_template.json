@@ -1,0 +1,9 @@
+{
+  "concept_id": "web_web_uri_template",
+  "domain": "web",
+  "canonical_package": "web_uri_template",
+  "packages": [
+    "web_uri_template"
+  ],
+  "updated_at": "2026-12-27T02:25:09Z"
+}

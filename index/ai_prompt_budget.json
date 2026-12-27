@@ -1,0 +1,10 @@
+{
+  "name": "ai_prompt_budget",
+  "version": "0.1.0",
+  "domain": "ai",
+  "concept_id": "ai_ai_prompt_budget",
+  "description": "LLM token estimator and priority-based context window packer",
+  "repo": "authorss81/rb-packages",
+  "path": "packages/ai_prompt_budget",
+  "registered_at": "2026-12-27T02:25:09Z"
+}

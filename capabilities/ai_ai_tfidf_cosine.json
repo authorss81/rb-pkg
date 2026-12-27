@@ -1,0 +1,9 @@
+{
+  "concept_id": "ai_ai_tfidf_cosine",
+  "domain": "ai",
+  "canonical_package": "ai_tfidf_cosine",
+  "packages": [
+    "ai_tfidf_cosine"
+  ],
+  "updated_at": "2026-12-27T02:25:09Z"
+}

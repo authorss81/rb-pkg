@@ -1,0 +1,9 @@
+{
+  "concept_id": "data_data_json_merge_patch",
+  "domain": "data",
+  "canonical_package": "data_json_merge_patch",
+  "packages": [
+    "data_json_merge_patch"
+  ],
+  "updated_at": "2026-12-27T02:25:09Z"
+}

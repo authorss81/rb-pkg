@@ -1,0 +1,10 @@
+{
+  "name": "web_signed_url",
+  "version": "0.1.0",
+  "domain": "web",
+  "concept_id": "web_web_signed_url",
+  "description": "Time-limited presigned URL generator and constant-time verifier",
+  "repo": "authorss81/rb-packages",
+  "path": "packages/web_signed_url",
+  "registered_at": "2026-12-27T02:25:09Z"
+}

@@ -1,0 +1,9 @@
+{
+  "concept_id": "math_math_bigint_str",
+  "domain": "math",
+  "canonical_package": "math_bigint_str",
+  "packages": [
+    "math_bigint_str"
+  ],
+  "updated_at": "2026-12-27T02:25:09Z"
+}

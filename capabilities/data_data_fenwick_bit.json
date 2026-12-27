@@ -1,0 +1,9 @@
+{
+  "concept_id": "data_data_fenwick_bit",
+  "domain": "data",
+  "canonical_package": "data_fenwick_bit",
+  "packages": [
+    "data_fenwick_bit"
+  ],
+  "updated_at": "2026-12-27T02:25:09Z"
+}

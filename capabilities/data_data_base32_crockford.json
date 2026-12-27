@@ -1,0 +1,9 @@
+{
+  "concept_id": "data_data_base32_crockford",
+  "domain": "data",
+  "canonical_package": "data_base32_crockford",
+  "packages": [
+    "data_base32_crockford"
+  ],
+  "updated_at": "2026-12-27T02:25:09Z"
+}

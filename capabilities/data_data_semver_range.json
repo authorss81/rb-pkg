@@ -1,0 +1,9 @@
+{
+  "concept_id": "data_data_semver_range",
+  "domain": "data",
+  "canonical_package": "data_semver_range",
+  "packages": [
+    "data_semver_range"
+  ],
+  "updated_at": "2026-12-27T02:25:09Z"
+}

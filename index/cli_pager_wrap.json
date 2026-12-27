@@ -1,0 +1,10 @@
+{
+  "name": "cli_pager_wrap",
+  "version": "0.1.0",
+  "domain": "cli",
+  "concept_id": "cli_cli_pager_wrap",
+  "description": "Word-wrapping line folder, line-numbered formatter, and viewport pager",
+  "repo": "authorss81/rb-packages",
+  "path": "packages/cli_pager_wrap",
+  "registered_at": "2026-12-27T02:25:09Z"
+}

@@ -1,0 +1,9 @@
+{
+  "concept_id": "data_data_glob_matcher",
+  "domain": "data",
+  "canonical_package": "data_glob_matcher",
+  "packages": [
+    "data_glob_matcher"
+  ],
+  "updated_at": "2026-12-27T02:25:09Z"
+}

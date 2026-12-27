@@ -1,0 +1,10 @@
+{
+  "name": "web_robots_txt",
+  "version": "0.1.0",
+  "domain": "web",
+  "concept_id": "web_web_robots_txt",
+  "description": "RFC 9309 robots.txt parser and longest-match URL crawl allowance evaluator",
+  "repo": "authorss81/rb-packages",
+  "path": "packages/web_robots_txt",
+  "registered_at": "2026-12-27T02:25:09Z"
+}

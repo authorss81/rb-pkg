@@ -1,0 +1,10 @@
+{
+  "name": "web_csp_nonce",
+  "version": "0.1.0",
+  "domain": "web",
+  "concept_id": "web_web_csp_nonce",
+  "description": "Content-Security-Policy (CSP Level 3) parser, nonce injector, and directive serializer",
+  "repo": "authorss81/rb-packages",
+  "path": "packages/web_csp_nonce",
+  "registered_at": "2026-12-27T02:25:09Z"
+}

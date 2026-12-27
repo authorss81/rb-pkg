@@ -1,0 +1,10 @@
+{
+  "name": "crypto_totp_hotp",
+  "version": "0.1.0",
+  "domain": "crypto",
+  "concept_id": "crypto_crypto_totp_hotp",
+  "description": "RFC 4226 HOTP & RFC 6238 TOTP generator/verifier with skew window",
+  "repo": "authorss81/rb-packages",
+  "path": "packages/crypto_totp_hotp",
+  "registered_at": "2026-12-27T02:25:09Z"
+}

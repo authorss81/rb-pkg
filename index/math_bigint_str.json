@@ -1,0 +1,10 @@
+{
+  "name": "math_bigint_str",
+  "version": "0.1.0",
+  "domain": "math",
+  "concept_id": "math_math_bigint_str",
+  "description": "Arbitrary-precision signed decimal BigInt arithmetic (add, sub, mul, cmp)",
+  "repo": "authorss81/rb-packages",
+  "path": "packages/math_bigint_str",
+  "registered_at": "2026-12-27T02:25:09Z"
+}

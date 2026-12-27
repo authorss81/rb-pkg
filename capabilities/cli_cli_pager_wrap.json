@@ -1,0 +1,9 @@
+{
+  "concept_id": "cli_cli_pager_wrap",
+  "domain": "cli",
+  "canonical_package": "cli_pager_wrap",
+  "packages": [
+    "cli_pager_wrap"
+  ],
+  "updated_at": "2026-12-27T02:25:09Z"
+}

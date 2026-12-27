@@ -1,0 +1,10 @@
+{
+  "name": "net_cidr_trie",
+  "version": "0.1.0",
+  "domain": "net",
+  "concept_id": "net_net_cidr_trie",
+  "description": "IPv4 CIDR parser, subnet calculator, and longest-prefix-match routing table",
+  "repo": "authorss81/rb-packages",
+  "path": "packages/net_cidr_trie",
+  "registered_at": "2026-12-27T02:25:09Z"
+}

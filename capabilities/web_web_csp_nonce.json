@@ -1,0 +1,9 @@
+{
+  "concept_id": "web_web_csp_nonce",
+  "domain": "web",
+  "canonical_package": "web_csp_nonce",
+  "packages": [
+    "web_csp_nonce"
+  ],
+  "updated_at": "2026-12-27T02:25:09Z"
+}

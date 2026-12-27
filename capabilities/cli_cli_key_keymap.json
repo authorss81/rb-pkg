@@ -1,0 +1,9 @@
+{
+  "concept_id": "cli_cli_key_keymap",
+  "domain": "cli",
+  "canonical_package": "cli_key_keymap",
+  "packages": [
+    "cli_key_keymap"
+  ],
+  "updated_at": "2026-12-27T02:25:09Z"
+}

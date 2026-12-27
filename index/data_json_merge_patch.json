@@ -1,0 +1,10 @@
+{
+  "name": "data_json_merge_patch",
+  "version": "0.1.0",
+  "domain": "data",
+  "concept_id": "data_data_json_merge_patch",
+  "description": "RFC 7396 JSON Merge Patch applier and minimal diff patch generator",
+  "repo": "authorss81/rb-packages",
+  "path": "packages/data_json_merge_patch",
+  "registered_at": "2026-12-27T02:25:09Z"
+}

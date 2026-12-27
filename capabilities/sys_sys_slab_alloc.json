@@ -1,0 +1,9 @@
+{
+  "concept_id": "sys_sys_slab_alloc",
+  "domain": "sys",
+  "canonical_package": "sys_slab_alloc",
+  "packages": [
+    "sys_slab_alloc"
+  ],
+  "updated_at": "2026-12-27T02:25:09Z"
+}

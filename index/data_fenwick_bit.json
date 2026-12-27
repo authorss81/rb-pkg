@@ -1,0 +1,10 @@
+{
+  "name": "data_fenwick_bit",
+  "version": "0.1.0",
+  "domain": "data",
+  "concept_id": "data_data_fenwick_bit",
+  "description": "Fenwick Tree (Binary Indexed Tree) for O(log n) prefix sums & range queries",
+  "repo": "authorss81/rb-packages",
+  "path": "packages/data_fenwick_bit",
+  "registered_at": "2026-12-27T02:25:09Z"
+}

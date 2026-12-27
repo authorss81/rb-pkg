@@ -1,0 +1,10 @@
+{
+  "name": "web_uri_template",
+  "version": "0.1.0",
+  "domain": "web",
+  "concept_id": "web_web_uri_template",
+  "description": "RFC 6570 URI Template Level 1-3 expander",
+  "repo": "authorss81/rb-packages",
+  "path": "packages/web_uri_template",
+  "registered_at": "2026-12-27T02:25:09Z"
+}

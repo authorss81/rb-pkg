@@ -1,0 +1,10 @@
+{
+  "name": "math_expr_ast",
+  "version": "0.1.0",
+  "domain": "math",
+  "concept_id": "math_math_expr_ast",
+  "description": "Shunting-yard math expression compiler & RPN evaluator with variables and functions",
+  "repo": "authorss81/rb-packages",
+  "path": "packages/math_expr_ast",
+  "registered_at": "2026-12-27T02:25:09Z"
+}

@@ -1,0 +1,10 @@
+{
+  "name": "data_diff_myers",
+  "version": "0.1.0",
+  "domain": "data",
+  "concept_id": "data_data_diff_myers",
+  "description": "Shortest-edit-script line/sequence diff and unified patch formatter/applier",
+  "repo": "authorss81/rb-packages",
+  "path": "packages/data_diff_myers",
+  "registered_at": "2026-12-27T02:25:09Z"
+}

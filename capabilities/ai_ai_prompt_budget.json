@@ -1,0 +1,9 @@
+{
+  "concept_id": "ai_ai_prompt_budget",
+  "domain": "ai",
+  "canonical_package": "ai_prompt_budget",
+  "packages": [
+    "ai_prompt_budget"
+  ],
+  "updated_at": "2026-12-27T02:25:09Z"
+}

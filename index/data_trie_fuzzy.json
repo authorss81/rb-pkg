@@ -1,0 +1,10 @@
+{
+  "name": "data_trie_fuzzy",
+  "version": "0.1.0",
+  "domain": "data",
+  "concept_id": "data_data_trie_fuzzy",
+  "description": "Prefix trie + Levenshtein edit-distance fuzzy matcher & top-k autocomplete",
+  "repo": "authorss81/rb-packages",
+  "path": "packages/data_trie_fuzzy",
+  "registered_at": "2026-12-27T02:25:09Z"
+}

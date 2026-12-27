@@ -1,0 +1,10 @@
+{
+  "name": "ai_tfidf_cosine",
+  "version": "0.1.0",
+  "domain": "ai",
+  "concept_id": "ai_ai_tfidf_cosine",
+  "description": "TF-IDF corpus indexer, sparse cosine similarity, and top-k document search",
+  "repo": "authorss81/rb-packages",
+  "path": "packages/ai_tfidf_cosine",
+  "registered_at": "2026-12-27T02:25:09Z"
+}

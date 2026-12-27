@@ -1,0 +1,10 @@
+{
+  "name": "data_glob_matcher",
+  "version": "0.1.0",
+  "domain": "data",
+  "concept_id": "data_data_glob_matcher",
+  "description": "Glob/gitignore matcher supporting *, ?, **, and {a,b} braces",
+  "repo": "authorss81/rb-packages",
+  "path": "packages/data_glob_matcher",
+  "registered_at": "2026-12-27T02:25:09Z"
+}

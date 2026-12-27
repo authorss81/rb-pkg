@@ -1,0 +1,9 @@
+{
+  "concept_id": "cli_cli_sparkline_chart",
+  "domain": "cli",
+  "canonical_package": "cli_sparkline_chart",
+  "packages": [
+    "cli_sparkline_chart"
+  ],
+  "updated_at": "2026-12-27T02:25:09Z"
+}
