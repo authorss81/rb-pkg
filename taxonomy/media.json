@@ -270,6 +270,105 @@
         "skip_id3v2",
         "bitrate_kbps"
       ]
+    },
+    {
+      "id": "media_media_png_filter",
+      "canonical_name": "media_png_filter",
+      "title": "PNG Scanline Filtering & Reconstruction",
+      "required_functions": [
+        "paeth_predictor",
+        "filter_scanline",
+        "unfilter_scanline",
+        "bytes_per_pixel",
+        "validate_filter"
+      ]
+    },
+    {
+      "id": "media_media_jpeg_dct",
+      "canonical_name": "media_jpeg_dct",
+      "title": "JPEG Zigzag, Dequantization & 8x8 IDCT",
+      "required_functions": [
+        "zigzag_index",
+        "dequantize_block",
+        "idct_8x8",
+        "clamp_sample",
+        "reconstruct_block"
+      ]
+    },
+    {
+      "id": "media_media_h264_nal",
+      "canonical_name": "media_h264_nal",
+      "title": "H.264 Annex B NAL Unit Parsing",
+      "required_functions": [
+        "split_annex_b",
+        "parse_nal_header",
+        "remove_emulation_prevention",
+        "nal_unit_type",
+        "validate_nal"
+      ]
+    },
+    {
+      "id": "media_media_webp_riff",
+      "canonical_name": "media_webp_riff",
+      "title": "WebP RIFF Container & Chunk Parser",
+      "required_functions": [
+        "parse_riff_header",
+        "read_chunks",
+        "parse_vp8x",
+        "parse_anim",
+        "validate_chunk",
+        "fourcc_eq"
+      ]
+    },
+    {
+      "id": "media_media_y4m_parse",
+      "canonical_name": "media_y4m_parse",
+      "title": "YUV4MPEG2 Stream & Frame Parser",
+      "required_functions": [
+        "parse_stream_header",
+        "parse_frame_header",
+        "plane_dimensions",
+        "parse_colorspace",
+        "validate_frame_size",
+        "split_frame"
+      ]
+    },
+    {
+      "id": "media_media_gif_quantize",
+      "canonical_name": "media_gif_quantize",
+      "title": "NeuQuant Palette Color Quantization",
+      "required_functions": [
+        "neuquant_train",
+        "map_rgb",
+        "palette_rgba",
+        "quantize_rgba",
+        "validate_sample"
+      ]
+    },
+    {
+      "id": "media_media_hls_parse",
+      "canonical_name": "media_hls_parse",
+      "title": "HLS M3U8 Playlist Parser",
+      "required_functions": [
+        "parse_playlist",
+        "parse_tag",
+        "parse_attributes",
+        "resolve_uri",
+        "variant_streams",
+        "validate_playlist"
+      ]
+    },
+    {
+      "id": "media_media_opus_toc",
+      "canonical_name": "media_opus_toc",
+      "title": "Opus TOC & Packet Frame Layout Parser",
+      "required_functions": [
+        "parse_toc",
+        "frame_count",
+        "frame_duration_samples",
+        "frame_lengths",
+        "validate_packet"
+      ]
     }
   ]
 }

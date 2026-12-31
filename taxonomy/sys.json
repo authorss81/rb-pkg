@@ -235,6 +235,91 @@
         "split_path",
         "path_components"
       ]
+    },
+    {
+      "id": "sys_sys_duration_parse",
+      "canonical_name": "sys_duration_parse",
+      "title": "Human duration parser and formatter",
+      "required_functions": [
+        "duration_parse",
+        "duration_format",
+        "duration_to_millis",
+        "duration_from_millis",
+        "duration_validate"
+      ]
+    },
+    {
+      "id": "sys_sys_size_parse",
+      "canonical_name": "sys_size_parse",
+      "title": "Byte size parser and formatter",
+      "required_functions": [
+        "size_parse",
+        "size_format",
+        "size_to_bytes",
+        "size_from_bytes",
+        "size_normalize"
+      ]
+    },
+    {
+      "id": "sys_sys_ini_parse",
+      "canonical_name": "sys_ini_parse",
+      "title": "INI configuration parser",
+      "required_functions": [
+        "ini_parse",
+        "ini_get",
+        "ini_get_all",
+        "ini_sections",
+        "ini_validate"
+      ]
+    },
+    {
+      "id": "sys_sys_resolv_conf_parse",
+      "canonical_name": "sys_resolv_conf_parse",
+      "title": "Resolver configuration parser",
+      "required_functions": [
+        "resolv_parse",
+        "resolv_nameservers",
+        "resolv_search_domains",
+        "resolv_options",
+        "resolv_format"
+      ]
+    },
+    {
+      "id": "sys_sys_meminfo_parse",
+      "canonical_name": "sys_meminfo_parse",
+      "title": "Proc meminfo parser",
+      "required_functions": [
+        "meminfo_parse",
+        "meminfo_bytes",
+        "meminfo_total_bytes",
+        "meminfo_available_bytes",
+        "meminfo_validate"
+      ]
+    },
+    {
+      "id": "sys_sys_mountinfo_parse",
+      "canonical_name": "sys_mountinfo_parse",
+      "title": "Proc mountinfo parser",
+      "required_functions": [
+        "mountinfo_parse",
+        "mountinfo_decode_escapes",
+        "mountinfo_find",
+        "mountinfo_format",
+        "mountinfo_validate"
+      ]
+    },
+    {
+      "id": "sys_sys_cidr_match",
+      "canonical_name": "sys_cidr_match",
+      "title": "CIDR parser and containment matcher",
+      "required_functions": [
+        "cidr_parse",
+        "cidr_contains",
+        "cidr_overlaps",
+        "cidr_network",
+        "cidr_contains_ip",
+        "cidr_format"
+      ]
     }
   ]
 }
