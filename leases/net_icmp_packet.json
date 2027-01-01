@@ -1,0 +1,9 @@
+{
+  "name": "net_icmp_packet",
+  "raw_name": "net_icmp_packet",
+  "owner": "authorss81",
+  "worker_id": "worker-2",
+  "leased_at_epoch": 1798783685,
+  "leased_at": "2027-01-01T06:08:05Z",
+  "status": "reserved"
+}
