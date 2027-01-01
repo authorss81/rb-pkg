@@ -2,8 +2,8 @@
   "name": "cli_json_pointer",
   "raw_name": "cli_json_pointer",
   "owner": "authorss81",
-  "worker_id": "worker-3",
-  "leased_at_epoch": 1798792752,
-  "leased_at": "2027-01-01T08:39:12Z",
+  "worker_id": "worker-4",
+  "leased_at_epoch": 1798807222,
+  "leased_at": "2027-01-01T12:40:22Z",
   "status": "reserved"
 }
