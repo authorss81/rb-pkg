@@ -1,0 +1,9 @@
+{
+  "name": "ai_text_rank",
+  "raw_name": "ai_text_rank",
+  "owner": "authorss81",
+  "worker_id": "worker-4",
+  "leased_at_epoch": 1798789709,
+  "leased_at": "2027-01-01T07:48:29Z",
+  "status": "reserved"
+}
