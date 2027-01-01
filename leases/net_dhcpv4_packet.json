@@ -1,0 +1,9 @@
+{
+  "name": "net_dhcpv4_packet",
+  "raw_name": "net_dhcpv4_packet",
+  "owner": "authorss81",
+  "worker_id": "worker-3",
+  "leased_at_epoch": 1798792881,
+  "leased_at": "2027-01-01T08:41:21Z",
+  "status": "reserved"
+}
