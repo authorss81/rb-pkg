@@ -1,0 +1,9 @@
+{
+  "name": "cli_uuid",
+  "raw_name": "cli_uuid",
+  "owner": "authorss81",
+  "worker_id": "worker-3",
+  "leased_at_epoch": 1798792693,
+  "leased_at": "2027-01-01T08:38:13Z",
+  "status": "reserved"
+}
