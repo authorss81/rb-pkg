@@ -2,8 +2,8 @@
   "name": "sys_ansi_strip",
   "raw_name": "sys_ansi_strip",
   "owner": "authorss81",
-  "worker_id": "worker-4",
-  "leased_at_epoch": 1798803686,
-  "leased_at": "2027-01-01T11:41:26Z",
+  "worker_id": "worker-2",
+  "leased_at_epoch": 1798818988,
+  "leased_at": "2027-01-01T15:56:28Z",
   "status": "reserved"
 }
