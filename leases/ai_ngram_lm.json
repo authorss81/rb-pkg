@@ -2,8 +2,8 @@
   "name": "ai_ngram_lm",
   "raw_name": "ai_ngram_lm",
   "owner": "authorss81",
-  "worker_id": "worker-4",
-  "leased_at_epoch": 1798742558,
-  "leased_at": "2026-12-31T18:42:38Z",
+  "worker_id": "worker-1",
+  "leased_at_epoch": 1798776574,
+  "leased_at": "2027-01-01T04:09:34Z",
   "status": "reserved"
 }
