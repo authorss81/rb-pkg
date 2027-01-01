@@ -2,8 +2,8 @@
   "name": "media_webp_riff",
   "raw_name": "media_webp_riff",
   "owner": "authorss81",
-  "worker_id": "worker-1",
-  "leased_at_epoch": 1798777980,
-  "leased_at": "2027-01-01T04:33:00Z",
+  "worker_id": "worker-4",
+  "leased_at_epoch": 1798801576,
+  "leased_at": "2027-01-01T11:06:16Z",
   "status": "reserved"
 }
