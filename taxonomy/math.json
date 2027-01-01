@@ -277,6 +277,96 @@
         "interval_mul",
         "interval_sqrt"
       ]
+    },
+    {
+      "id": "math_math_number_theory",
+      "canonical_name": "math_number_theory",
+      "title": "Elementary Number Theory Toolkit",
+      "required_functions": [
+        "gcd_extended",
+        "mod_inverse",
+        "crt_combine",
+        "euler_totient",
+        "mobius_value",
+        "jacobi_symbol"
+      ]
+    },
+    {
+      "id": "math_math_quadrature",
+      "canonical_name": "math_quadrature",
+      "title": "Numerical Quadrature Methods",
+      "required_functions": [
+        "integrate_gauss_legendre",
+        "integrate_adaptive_simpson",
+        "integrate_romberg",
+        "integrate_trapezoid",
+        "integrate_simpson"
+      ]
+    },
+    {
+      "id": "math_math_units",
+      "canonical_name": "math_units",
+      "title": "Dimensional Unit Conversion",
+      "required_functions": [
+        "unit_convert",
+        "unit_add_compatible",
+        "unit_mul",
+        "unit_div",
+        "unit_dimension_check",
+        "unit_parse"
+      ]
+    },
+    {
+      "id": "math_math_autodiff",
+      "canonical_name": "math_autodiff",
+      "title": "Forward-Mode Dual Number Autodiff",
+      "required_functions": [
+        "autodiff_add",
+        "autodiff_mul",
+        "autodiff_div",
+        "autodiff_sin",
+        "autodiff_exp",
+        "autodiff_grad"
+      ]
+    },
+    {
+      "id": "math_math_bitset",
+      "canonical_name": "math_bitset",
+      "title": "Fixed-Size Bitset Algebra",
+      "required_functions": [
+        "bitset_new",
+        "bitset_set",
+        "bitset_clear",
+        "bitset_and",
+        "bitset_or",
+        "bitset_count"
+      ]
+    },
+    {
+      "id": "math_math_probability",
+      "canonical_name": "math_probability",
+      "title": "Probability Distribution Functions",
+      "required_functions": [
+        "normal_pdf",
+        "normal_cdf",
+        "binomial_pmf",
+        "poisson_pmf",
+        "exponential_cdf",
+        "distribution_quantile"
+      ]
+    },
+    {
+      "id": "math_math_geom_3d",
+      "canonical_name": "math_geom_3d",
+      "title": "3D Vector and Plane Geometry",
+      "required_functions": [
+        "vec3_dot",
+        "vec3_cross",
+        "vec3_normalize",
+        "plane_distance",
+        "aabb_intersects",
+        "ray_triangle_intersect"
+      ]
     }
   ]
 }

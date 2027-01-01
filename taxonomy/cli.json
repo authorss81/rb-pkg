@@ -154,6 +154,19 @@
         "dice_similarity",
         "did_you_mean"
       ]
+    },
+    {
+      "id": "cli_cli_which",
+      "canonical_name": "cli_which",
+      "title": "Portable executable lookup in PATH",
+      "required_functions": [
+        "find_executable",
+        "find_all_executables",
+        "is_executable",
+        "split_path_env",
+        "normalize_pathext",
+        "resolve_command_path"
+      ]
     }
   ]
 }

@@ -396,6 +396,18 @@
         "sm3_update",
         "sm3_finalize"
       ]
+    },
+    {
+      "id": "crypto_crypto_rsa_oaep",
+      "canonical_name": "crypto_rsa_oaep",
+      "title": "RSA-OAEP Encryption and Decryption",
+      "required_functions": [
+        "rsa_oaep_encrypt",
+        "rsa_oaep_decrypt",
+        "rsa_oaep_mgf1_sha256",
+        "rsa_oaep_max_message_len",
+        "rsa_validate_key"
+      ]
     }
   ]
 }

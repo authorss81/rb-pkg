@@ -338,6 +338,58 @@
         "replace_all",
         "is_match"
       ]
+    },
+    {
+      "id": "ai_ai_chrf_score",
+      "canonical_name": "ai_chrf_score",
+      "title": "chrF Score",
+      "required_functions": [
+        "normalize_text",
+        "char_ngrams",
+        "chrf_precision_recall",
+        "sentence_chrf",
+        "chrf_beta",
+        "corpus_chrf"
+      ]
+    },
+    {
+      "id": "ai_ai_rake_keywords",
+      "canonical_name": "ai_rake_keywords",
+      "title": "RAKE Keyword Extraction",
+      "required_functions": [
+        "build_stopword_set",
+        "split_sentences",
+        "candidate_phrases",
+        "word_scores",
+        "phrase_scores",
+        "extract_keywords"
+      ]
+    },
+    {
+      "id": "ai_ai_text_rank",
+      "canonical_name": "ai_text_rank",
+      "title": "TextRank Summarizer",
+      "required_functions": [
+        "split_sentences",
+        "cosine_similarity",
+        "similarity_matrix",
+        "pagerank_scores",
+        "select_sentences",
+        "summarize"
+      ]
+    },
+    {
+      "id": "ai_ai_readability",
+      "canonical_name": "ai_readability",
+      "title": "Readability Metrics",
+      "required_functions": [
+        "count_syllables",
+        "count_words",
+        "count_sentences",
+        "flesch_reading_ease",
+        "flesch_kincaid_grade",
+        "automated_readability_index"
+      ]
     }
   ]
 }

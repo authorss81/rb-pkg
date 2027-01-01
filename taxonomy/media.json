@@ -499,6 +499,18 @@
         "vp8_bool_tree",
         "vp8_partition_size_parse"
       ]
+    },
+    {
+      "id": "media_media_exif_parse",
+      "canonical_name": "media_exif_parse",
+      "title": "EXIF TIFF IFD tag parser",
+      "required_functions": [
+        "exif_parse_tiff_header",
+        "exif_read_ifd",
+        "exif_decode_value",
+        "exif_find_tag",
+        "exif_read_rational"
+      ]
     }
   ]
 }
