@@ -1,0 +1,9 @@
+{
+  "name": "ai_wer_cer",
+  "raw_name": "ai_wer_cer",
+  "owner": "authorss81",
+  "worker_id": "worker-1",
+  "leased_at_epoch": 1798778837,
+  "leased_at": "2027-01-01T04:47:17Z",
+  "status": "reserved"
+}
