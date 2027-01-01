@@ -367,6 +367,43 @@
         "aabb_intersects",
         "ray_triangle_intersect"
       ]
+    },
+    {
+      "id": "math_math_bezier",
+      "canonical_name": "math_bezier",
+      "title": "Bezier Curve Evaluation and Subdivision",
+      "required_functions": [
+        "quadratic_eval",
+        "cubic_eval",
+        "subdivide_cubic",
+        "cubic_bounds",
+        "cubic_length"
+      ]
+    },
+    {
+      "id": "math_math_xoshiro",
+      "canonical_name": "math_xoshiro",
+      "title": "Xoshiro256** Deterministic PRNG",
+      "required_functions": [
+        "from_seed",
+        "next_u64",
+        "next_f64",
+        "jump",
+        "fill_bytes"
+      ]
+    },
+    {
+      "id": "math_math_dual",
+      "canonical_name": "math_dual",
+      "title": "Forward-mode dual numbers",
+      "required_functions": [
+        "dual_new",
+        "dual_add",
+        "dual_mul",
+        "dual_div",
+        "dual_exp",
+        "dual_ln"
+      ]
     }
   ]
 }

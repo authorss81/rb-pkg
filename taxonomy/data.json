@@ -386,6 +386,18 @@
         "der_decode_integer",
         "der_decode_oid"
       ]
+    },
+    {
+      "id": "data_data_mime_parse",
+      "canonical_name": "data_mime_parse",
+      "title": "MIME Type Parser",
+      "required_functions": [
+        "parse_mime",
+        "mime_essence",
+        "mime_type",
+        "mime_subtype",
+        "mime_param"
+      ]
     }
   ]
 }

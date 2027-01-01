@@ -415,6 +415,69 @@
         "levenshtein_with_cutoff",
         "validate_costs"
       ]
+    },
+    {
+      "id": "ai_ai_rapidfuzz",
+      "canonical_name": "ai_rapidfuzz",
+      "title": "Fuzzy string metrics",
+      "required_functions": [
+        "levenshtein_distance",
+        "normalized_similarity",
+        "jaro_winkler_similarity",
+        "partial_ratio",
+        "token_sort_ratio",
+        "token_set_ratio"
+      ]
+    },
+    {
+      "id": "ai_ai_hdbscan",
+      "canonical_name": "ai_hdbscan",
+      "title": "HDBSCAN clustering",
+      "required_functions": [
+        "mutual_reachability",
+        "mst_linkage",
+        "condensed_tree",
+        "extract_clusters",
+        "cluster_hdbscan"
+      ]
+    },
+    {
+      "id": "ai_ai_vader_sentiment",
+      "canonical_name": "ai_vader_sentiment",
+      "title": "VADER sentiment",
+      "required_functions": [
+        "load_lexicon",
+        "normalize_text",
+        "sentiment_valence",
+        "sentiment_scores",
+        "sentiment_compound"
+      ]
+    },
+    {
+      "id": "ai_ai_bleu",
+      "canonical_name": "ai_bleu",
+      "title": "BLEU metric",
+      "required_functions": [
+        "tokenize_13a",
+        "ngram_counts",
+        "brevity_penalty",
+        "sentence_bleu",
+        "corpus_bleu",
+        "smooth_bleu"
+      ]
+    },
+    {
+      "id": "ai_ai_simhash",
+      "canonical_name": "ai_simhash",
+      "title": "SimHash Fingerprint",
+      "required_functions": [
+        "simhash_64",
+        "simhash_weighted",
+        "simhash_hamming",
+        "simhash_similarity",
+        "simhash_tokenize",
+        "simhash_hex"
+      ]
     }
   ]
 }

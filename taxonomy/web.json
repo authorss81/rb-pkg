@@ -368,6 +368,32 @@
         "cors_preflight",
         "format_allow_origin"
       ]
+    },
+    {
+      "id": "web_web_accept_negotiate",
+      "canonical_name": "web_accept_negotiate",
+      "title": "HTTP Content Negotiation",
+      "required_functions": [
+        "parse_accept_header",
+        "parse_qvalue",
+        "negotiate_media_type",
+        "parse_accept_language",
+        "negotiate_language",
+        "negotiate_encoding"
+      ]
+    },
+    {
+      "id": "web_web_media_type",
+      "canonical_name": "web_media_type",
+      "title": "Media Type Parser",
+      "required_functions": [
+        "parse_media_type",
+        "format_media_type",
+        "media_type_matches",
+        "get_media_param",
+        "set_media_param",
+        "strip_media_params"
+      ]
     }
   ]
 }
