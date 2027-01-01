@@ -2,8 +2,8 @@
   "name": "ai_chrf_score",
   "raw_name": "ai_chrf_score",
   "owner": "authorss81",
-  "worker_id": "worker-4",
-  "leased_at_epoch": 1798805310,
-  "leased_at": "2027-01-01T12:08:30Z",
+  "worker_id": "worker-2",
+  "leased_at_epoch": 1798820627,
+  "leased_at": "2027-01-01T16:23:47Z",
   "status": "reserved"
 }
