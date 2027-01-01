@@ -1,0 +1,9 @@
+{
+  "name": "web_accept_negotiate",
+  "raw_name": "web_accept_negotiate",
+  "owner": "authorss81",
+  "worker_id": "worker-4",
+  "leased_at_epoch": 1798808035,
+  "leased_at": "2027-01-01T12:53:55Z",
+  "status": "reserved"
+}
