@@ -1,0 +1,9 @@
+{
+  "name": "net_cidr_merge",
+  "raw_name": "net_cidr_merge",
+  "owner": "authorss81",
+  "worker_id": "worker-2",
+  "leased_at_epoch": 1798783359,
+  "leased_at": "2027-01-01T06:02:39Z",
+  "status": "reserved"
+}
