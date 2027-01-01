@@ -1,0 +1,9 @@
+{
+  "name": "net_http_chunked",
+  "raw_name": "net_http_chunked",
+  "owner": "authorss81",
+  "worker_id": "worker-2",
+  "leased_at_epoch": 1798783523,
+  "leased_at": "2027-01-01T06:05:23Z",
+  "status": "reserved"
+}
