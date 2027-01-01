@@ -1,0 +1,9 @@
+{
+  "name": "web_ip_range",
+  "raw_name": "web_ip_range",
+  "owner": "authorss81",
+  "worker_id": "worker-2",
+  "leased_at_epoch": 1798783857,
+  "leased_at": "2027-01-01T06:10:57Z",
+  "status": "reserved"
+}
