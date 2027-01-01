@@ -1,0 +1,9 @@
+{
+  "name": "cli_glob_match",
+  "raw_name": "cli_glob_match",
+  "owner": "authorss81",
+  "worker_id": "worker-1",
+  "leased_at_epoch": 1798780850,
+  "leased_at": "2027-01-01T05:20:50Z",
+  "status": "reserved"
+}
