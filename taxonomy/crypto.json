@@ -290,6 +290,112 @@
         "bip39_entropy_to_mnemonic",
         "bip39_mnemonic_to_entropy"
       ]
+    },
+    {
+      "id": "crypto_crypto_aes_block",
+      "canonical_name": "crypto_aes_block",
+      "title": "AES block cipher",
+      "required_functions": [
+        "aes128_key_expand",
+        "aes128_encrypt_block",
+        "aes128_decrypt_block",
+        "aes256_key_expand",
+        "aes256_encrypt_block",
+        "aes256_decrypt_block"
+      ]
+    },
+    {
+      "id": "crypto_crypto_poly1305",
+      "canonical_name": "crypto_poly1305",
+      "title": "Poly1305 MAC",
+      "required_functions": [
+        "poly1305_mac",
+        "poly1305_verify",
+        "poly1305_clamp_key",
+        "poly1305_tag_equal"
+      ]
+    },
+    {
+      "id": "crypto_crypto_hmac_drbg",
+      "canonical_name": "crypto_hmac_drbg",
+      "title": "HMAC-DRBG generator",
+      "required_functions": [
+        "hmac_drbg_new",
+        "hmac_drbg_instantiate",
+        "hmac_drbg_reseed",
+        "hmac_drbg_generate",
+        "hmac_drbg_generate_with_add"
+      ]
+    },
+    {
+      "id": "crypto_crypto_p256_ecdsa",
+      "canonical_name": "crypto_p256_ecdsa",
+      "title": "P-256 ECDSA",
+      "required_functions": [
+        "p256_keypair_from_seed",
+        "p256_derive_public_key",
+        "p256_sign",
+        "p256_verify",
+        "p256_verify_strict"
+      ]
+    },
+    {
+      "id": "crypto_crypto_bech32",
+      "canonical_name": "crypto_bech32",
+      "title": "Bech32/Bech32m encoding",
+      "required_functions": [
+        "bech32_encode",
+        "bech32_decode",
+        "bech32m_encode",
+        "bech32m_decode",
+        "convert_bits"
+      ]
+    },
+    {
+      "id": "crypto_crypto_jwt_hs256",
+      "canonical_name": "crypto_jwt_hs256",
+      "title": "JWT HS256 tokens",
+      "required_functions": [
+        "jwt_sign_hs256",
+        "jwt_verify_hs256",
+        "jwt_decode_unverified",
+        "jwt_validate_claims"
+      ]
+    },
+    {
+      "id": "crypto_crypto_ml_kem",
+      "canonical_name": "crypto_ml_kem",
+      "title": "ML-KEM post-quantum KEM",
+      "required_functions": [
+        "ml_kem_keygen",
+        "ml_kem_keygen_derand",
+        "ml_kem_encaps",
+        "ml_kem_encaps_derand",
+        "ml_kem_decaps"
+      ]
+    },
+    {
+      "id": "crypto_crypto_chacha20",
+      "canonical_name": "crypto_chacha20",
+      "title": "ChaCha20 stream cipher",
+      "required_functions": [
+        "chacha20_block",
+        "chacha20_keystream",
+        "chacha20_xor",
+        "chacha20_xor_in_place"
+      ]
+    },
+    {
+      "id": "crypto_crypto_sm3",
+      "canonical_name": "crypto_sm3",
+      "title": "SM3 hash function",
+      "required_functions": [
+        "sm3_hash",
+        "sm3_hash_hex",
+        "sm3_init",
+        "sm3_update",
+        "sm3_finalize"
+      ]
     }
   ]
 }

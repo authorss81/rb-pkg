@@ -369,6 +369,45 @@
         "frame_lengths",
         "validate_packet"
       ]
+    },
+    {
+      "id": "media_media_ebml_vint",
+      "canonical_name": "media_ebml_vint",
+      "title": "EBML variable-length integer codec",
+      "required_functions": [
+        "read_vint_id",
+        "read_vint_size",
+        "encode_vint_size",
+        "decode_signed_vint",
+        "encode_signed_vint",
+        "read_element_header"
+      ]
+    },
+    {
+      "id": "media_media_amf0",
+      "canonical_name": "media_amf0",
+      "title": "AMF0 serializer and parser",
+      "required_functions": [
+        "decode_value",
+        "encode_value",
+        "decode_object",
+        "encode_object",
+        "read_utf8",
+        "write_utf8"
+      ]
+    },
+    {
+      "id": "media_media_ass_parse",
+      "canonical_name": "media_ass_parse",
+      "title": "ASS/SSA subtitle parser",
+      "required_functions": [
+        "parse_ass_script",
+        "parse_dialogue_line",
+        "parse_ass_time",
+        "format_ass_time",
+        "tokenize_ass_text",
+        "strip_override_tags"
+      ]
     }
   ]
 }

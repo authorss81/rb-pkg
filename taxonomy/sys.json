@@ -320,6 +320,18 @@
         "cidr_contains_ip",
         "cidr_format"
       ]
+    },
+    {
+      "id": "sys_sys_ansi_strip",
+      "canonical_name": "sys_ansi_strip",
+      "title": "ANSI escape sequence stripper",
+      "required_functions": [
+        "ansi_strip",
+        "ansi_strip_bytes",
+        "ansi_has_escape",
+        "ansi_strip_csi",
+        "ansi_strip_osc"
+      ]
     }
   ]
 }
