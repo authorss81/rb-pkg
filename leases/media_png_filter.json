@@ -2,8 +2,8 @@
   "name": "media_png_filter",
   "raw_name": "media_png_filter",
   "owner": "authorss81",
-  "worker_id": "worker-3",
-  "leased_at_epoch": 1798751657,
-  "leased_at": "2026-12-31T21:14:17Z",
+  "worker_id": "worker-1",
+  "leased_at_epoch": 1798777814,
+  "leased_at": "2027-01-01T04:30:14Z",
   "status": "reserved"
 }
