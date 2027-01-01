@@ -2,8 +2,8 @@
   "name": "media_gif_quantize",
   "raw_name": "media_gif_quantize",
   "owner": "authorss81",
-  "worker_id": "worker-4",
-  "leased_at_epoch": 1798801619,
-  "leased_at": "2027-01-01T11:06:59Z",
+  "worker_id": "worker-2",
+  "leased_at_epoch": 1798817028,
+  "leased_at": "2027-01-01T15:23:48Z",
   "status": "reserved"
 }
