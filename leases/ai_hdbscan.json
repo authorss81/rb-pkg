@@ -1,0 +1,9 @@
+{
+  "name": "ai_hdbscan",
+  "raw_name": "ai_hdbscan",
+  "owner": "authorss81",
+  "worker_id": "worker-4",
+  "leased_at_epoch": 1798807681,
+  "leased_at": "2027-01-01T12:48:01Z",
+  "status": "reserved"
+}
