@@ -2,8 +2,8 @@
   "name": "ai_naive_bayes",
   "raw_name": "ai_naive_bayes",
   "owner": "authorss81",
-  "worker_id": "worker-4",
-  "leased_at_epoch": 1798747384,
-  "leased_at": "2026-12-31T20:03:04Z",
+  "worker_id": "worker-1",
+  "leased_at_epoch": 1798776682,
+  "leased_at": "2027-01-01T04:11:22Z",
   "status": "reserved"
 }
