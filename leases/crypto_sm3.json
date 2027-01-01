@@ -2,8 +2,8 @@
   "name": "crypto_sm3",
   "raw_name": "crypto_sm3",
   "owner": "authorss81",
-  "worker_id": "worker-1",
-  "leased_at_epoch": 1798780325,
-  "leased_at": "2027-01-01T05:12:05Z",
+  "worker_id": "worker-4",
+  "leased_at_epoch": 1798803502,
+  "leased_at": "2027-01-01T11:38:22Z",
   "status": "reserved"
 }
