@@ -408,6 +408,97 @@
         "tokenize_ass_text",
         "strip_override_tags"
       ]
+    },
+    {
+      "id": "media_media_midi_smf",
+      "canonical_name": "media_midi_smf",
+      "title": "MIDI SMF Parser",
+      "required_functions": [
+        "midi_smf_header_parse",
+        "midi_vlq_decode",
+        "midi_track_parse",
+        "midi_event_decode",
+        "midi_merge_tracks",
+        "midi_validate_eot"
+      ]
+    },
+    {
+      "id": "media_media_exif_ifd",
+      "canonical_name": "media_exif_ifd",
+      "title": "EXIF IFD Parser",
+      "required_functions": [
+        "exif_tiff_header_parse",
+        "exif_ifd_parse",
+        "exif_entry_value_decode",
+        "exif_gps_ifd_parse",
+        "exif_thumbnail_extract",
+        "exif_bounds_validate"
+      ]
+    },
+    {
+      "id": "media_media_mpegts_packet",
+      "canonical_name": "media_mpegts_packet",
+      "title": "MPEG-TS Packet Parser",
+      "required_functions": [
+        "mpegts_packet_parse",
+        "mpegts_adaptation_parse",
+        "mpegts_psi_append",
+        "mpegts_pat_parse",
+        "mpegts_pmt_parse",
+        "mpegts_continuity_check"
+      ]
+    },
+    {
+      "id": "media_media_rtp_packet",
+      "canonical_name": "media_rtp_packet",
+      "title": "RTP Packet Codec",
+      "required_functions": [
+        "rtp_packet_parse",
+        "rtp_packet_marshal",
+        "rtp_extension_parse",
+        "rtp_padding_strip",
+        "rtp_csrc_list",
+        "rtp_seq_next"
+      ]
+    },
+    {
+      "id": "media_media_flv_tag",
+      "canonical_name": "media_flv_tag",
+      "title": "FLV Tag Parser",
+      "required_functions": [
+        "flv_header_parse",
+        "flv_tag_parse",
+        "flv_amf0_decode",
+        "flv_video_tag_parse",
+        "flv_audio_tag_parse",
+        "flv_timestamp_decode"
+      ]
+    },
+    {
+      "id": "media_media_bmp_dib",
+      "canonical_name": "media_bmp_dib",
+      "title": "BMP DIB Decoder",
+      "required_functions": [
+        "bmp_header_parse",
+        "bmp_dib_parse",
+        "bmp_palette_parse",
+        "bmp_row_stride",
+        "bmp_pixel_decode",
+        "bmp_rle_decode"
+      ]
+    },
+    {
+      "id": "media_media_vp8_bool",
+      "canonical_name": "media_vp8_bool",
+      "title": "VP8 Boolean Coder",
+      "required_functions": [
+        "vp8_bool_decoder_init",
+        "vp8_bool_decode",
+        "vp8_bool_encode",
+        "vp8_bool_literal",
+        "vp8_bool_tree",
+        "vp8_partition_size_parse"
+      ]
     }
   ]
 }

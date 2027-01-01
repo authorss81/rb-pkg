@@ -91,6 +91,69 @@
         "format_byte_size_binary",
         "normalize_byte_size"
       ]
+    },
+    {
+      "id": "cli_cli_glob_match",
+      "canonical_name": "cli_glob_match",
+      "title": "Glob pattern matcher",
+      "required_functions": [
+        "glob_compile",
+        "glob_match",
+        "glob_is_literal",
+        "glob_escape",
+        "glob_match_path",
+        "glob_ci_match"
+      ]
+    },
+    {
+      "id": "cli_cli_human_duration",
+      "canonical_name": "cli_human_duration",
+      "title": "Human duration parser/formatter",
+      "required_functions": [
+        "duration_parse",
+        "duration_format",
+        "duration_to_ms",
+        "duration_from_ms",
+        "duration_validate"
+      ]
+    },
+    {
+      "id": "cli_cli_ini_parse",
+      "canonical_name": "cli_ini_parse",
+      "title": "INI config parser",
+      "required_functions": [
+        "ini_parse",
+        "ini_stringify",
+        "ini_get",
+        "ini_set",
+        "ini_section",
+        "ini_validate"
+      ]
+    },
+    {
+      "id": "cli_cli_tab_align",
+      "canonical_name": "cli_tab_align",
+      "title": "Column alignment writer",
+      "required_functions": [
+        "tabwriter_new",
+        "tabwriter_write",
+        "tabwriter_flush",
+        "tabwriter_reset",
+        "tabwriter_set_flags"
+      ]
+    },
+    {
+      "id": "cli_cli_strsim",
+      "canonical_name": "cli_strsim",
+      "title": "String similarity metrics",
+      "required_functions": [
+        "edit_distance",
+        "edit_distance_osa",
+        "jaro_similarity",
+        "jaro_winkler",
+        "dice_similarity",
+        "did_you_mean"
+      ]
     }
   ]
 }

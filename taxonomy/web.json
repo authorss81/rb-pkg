@@ -253,6 +253,19 @@
         "format_etag",
         "matches_if_none_match"
       ]
+    },
+    {
+      "id": "web_web_idna_domain",
+      "canonical_name": "web_idna_domain",
+      "title": "IDNA Domain Normalizer",
+      "required_functions": [
+        "idna_to_ascii",
+        "idna_to_unicode",
+        "punycode_encode",
+        "punycode_decode",
+        "normalize_domain",
+        "validate_domain"
+      ]
     }
   ]
 }

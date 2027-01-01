@@ -206,6 +206,31 @@
         "is_valid_token",
         "redact_header"
       ]
+    },
+    {
+      "id": "net_net_websocket_frame",
+      "canonical_name": "net_websocket_frame",
+      "title": "WebSocket frame codec",
+      "required_functions": [
+        "encode_frame",
+        "decode_frame",
+        "unmask_payload",
+        "encode_close_payload",
+        "decode_close_payload",
+        "validate_frame"
+      ]
+    },
+    {
+      "id": "net_net_cookie_header",
+      "canonical_name": "net_cookie_header",
+      "title": "Cookie and Set-Cookie codec",
+      "required_functions": [
+        "parse_cookie_header",
+        "parse_set_cookie",
+        "serialize_set_cookie",
+        "validate_cookie_name",
+        "validate_cookie_value"
+      ]
     }
   ]
 }
