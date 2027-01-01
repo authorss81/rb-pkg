@@ -332,6 +332,19 @@
         "ansi_strip_csi",
         "ansi_strip_osc"
       ]
+    },
+    {
+      "id": "sys_sys_human_duration",
+      "canonical_name": "sys_human_duration",
+      "title": "Human-readable duration parse and format",
+      "required_functions": [
+        "parse_duration",
+        "parse_duration_nanos",
+        "format_duration",
+        "format_duration_compact",
+        "validate_duration_str",
+        "duration_to_nanos"
+      ]
     }
   ]
 }
