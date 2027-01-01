@@ -3,7 +3,7 @@
   "raw_name": "cli_cron_expr",
   "owner": "authorss81",
   "worker_id": "worker-4",
-  "leased_at_epoch": 1798806277,
-  "leased_at": "2027-01-01T12:24:37Z",
+  "leased_at_epoch": 1798826442,
+  "leased_at": "2027-01-01T18:00:42Z",
   "status": "reserved"
 }
