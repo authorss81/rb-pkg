@@ -511,6 +511,56 @@
         "exif_find_tag",
         "exif_read_rational"
       ]
+    },
+    {
+      "id": "media_media_id3v2_tag",
+      "canonical_name": "media_id3v2_tag",
+      "title": "ID3v2 tag and frame parser",
+      "required_functions": [
+        "id3v2_parse_header",
+        "id3v2_synchsafe_decode",
+        "id3v2_parse_frame_header",
+        "id3v2_decode_text",
+        "id3v2_deunsync",
+        "id3v2_parse_tag"
+      ]
+    },
+    {
+      "id": "media_media_m3u8_parse",
+      "canonical_name": "media_m3u8_parse",
+      "title": "HLS M3U8 playlist parser",
+      "required_functions": [
+        "m3u8_parse_playlist",
+        "m3u8_parse_tag",
+        "m3u8_parse_attributes",
+        "m3u8_resolve_uri",
+        "m3u8_parse_byterange",
+        "m3u8_validate_master"
+      ]
+    },
+    {
+      "id": "media_media_tga_parse",
+      "canonical_name": "media_tga_parse",
+      "title": "TGA header and image decoder",
+      "required_functions": [
+        "tga_parse_header",
+        "tga_decode_rle",
+        "tga_decode_truecolor",
+        "tga_decode_colormap",
+        "tga_validate_header"
+      ]
+    },
+    {
+      "id": "media_media_qoi_decode",
+      "canonical_name": "media_qoi_decode",
+      "title": "QOI image format encoder and decoder",
+      "required_functions": [
+        "qoi_parse_header",
+        "qoi_decode_pixels",
+        "qoi_hash_index",
+        "qoi_encode_pixels",
+        "qoi_validate_stream"
+      ]
     }
   ]
 }

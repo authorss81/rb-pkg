@@ -167,6 +167,55 @@
         "normalize_pathext",
         "resolve_command_path"
       ]
+    },
+    {
+      "id": "cli_cli_flag_parse",
+      "canonical_name": "cli_flag_parse",
+      "title": "POSIX/GNU flag parser",
+      "required_functions": [
+        "parse_flags",
+        "parse_shorthand_cluster",
+        "bind_flag_value",
+        "validate_flag_spec",
+        "format_usage"
+      ]
+    },
+    {
+      "id": "cli_cli_semver_parse",
+      "canonical_name": "cli_semver_parse",
+      "title": "SemVer parser and range evaluator",
+      "required_functions": [
+        "parse_semver",
+        "compare_semver",
+        "parse_range",
+        "satisfies_range",
+        "increment_version",
+        "format_semver"
+      ]
+    },
+    {
+      "id": "cli_cli_csv_parse",
+      "canonical_name": "cli_csv_parse",
+      "title": "RFC 4180 CSV parser and writer",
+      "required_functions": [
+        "parse_csv_record",
+        "parse_csv_all",
+        "format_csv_record",
+        "format_csv_all",
+        "validate_csv_config"
+      ]
+    },
+    {
+      "id": "cli_cli_cron_expr",
+      "canonical_name": "cli_cron_expr",
+      "title": "Cron expression parser and scheduler",
+      "required_functions": [
+        "parse_cron_expr",
+        "cron_matches",
+        "next_fire_time",
+        "next_fire_times",
+        "validate_cron_field"
+      ]
     }
   ]
 }

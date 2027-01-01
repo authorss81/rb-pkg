@@ -408,6 +408,45 @@
         "rsa_oaep_max_message_len",
         "rsa_validate_key"
       ]
+    },
+    {
+      "id": "crypto_crypto_base64_codec",
+      "canonical_name": "crypto_base64_codec",
+      "title": "Base64 Codec",
+      "required_functions": [
+        "base64_encode_standard",
+        "base64_encode_standard_no_pad",
+        "base64_encode_url_safe",
+        "base64_decode_standard",
+        "base64_decode_url_safe",
+        "base64_decoded_len"
+      ]
+    },
+    {
+      "id": "crypto_crypto_hex_codec",
+      "canonical_name": "crypto_hex_codec",
+      "title": "Hex Codec",
+      "required_functions": [
+        "hex_encode_lower",
+        "hex_encode_upper",
+        "hex_decode",
+        "hex_decode_into",
+        "hex_encoded_len",
+        "hex_decoded_len"
+      ]
+    },
+    {
+      "id": "crypto_crypto_chacha20poly1305",
+      "canonical_name": "crypto_chacha20poly1305",
+      "title": "ChaCha20-Poly1305 AEAD",
+      "required_functions": [
+        "chacha20poly1305_seal",
+        "chacha20poly1305_open",
+        "chacha20poly1305_seal_detached",
+        "chacha20poly1305_open_detached",
+        "chacha20poly1305_validate_key",
+        "chacha20poly1305_validate_nonce"
+      ]
     }
   ]
 }

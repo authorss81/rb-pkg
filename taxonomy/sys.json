@@ -345,6 +345,42 @@
         "validate_duration_str",
         "duration_to_nanos"
       ]
+    },
+    {
+      "id": "sys_sys_cpuinfo_parse",
+      "canonical_name": "sys_cpuinfo_parse",
+      "title": "Linux cpuinfo parser",
+      "required_functions": [
+        "parse_cpuinfo",
+        "cpu_records",
+        "cpu_count",
+        "cpu_field",
+        "normalize_cpu_key"
+      ]
+    },
+    {
+      "id": "sys_sys_cgroup_parse",
+      "canonical_name": "sys_cgroup_parse",
+      "title": "Linux cgroup parser",
+      "required_functions": [
+        "parse_proc_cgroup",
+        "parse_cgroup_v2_path",
+        "cgroup_mount_path",
+        "rewrite_cgroup_path",
+        "detect_cgroup_version"
+      ]
+    },
+    {
+      "id": "sys_sys_netdev_parse",
+      "canonical_name": "sys_netdev_parse",
+      "title": "Linux netdev stats parser",
+      "required_functions": [
+        "parse_netdev",
+        "iface_stats",
+        "netdev_totals",
+        "format_netdev_line",
+        "validate_iface_name"
+      ]
     }
   ]
 }
