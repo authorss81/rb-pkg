@@ -2,8 +2,8 @@
   "name": "net_icmp_packet",
   "raw_name": "net_icmp_packet",
   "owner": "authorss81",
-  "worker_id": "worker-4",
-  "leased_at_epoch": 1798804914,
-  "leased_at": "2027-01-01T12:01:54Z",
+  "worker_id": "worker-2",
+  "leased_at_epoch": 1798820247,
+  "leased_at": "2027-01-01T16:17:27Z",
   "status": "reserved"
 }
