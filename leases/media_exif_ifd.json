@@ -2,8 +2,8 @@
   "name": "media_exif_ifd",
   "raw_name": "media_exif_ifd",
   "owner": "authorss81",
-  "worker_id": "worker-1",
-  "leased_at_epoch": 1798781204,
-  "leased_at": "2027-01-01T05:26:44Z",
+  "worker_id": "worker-4",
+  "leased_at_epoch": 1798804018,
+  "leased_at": "2027-01-01T11:46:58Z",
   "status": "reserved"
 }
