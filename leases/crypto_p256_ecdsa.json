@@ -2,8 +2,8 @@
   "name": "crypto_p256_ecdsa",
   "raw_name": "crypto_p256_ecdsa",
   "owner": "authorss81",
-  "worker_id": "worker-1",
-  "leased_at_epoch": 1798780005,
-  "leased_at": "2027-01-01T05:06:45Z",
+  "worker_id": "worker-4",
+  "leased_at_epoch": 1798803203,
+  "leased_at": "2027-01-01T11:33:23Z",
   "status": "reserved"
 }
