@@ -1,0 +1,9 @@
+{
+  "name": "ai_vader_sentiment",
+  "raw_name": "ai_vader_sentiment",
+  "owner": "authorss81",
+  "worker_id": "worker-4",
+  "leased_at_epoch": 1798807719,
+  "leased_at": "2027-01-01T12:48:39Z",
+  "status": "reserved"
+}
