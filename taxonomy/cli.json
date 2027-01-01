@@ -216,6 +216,80 @@
         "next_fire_times",
         "validate_cron_field"
       ]
+    },
+    {
+      "id": "cli_cli_ansi_strip",
+      "canonical_name": "cli_ansi_strip",
+      "title": "ANSI Escape Stripping",
+      "required_functions": [
+        "strip_ansi",
+        "strip_ansi_osc",
+        "has_ansi",
+        "ansi_sequence_spans",
+        "sanitize_control_chars"
+      ]
+    },
+    {
+      "id": "cli_cli_dotenv_parse",
+      "canonical_name": "cli_dotenv_parse",
+      "title": "Dotenv File Parser",
+      "required_functions": [
+        "parse_dotenv",
+        "parse_dotenv_file",
+        "expand_dotenv_value",
+        "validate_env_key",
+        "merge_dotenv"
+      ]
+    },
+    {
+      "id": "cli_cli_color_convert",
+      "canonical_name": "cli_color_convert",
+      "title": "Color Space Conversion",
+      "required_functions": [
+        "parse_hex_color",
+        "parse_rgb",
+        "convert_color",
+        "format_color",
+        "normalize_alpha"
+      ]
+    },
+    {
+      "id": "cli_cli_hyperlink",
+      "canonical_name": "cli_hyperlink",
+      "title": "Terminal OSC 8 Hyperlinks",
+      "required_functions": [
+        "format_hyperlink",
+        "strip_hyperlinks",
+        "parse_hyperlinks",
+        "supports_hyperlinks",
+        "sanitize_link_url"
+      ]
+    },
+    {
+      "id": "cli_cli_uuid",
+      "canonical_name": "cli_uuid",
+      "title": "UUID Parsing and Generation",
+      "required_functions": [
+        "parse_uuid",
+        "format_uuid",
+        "generate_uuid_v4",
+        "generate_uuid_v7",
+        "generate_uuid_v5",
+        "validate_uuid"
+      ]
+    },
+    {
+      "id": "cli_cli_json_pointer",
+      "canonical_name": "cli_json_pointer",
+      "title": "RFC 6901 JSON Pointer Operations",
+      "required_functions": [
+        "parse_pointer",
+        "resolve_pointer",
+        "set_pointer",
+        "add_pointer",
+        "remove_pointer",
+        "escape_pointer_token"
+      ]
     }
   ]
 }

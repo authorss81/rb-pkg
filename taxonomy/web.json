@@ -329,6 +329,45 @@
         "mime_essence",
         "mime_param"
       ]
+    },
+    {
+      "id": "web_web_hsts",
+      "canonical_name": "web_hsts",
+      "title": "HSTS Header Policy",
+      "required_functions": [
+        "parse_hsts",
+        "format_hsts",
+        "validate_hsts",
+        "merge_hsts",
+        "hsts_max_age",
+        "is_hsts_preload_ready"
+      ]
+    },
+    {
+      "id": "web_web_csp_header",
+      "canonical_name": "web_csp_header",
+      "title": "Content Security Policy Header",
+      "required_functions": [
+        "parse_csp",
+        "format_csp",
+        "merge_csp",
+        "validate_csp",
+        "get_directive",
+        "add_source"
+      ]
+    },
+    {
+      "id": "web_web_cors_headers",
+      "canonical_name": "web_cors_headers",
+      "title": "CORS Header Evaluation",
+      "required_functions": [
+        "is_origin_allowed",
+        "build_cors_headers",
+        "validate_cors_config",
+        "parse_cors_request",
+        "cors_preflight",
+        "format_allow_origin"
+      ]
     }
   ]
 }

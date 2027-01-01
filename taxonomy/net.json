@@ -359,6 +359,58 @@
         "encode_options",
         "validate_message"
       ]
+    },
+    {
+      "id": "net_net_dns_message",
+      "canonical_name": "net_dns_message",
+      "title": "DNS Wire Message Codec",
+      "required_functions": [
+        "parse_header",
+        "encode_header",
+        "parse_name",
+        "encode_name",
+        "parse_message",
+        "encode_message"
+      ]
+    },
+    {
+      "id": "net_net_coap_packet",
+      "canonical_name": "net_coap_packet",
+      "title": "CoAP Message Codec",
+      "required_functions": [
+        "parse_coap",
+        "encode_coap",
+        "parse_options",
+        "encode_options",
+        "validate_token",
+        "get_option_delta"
+      ]
+    },
+    {
+      "id": "net_net_dhcpv4_packet",
+      "canonical_name": "net_dhcpv4_packet",
+      "title": "DHCPv4 Packet Codec",
+      "required_functions": [
+        "parse_dhcpv4",
+        "encode_dhcpv4",
+        "parse_dhcp_options",
+        "encode_dhcp_options",
+        "parse_hardware_addr",
+        "validate_magic_cookie"
+      ]
+    },
+    {
+      "id": "net_net_radius_packet",
+      "canonical_name": "net_radius_packet",
+      "title": "RADIUS Packet Codec",
+      "required_functions": [
+        "parse_radius",
+        "encode_radius",
+        "parse_attributes",
+        "encode_attributes",
+        "compute_response_auth",
+        "verify_authenticator"
+      ]
     }
   ]
 }

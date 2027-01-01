@@ -390,6 +390,31 @@
         "flesch_kincaid_grade",
         "automated_readability_index"
       ]
+    },
+    {
+      "id": "ai_ai_bm25",
+      "canonical_name": "ai_bm25",
+      "title": "BM25 ranking",
+      "required_functions": [
+        "tokenize",
+        "idf",
+        "score_document",
+        "score_query",
+        "rank_documents",
+        "validate_params"
+      ]
+    },
+    {
+      "id": "ai_ai_levenshtein",
+      "canonical_name": "ai_levenshtein",
+      "title": "Edit distance & similarity",
+      "required_functions": [
+        "levenshtein",
+        "damerau_levenshtein",
+        "normalized_similarity",
+        "levenshtein_with_cutoff",
+        "validate_costs"
+      ]
     }
   ]
 }
