@@ -266,6 +266,69 @@
         "normalize_domain",
         "validate_domain"
       ]
+    },
+    {
+      "id": "web_web_accept_negotiation",
+      "canonical_name": "web_accept_negotiation",
+      "title": "Accept Header Negotiation",
+      "required_functions": [
+        "parse_accept_header",
+        "negotiate_media_type",
+        "parse_accept_language",
+        "negotiate_language",
+        "parse_accept_encoding",
+        "negotiate_encoding"
+      ]
+    },
+    {
+      "id": "web_web_ip_range",
+      "canonical_name": "web_ip_range",
+      "title": "IP and CIDR Matching",
+      "required_functions": [
+        "parse_ip",
+        "parse_cidr",
+        "normalize_ip",
+        "ip_in_cidr",
+        "cidr_contains",
+        "is_private_ip"
+      ]
+    },
+    {
+      "id": "web_web_safe_redirect",
+      "canonical_name": "web_safe_redirect",
+      "title": "Safe Redirect Validation",
+      "required_functions": [
+        "is_safe_redirect",
+        "validate_redirect_target",
+        "normalize_redirect_host",
+        "strip_redirect_credentials",
+        "build_relative_redirect"
+      ]
+    },
+    {
+      "id": "web_web_vary",
+      "canonical_name": "web_vary",
+      "title": "Vary Header Handling",
+      "required_functions": [
+        "parse_vary",
+        "format_vary",
+        "append_vary",
+        "vary_matches",
+        "vary_intersection"
+      ]
+    },
+    {
+      "id": "web_web_mime_parse",
+      "canonical_name": "web_mime_parse",
+      "title": "MIME Media Type Parser",
+      "required_functions": [
+        "parse_mime",
+        "format_mime",
+        "mime_type",
+        "mime_subtype",
+        "mime_essence",
+        "mime_param"
+      ]
     }
   ]
 }

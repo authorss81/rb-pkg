@@ -231,6 +231,134 @@
         "validate_cookie_name",
         "validate_cookie_value"
       ]
+    },
+    {
+      "id": "net_net_mime_parse",
+      "canonical_name": "net_mime_parse",
+      "title": "MIME media type parser",
+      "required_functions": [
+        "parse_mime",
+        "parse_media_type",
+        "format_mime",
+        "mime_essence",
+        "mime_param",
+        "validate_mime_token"
+      ]
+    },
+    {
+      "id": "net_net_http_range",
+      "canonical_name": "net_http_range",
+      "title": "HTTP Range header codec",
+      "required_functions": [
+        "parse_range_header",
+        "format_range_header",
+        "parse_content_range",
+        "format_content_range",
+        "resolve_byte_range",
+        "is_range_satisfiable"
+      ]
+    },
+    {
+      "id": "net_net_cidr_merge",
+      "canonical_name": "net_cidr_merge",
+      "title": "CIDR merge and containment",
+      "required_functions": [
+        "parse_cidr",
+        "cidr_contains",
+        "merge_cidrs",
+        "summarize_cidrs",
+        "subtract_cidr",
+        "format_cidr"
+      ]
+    },
+    {
+      "id": "net_net_stun_message",
+      "canonical_name": "net_stun_message",
+      "title": "STUN message codec",
+      "required_functions": [
+        "parse_stun_header",
+        "encode_stun_header",
+        "parse_stun_attribute",
+        "encode_stun_attribute",
+        "validate_stun_message",
+        "transaction_id_equals"
+      ]
+    },
+    {
+      "id": "net_net_ntp_packet",
+      "canonical_name": "net_ntp_packet",
+      "title": "NTP v4 packet codec",
+      "required_functions": [
+        "parse_ntp_packet",
+        "encode_ntp_packet",
+        "ntp_to_unix_time",
+        "unix_to_ntp_time",
+        "validate_ntp_mode",
+        "packet_roundtrip"
+      ]
+    },
+    {
+      "id": "net_net_http_chunked",
+      "canonical_name": "net_http_chunked",
+      "title": "HTTP/1.1 chunked transfer codec",
+      "required_functions": [
+        "parse_chunk_size",
+        "parse_chunk_extensions",
+        "decode_chunked",
+        "encode_chunked",
+        "validate_trailer"
+      ]
+    },
+    {
+      "id": "net_net_socks5_handshake",
+      "canonical_name": "net_socks5_handshake",
+      "title": "SOCKS5 handshake codec",
+      "required_functions": [
+        "parse_greeting",
+        "encode_greeting",
+        "parse_connect_request",
+        "encode_connect_reply",
+        "parse_address",
+        "reply_code_name"
+      ]
+    },
+    {
+      "id": "net_net_proxy_protocol",
+      "canonical_name": "net_proxy_protocol",
+      "title": "PROXY protocol v1/v2 codec",
+      "required_functions": [
+        "parse_v1_header",
+        "encode_v1_header",
+        "parse_v2_header",
+        "encode_v2_header",
+        "parse_v2_tlvs",
+        "validate_v2_length"
+      ]
+    },
+    {
+      "id": "net_net_icmp_packet",
+      "canonical_name": "net_icmp_packet",
+      "title": "ICMPv4 and ICMPv6 packet codec",
+      "required_functions": [
+        "parse_icmpv4",
+        "encode_icmpv4",
+        "parse_icmpv6",
+        "encode_icmpv6",
+        "compute_checksum",
+        "verify_checksum"
+      ]
+    },
+    {
+      "id": "net_net_dhcp_packet",
+      "canonical_name": "net_dhcp_packet",
+      "title": "DHCPv4 message and option codec",
+      "required_functions": [
+        "parse_dhcpv4",
+        "encode_dhcpv4",
+        "parse_options",
+        "encode_options",
+        "validate_message"
+      ]
     }
   ]
 }
