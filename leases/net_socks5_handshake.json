@@ -1,0 +1,9 @@
+{
+  "name": "net_socks5_handshake",
+  "raw_name": "net_socks5_handshake",
+  "owner": "authorss81",
+  "worker_id": "worker-2",
+  "leased_at_epoch": 1798783586,
+  "leased_at": "2027-01-01T06:06:26Z",
+  "status": "reserved"
+}
