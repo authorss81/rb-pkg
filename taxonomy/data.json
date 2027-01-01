@@ -373,6 +373,19 @@
         "validate_cookie_name",
         "validate_cookie_value"
       ]
+    },
+    {
+      "id": "data_data_asn1_der",
+      "canonical_name": "data_asn1_der",
+      "title": "Strict ASN.1 DER TLV Codec",
+      "required_functions": [
+        "der_read_length",
+        "der_encode_length",
+        "der_parse_tlv",
+        "der_encode_tlv",
+        "der_decode_integer",
+        "der_decode_oid"
+      ]
     }
   ]
 }
