@@ -2,8 +2,8 @@
   "name": "media_jpeg_dct",
   "raw_name": "media_jpeg_dct",
   "owner": "authorss81",
-  "worker_id": "worker-3",
-  "leased_at_epoch": 1798751699,
-  "leased_at": "2026-12-31T21:14:59Z",
+  "worker_id": "worker-1",
+  "leased_at_epoch": 1798777852,
+  "leased_at": "2027-01-01T04:30:52Z",
   "status": "reserved"
 }
