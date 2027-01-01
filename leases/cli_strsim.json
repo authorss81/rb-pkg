@@ -1,0 +1,9 @@
+{
+  "name": "cli_strsim",
+  "raw_name": "cli_strsim",
+  "owner": "authorss81",
+  "worker_id": "worker-1",
+  "leased_at_epoch": 1798781070,
+  "leased_at": "2027-01-01T05:24:30Z",
+  "status": "reserved"
+}
