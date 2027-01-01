@@ -1,0 +1,9 @@
+{
+  "name": "crypto_chacha20",
+  "raw_name": "crypto_chacha20",
+  "owner": "authorss81",
+  "worker_id": "worker-1",
+  "leased_at_epoch": 1798780251,
+  "leased_at": "2027-01-01T05:10:51Z",
+  "status": "reserved"
+}
