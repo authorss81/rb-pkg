@@ -275,6 +275,104 @@
         "patch_apply",
         "diff_cleanup_semantic"
       ]
+    },
+    {
+      "id": "data_data_csv_parse",
+      "canonical_name": "data_csv_parse",
+      "title": "CSV parser and writer",
+      "required_functions": [
+        "csv_parse",
+        "csv_read_record",
+        "csv_write_record",
+        "csv_escape_field",
+        "csv_sniff_delimiter"
+      ]
+    },
+    {
+      "id": "data_data_url_parse",
+      "canonical_name": "data_url_parse",
+      "title": "URL parser and resolver",
+      "required_functions": [
+        "url_parse",
+        "url_join",
+        "url_serialize",
+        "url_query_get",
+        "url_normalize"
+      ]
+    },
+    {
+      "id": "data_data_decimal",
+      "canonical_name": "data_decimal",
+      "title": "Fixed-scale decimal arithmetic",
+      "required_functions": [
+        "decimal_parse",
+        "decimal_add",
+        "decimal_sub",
+        "decimal_mul",
+        "decimal_round",
+        "decimal_to_string"
+      ]
+    },
+    {
+      "id": "data_data_iso8601",
+      "canonical_name": "data_iso8601",
+      "title": "ISO 8601 date and duration parser",
+      "required_functions": [
+        "iso8601_parse",
+        "iso8601_format",
+        "duration_parse_iso8601",
+        "timezone_offset_parse",
+        "is_leap_year"
+      ]
+    },
+    {
+      "id": "data_data_cidr",
+      "canonical_name": "data_cidr",
+      "title": "IP and CIDR utilities",
+      "required_functions": [
+        "ip_parse",
+        "cidr_parse",
+        "cidr_contains",
+        "cidr_network",
+        "cidr_broadcast",
+        "ip_to_string"
+      ]
+    },
+    {
+      "id": "data_data_utf8_validate",
+      "canonical_name": "data_utf8_validate",
+      "title": "UTF-8 validation and decoding",
+      "required_functions": [
+        "utf8_validate",
+        "utf8_decode",
+        "utf8_encode_codepoint",
+        "utf8_char_width",
+        "utf8_replacement_decode"
+      ]
+    },
+    {
+      "id": "data_data_charset_detect",
+      "canonical_name": "data_charset_detect",
+      "title": "Character encoding detector",
+      "required_functions": [
+        "detect_encoding",
+        "detect_bom",
+        "decode_with_encoding",
+        "detect_confidence",
+        "normalize_charset_label"
+      ]
+    },
+    {
+      "id": "data_data_cookie_parse",
+      "canonical_name": "data_cookie_parse",
+      "title": "HTTP cookie parser and serializer",
+      "required_functions": [
+        "parse_cookie_header",
+        "parse_set_cookie",
+        "serialize_cookie",
+        "validate_cookie_name",
+        "validate_cookie_value"
+      ]
     }
   ]
 }

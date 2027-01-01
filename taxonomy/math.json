@@ -238,6 +238,45 @@
         "bigint_pow",
         "bigint_compare"
       ]
+    },
+    {
+      "id": "math_math_fixed_point",
+      "canonical_name": "math_fixed_point",
+      "title": "Q16.16 Fixed-Point Math",
+      "required_functions": [
+        "fix_from_int",
+        "fix_from_float",
+        "fix_add",
+        "fix_mul",
+        "fix_div",
+        "fix_sqrt"
+      ]
+    },
+    {
+      "id": "math_math_pcg32",
+      "canonical_name": "math_pcg32",
+      "title": "PCG32 Deterministic PRNG",
+      "required_functions": [
+        "pcg32_new",
+        "pcg32_next_u32",
+        "pcg32_next_u64",
+        "pcg32_next_f64",
+        "pcg32_bounded",
+        "pcg32_jump"
+      ]
+    },
+    {
+      "id": "math_math_interval",
+      "canonical_name": "math_interval",
+      "title": "Closed Interval Arithmetic",
+      "required_functions": [
+        "interval_new",
+        "interval_contains",
+        "interval_intersect",
+        "interval_add",
+        "interval_mul",
+        "interval_sqrt"
+      ]
     }
   ]
 }

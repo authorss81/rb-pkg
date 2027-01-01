@@ -79,6 +79,18 @@
         "pad_width",
         "is_wide"
       ]
+    },
+    {
+      "id": "cli_cli_byte_size",
+      "canonical_name": "cli_byte_size",
+      "title": "Human-readable byte size parsing and formatting",
+      "required_functions": [
+        "parse_byte_size",
+        "parse_byte_size_binary",
+        "format_byte_size_decimal",
+        "format_byte_size_binary",
+        "normalize_byte_size"
+      ]
     }
   ]
 }

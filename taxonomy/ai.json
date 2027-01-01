@@ -299,6 +299,45 @@
         "pca_explained_variance_ratio",
         "pca_components"
       ]
+    },
+    {
+      "id": "ai_ai_wer_cer",
+      "canonical_name": "ai_wer_cer",
+      "title": "Word and Character Error Rates",
+      "required_functions": [
+        "word_error_rate",
+        "character_error_rate",
+        "align_tokens",
+        "normalize_text",
+        "edit_operations",
+        "corpus_error_rate"
+      ]
+    },
+    {
+      "id": "ai_ai_symspell",
+      "canonical_name": "ai_symspell",
+      "title": "SymSpell Edit-Distance Corrector",
+      "required_functions": [
+        "build_dictionary",
+        "generate_deletes",
+        "damerau_levenshtein",
+        "lookup",
+        "lookup_compound",
+        "load_frequency_dict"
+      ]
+    },
+    {
+      "id": "ai_ai_aho_corasick",
+      "canonical_name": "ai_aho_corasick",
+      "title": "Aho-Corasick Multi-Pattern Matcher",
+      "required_functions": [
+        "build_automaton",
+        "find_first",
+        "find_all",
+        "count_matches",
+        "replace_all",
+        "is_match"
+      ]
     }
   ]
 }
