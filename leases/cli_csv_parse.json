@@ -2,8 +2,8 @@
   "name": "cli_csv_parse",
   "raw_name": "cli_csv_parse",
   "owner": "authorss81",
-  "worker_id": "worker-3",
-  "leased_at_epoch": 1798791536,
-  "leased_at": "2027-01-01T08:18:56Z",
+  "worker_id": "worker-4",
+  "leased_at_epoch": 1798806231,
+  "leased_at": "2027-01-01T12:23:51Z",
   "status": "reserved"
 }
