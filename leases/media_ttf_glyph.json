@@ -2,8 +2,8 @@
   "name": "media_ttf_glyph",
   "raw_name": "media_ttf_glyph",
   "owner": "authorss81",
-  "worker_id": "worker-4",
-  "leased_at_epoch": 1798801030,
-  "leased_at": "2027-01-01T10:57:10Z",
+  "worker_id": "worker-2",
+  "leased_at_epoch": 1798816380,
+  "leased_at": "2027-01-01T15:13:00Z",
   "status": "reserved"
 }
