@@ -2,8 +2,8 @@
   "name": "data_decimal",
   "raw_name": "data_decimal",
   "owner": "authorss81",
-  "worker_id": "worker-2",
-  "leased_at_epoch": 1798817846,
-  "leased_at": "2027-01-01T15:37:26Z",
+  "worker_id": "worker-1",
+  "leased_at_epoch": 1798894634,
+  "leased_at": "2027-01-02T12:57:14Z",
   "status": "reserved"
 }
