@@ -2,8 +2,8 @@
   "name": "ai_hnsw",
   "raw_name": "ai_hnsw",
   "owner": "authorss81",
-  "worker_id": "worker-3",
-  "leased_at_epoch": 1798864219,
-  "leased_at": "2027-01-02T04:30:19Z",
+  "worker_id": "worker-1",
+  "leased_at_epoch": 1798892331,
+  "leased_at": "2027-01-02T12:18:51Z",
   "status": "reserved"
 }
