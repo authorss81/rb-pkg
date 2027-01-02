@@ -2,8 +2,8 @@
   "name": "sys_cidr_match",
   "raw_name": "sys_cidr_match",
   "owner": "authorss81",
-  "worker_id": "worker-3",
-  "leased_at_epoch": 1798866292,
-  "leased_at": "2027-01-02T05:04:52Z",
+  "worker_id": "worker-1",
+  "leased_at_epoch": 1798894266,
+  "leased_at": "2027-01-02T12:51:06Z",
   "status": "reserved"
 }
