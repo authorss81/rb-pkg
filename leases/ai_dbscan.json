@@ -2,8 +2,8 @@
   "name": "ai_dbscan",
   "raw_name": "ai_dbscan",
   "owner": "authorss81",
-  "worker_id": "worker-1",
-  "leased_at_epoch": 1798814355,
-  "leased_at": "2027-01-01T14:39:15Z",
+  "worker_id": "worker-3",
+  "leased_at_epoch": 1798864519,
+  "leased_at": "2027-01-02T04:35:19Z",
   "status": "reserved"
 }
