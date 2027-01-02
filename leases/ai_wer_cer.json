@@ -2,8 +2,8 @@
   "name": "ai_wer_cer",
   "raw_name": "ai_wer_cer",
   "owner": "authorss81",
-  "worker_id": "worker-3",
-  "leased_at_epoch": 1798866338,
-  "leased_at": "2027-01-02T05:05:38Z",
+  "worker_id": "worker-1",
+  "leased_at_epoch": 1798894330,
+  "leased_at": "2027-01-02T12:52:10Z",
   "status": "reserved"
 }
