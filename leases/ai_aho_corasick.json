@@ -2,8 +2,8 @@
   "name": "ai_aho_corasick",
   "raw_name": "ai_aho_corasick",
   "owner": "authorss81",
-  "worker_id": "worker-2",
-  "leased_at_epoch": 1798817635,
-  "leased_at": "2027-01-01T15:33:55Z",
+  "worker_id": "worker-3",
+  "leased_at_epoch": 1798866434,
+  "leased_at": "2027-01-02T05:07:14Z",
   "status": "reserved"
 }
