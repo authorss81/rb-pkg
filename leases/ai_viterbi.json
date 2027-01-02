@@ -2,8 +2,8 @@
   "name": "ai_viterbi",
   "raw_name": "ai_viterbi",
   "owner": "authorss81",
-  "worker_id": "worker-1",
-  "leased_at_epoch": 1798814225,
-  "leased_at": "2027-01-01T14:37:05Z",
+  "worker_id": "worker-3",
+  "leased_at_epoch": 1798864412,
+  "leased_at": "2027-01-02T04:33:32Z",
   "status": "reserved"
 }
