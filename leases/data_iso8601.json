@@ -2,8 +2,8 @@
   "name": "data_iso8601",
   "raw_name": "data_iso8601",
   "owner": "authorss81",
-  "worker_id": "worker-2",
-  "leased_at_epoch": 1798817922,
-  "leased_at": "2027-01-01T15:38:42Z",
+  "worker_id": "worker-1",
+  "leased_at_epoch": 1798894680,
+  "leased_at": "2027-01-02T12:58:00Z",
   "status": "reserved"
 }
