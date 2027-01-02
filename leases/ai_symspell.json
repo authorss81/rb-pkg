@@ -2,8 +2,8 @@
   "name": "ai_symspell",
   "raw_name": "ai_symspell",
   "owner": "authorss81",
-  "worker_id": "worker-2",
-  "leased_at_epoch": 1798817588,
-  "leased_at": "2027-01-01T15:33:08Z",
+  "worker_id": "worker-3",
+  "leased_at_epoch": 1798866388,
+  "leased_at": "2027-01-02T05:06:28Z",
   "status": "reserved"
 }
