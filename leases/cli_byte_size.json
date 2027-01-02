@@ -2,8 +2,8 @@
   "name": "cli_byte_size",
   "raw_name": "cli_byte_size",
   "owner": "authorss81",
-  "worker_id": "worker-2",
-  "leased_at_epoch": 1798817673,
-  "leased_at": "2027-01-01T15:34:33Z",
+  "worker_id": "worker-3",
+  "leased_at_epoch": 1798866491,
+  "leased_at": "2027-01-02T05:08:11Z",
   "status": "reserved"
 }
