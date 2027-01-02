@@ -2,8 +2,8 @@
   "name": "ai_wordpiece",
   "raw_name": "ai_wordpiece",
   "owner": "authorss81",
-  "worker_id": "worker-1",
-  "leased_at_epoch": 1798814083,
-  "leased_at": "2027-01-01T14:34:43Z",
+  "worker_id": "worker-3",
+  "leased_at_epoch": 1798864326,
+  "leased_at": "2027-01-02T04:32:06Z",
   "status": "reserved"
 }
