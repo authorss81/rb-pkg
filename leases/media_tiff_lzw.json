@@ -2,8 +2,8 @@
   "name": "media_tiff_lzw",
   "raw_name": "media_tiff_lzw",
   "owner": "authorss81",
-  "worker_id": "worker-3",
-  "leased_at_epoch": 1798865308,
-  "leased_at": "2027-01-02T04:48:28Z",
+  "worker_id": "worker-1",
+  "leased_at_epoch": 1798893325,
+  "leased_at": "2027-01-02T12:35:25Z",
   "status": "reserved"
 }
